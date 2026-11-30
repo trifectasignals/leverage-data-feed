@@ -1,0 +1,7497 @@
+{
+ "series": "CFTC Leveraged Funds Positioning \u2014 E-mini S&P 500",
+ "source": "CFTC Commitments of Traders, Traders in Financial Futures, futures only",
+ "source_dataset": "CFTC Public Reporting Environment, dataset gpe5-46if (TFF - Futures Only)",
+ "cadence": "Weekly; positions as of Tuesday close",
+ "publication_lag": "Published the following Friday at 3:30 PM ET, roughly 3 days after the as-of date; holiday weeks can shift the release by a day (e.g. the Nov 24, 2026 report was due Dec 1).",
+ "category_definition": "Leveraged Funds is the CFTC's Traders in Financial Futures category for hedge funds, commodity trading advisors, commodity pool operators and unregistered funds. It is NOT the same population as prime-brokerage 'fundamental long/short' books: it includes CTA/macro futures positioning and excludes single-stock cash positions. Leveraged funds are structurally net short index futures (hedge overlay against long cash books), so net_pct_oi is normally negative; read it against its own percentile history, never as a level comparable to prime-brokerage net leverage (percent of fund equity).",
+ "fields": {
+  "date": "Report date (Tuesday the positions are as of), YYYY-MM-DD",
+  "net_pct_oi": "Leveraged funds net contracts (long minus short) as a signed percent of total open interest",
+  "gross_pct_oi": "Leveraged funds gross contracts (long plus short, spreading excluded) as a percent of total open interest",
+  "net_contracts": "Leveraged funds net contracts, long minus short",
+  "pctile_5y": "Percentile rank of net_pct_oi within the trailing 5 years of weekly readings (0 = most net short, 100 = least net short / most net long)"
+ },
+ "generated": "2026-11-30",
+ "validation": "Pulled values match independent republications of the same CFTC reports to the contract (Nov 17, 2026: long 197,833 / short 432,811 / net -234,978 / -11.2% of OI; trailing-3y percentile 94).",
+ "contract": {
+  "name": "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE",
+  "cftc_contract_market_code": "13874A"
+ },
+ "coverage": {
+  "first_reading": "2006-06-13",
+  "last_reading": "2026-11-17",
+  "readings": 1067
+ },
+ "readings": [
+  {
+   "date": "2006-06-13",
+   "net_pct_oi": -8.02,
+   "gross_pct_oi": 30.0,
+   "net_contracts": -163791,
+   "pctile_5y": null
+  },
+  {
+   "date": "2006-06-20",
+   "net_pct_oi": -17.95,
+   "gross_pct_oi": 35.8,
+   "net_contracts": -232233,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2006-06-27",
+   "net_pct_oi": -18.79,
+   "gross_pct_oi": 37.29,
+   "net_contracts": -244045,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2006-07-03",
+   "net_pct_oi": -16.37,
+   "gross_pct_oi": 35.9,
+   "net_contracts": -218166,
+   "pctile_5y": 66.7
+  },
+  {
+   "date": "2006-07-11",
+   "net_pct_oi": -18.27,
+   "gross_pct_oi": 38.48,
+   "net_contracts": -245621,
+   "pctile_5y": 25.0
+  },
+  {
+   "date": "2006-07-18",
+   "net_pct_oi": -21.6,
+   "gross_pct_oi": 40.01,
+   "net_contracts": -303162,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2006-07-25",
+   "net_pct_oi": -19.51,
+   "gross_pct_oi": 37.17,
+   "net_contracts": -269008,
+   "pctile_5y": 16.7
+  },
+  {
+   "date": "2006-08-01",
+   "net_pct_oi": -20.87,
+   "gross_pct_oi": 34.87,
+   "net_contracts": -289416,
+   "pctile_5y": 14.3
+  },
+  {
+   "date": "2006-08-08",
+   "net_pct_oi": -22.41,
+   "gross_pct_oi": 39.83,
+   "net_contracts": -328389,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2006-08-15",
+   "net_pct_oi": -19.3,
+   "gross_pct_oi": 41.88,
+   "net_contracts": -290140,
+   "pctile_5y": 44.4
+  },
+  {
+   "date": "2006-08-22",
+   "net_pct_oi": -20.24,
+   "gross_pct_oi": 43.09,
+   "net_contracts": -313196,
+   "pctile_5y": 30.0
+  },
+  {
+   "date": "2006-08-29",
+   "net_pct_oi": -17.28,
+   "gross_pct_oi": 41.57,
+   "net_contracts": -273421,
+   "pctile_5y": 81.8
+  },
+  {
+   "date": "2006-09-05",
+   "net_pct_oi": -18.79,
+   "gross_pct_oi": 45.69,
+   "net_contracts": -314372,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2006-09-12",
+   "net_pct_oi": -15.72,
+   "gross_pct_oi": 36.32,
+   "net_contracts": -314102,
+   "pctile_5y": 92.3
+  },
+  {
+   "date": "2006-09-19",
+   "net_pct_oi": -16.28,
+   "gross_pct_oi": 36.06,
+   "net_contracts": -212302,
+   "pctile_5y": 85.7
+  },
+  {
+   "date": "2006-09-26",
+   "net_pct_oi": -11.39,
+   "gross_pct_oi": 39.77,
+   "net_contracts": -162614,
+   "pctile_5y": 93.3
+  },
+  {
+   "date": "2006-10-03",
+   "net_pct_oi": -8.74,
+   "gross_pct_oi": 44.12,
+   "net_contracts": -127038,
+   "pctile_5y": 93.8
+  },
+  {
+   "date": "2006-10-10",
+   "net_pct_oi": -7.83,
+   "gross_pct_oi": 41.45,
+   "net_contracts": -117332,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2006-10-17",
+   "net_pct_oi": -5.88,
+   "gross_pct_oi": 43.21,
+   "net_contracts": -91606,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2006-10-24",
+   "net_pct_oi": -4.77,
+   "gross_pct_oi": 44.76,
+   "net_contracts": -76792,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2006-10-31",
+   "net_pct_oi": -0.88,
+   "gross_pct_oi": 43.82,
+   "net_contracts": -14471,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2006-11-07",
+   "net_pct_oi": -1.75,
+   "gross_pct_oi": 44.33,
+   "net_contracts": -29671,
+   "pctile_5y": 95.2
+  },
+  {
+   "date": "2006-11-14",
+   "net_pct_oi": -0.29,
+   "gross_pct_oi": 45.52,
+   "net_contracts": -4966,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2006-11-21",
+   "net_pct_oi": 1.11,
+   "gross_pct_oi": 41.57,
+   "net_contracts": 19889,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2006-11-28",
+   "net_pct_oi": 1.53,
+   "gross_pct_oi": 42.55,
+   "net_contracts": 27701,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2006-12-05",
+   "net_pct_oi": -1.72,
+   "gross_pct_oi": 42.74,
+   "net_contracts": -33647,
+   "pctile_5y": 84.0
+  },
+  {
+   "date": "2006-12-12",
+   "net_pct_oi": -2.13,
+   "gross_pct_oi": 37.62,
+   "net_contracts": -50405,
+   "pctile_5y": 76.9
+  },
+  {
+   "date": "2006-12-19",
+   "net_pct_oi": -0.16,
+   "gross_pct_oi": 35.8,
+   "net_contracts": -2425,
+   "pctile_5y": 92.6
+  },
+  {
+   "date": "2006-12-26",
+   "net_pct_oi": -1.14,
+   "gross_pct_oi": 31.52,
+   "net_contracts": -17031,
+   "pctile_5y": 82.1
+  },
+  {
+   "date": "2007-01-03",
+   "net_pct_oi": 1.38,
+   "gross_pct_oi": 31.91,
+   "net_contracts": 20905,
+   "pctile_5y": 96.6
+  },
+  {
+   "date": "2007-01-09",
+   "net_pct_oi": 2.94,
+   "gross_pct_oi": 31.89,
+   "net_contracts": 46614,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2007-01-16",
+   "net_pct_oi": 3.5,
+   "gross_pct_oi": 35.12,
+   "net_contracts": 57724,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2007-01-23",
+   "net_pct_oi": -0.73,
+   "gross_pct_oi": 36.15,
+   "net_contracts": -12213,
+   "pctile_5y": 78.1
+  },
+  {
+   "date": "2007-01-30",
+   "net_pct_oi": -6.22,
+   "gross_pct_oi": 34.43,
+   "net_contracts": -103767,
+   "pctile_5y": 54.5
+  },
+  {
+   "date": "2007-02-06",
+   "net_pct_oi": -3.72,
+   "gross_pct_oi": 36.96,
+   "net_contracts": -64250,
+   "pctile_5y": 61.8
+  },
+  {
+   "date": "2007-02-13",
+   "net_pct_oi": -4.55,
+   "gross_pct_oi": 36.43,
+   "net_contracts": -81059,
+   "pctile_5y": 60.0
+  },
+  {
+   "date": "2007-02-20",
+   "net_pct_oi": -4.04,
+   "gross_pct_oi": 38.02,
+   "net_contracts": -75613,
+   "pctile_5y": 61.1
+  },
+  {
+   "date": "2007-02-27",
+   "net_pct_oi": -8.1,
+   "gross_pct_oi": 37.69,
+   "net_contracts": -162524,
+   "pctile_5y": 43.2
+  },
+  {
+   "date": "2007-03-06",
+   "net_pct_oi": -11.67,
+   "gross_pct_oi": 35.57,
+   "net_contracts": -245285,
+   "pctile_5y": 36.8
+  },
+  {
+   "date": "2007-03-13",
+   "net_pct_oi": -13.69,
+   "gross_pct_oi": 33.87,
+   "net_contracts": -369518,
+   "pctile_5y": 35.9
+  },
+  {
+   "date": "2007-03-20",
+   "net_pct_oi": -25.44,
+   "gross_pct_oi": 42.49,
+   "net_contracts": -431537,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2007-03-27",
+   "net_pct_oi": -26.81,
+   "gross_pct_oi": 44.69,
+   "net_contracts": -466972,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2007-04-03",
+   "net_pct_oi": -25.74,
+   "gross_pct_oi": 45.24,
+   "net_contracts": -482331,
+   "pctile_5y": 2.4
+  },
+  {
+   "date": "2007-04-10",
+   "net_pct_oi": -24.23,
+   "gross_pct_oi": 43.81,
+   "net_contracts": -457281,
+   "pctile_5y": 7.0
+  },
+  {
+   "date": "2007-04-17",
+   "net_pct_oi": -23.2,
+   "gross_pct_oi": 41.0,
+   "net_contracts": -451195,
+   "pctile_5y": 9.1
+  },
+  {
+   "date": "2007-04-24",
+   "net_pct_oi": -22.3,
+   "gross_pct_oi": 46.37,
+   "net_contracts": -453953,
+   "pctile_5y": 13.3
+  },
+  {
+   "date": "2007-05-01",
+   "net_pct_oi": -17.46,
+   "gross_pct_oi": 45.03,
+   "net_contracts": -348184,
+   "pctile_5y": 34.8
+  },
+  {
+   "date": "2007-05-08",
+   "net_pct_oi": -18.04,
+   "gross_pct_oi": 47.35,
+   "net_contracts": -362319,
+   "pctile_5y": 31.9
+  },
+  {
+   "date": "2007-05-15",
+   "net_pct_oi": -17.46,
+   "gross_pct_oi": 47.13,
+   "net_contracts": -350877,
+   "pctile_5y": 37.5
+  },
+  {
+   "date": "2007-05-22",
+   "net_pct_oi": -19.24,
+   "gross_pct_oi": 51.41,
+   "net_contracts": -415808,
+   "pctile_5y": 24.5
+  },
+  {
+   "date": "2007-05-29",
+   "net_pct_oi": -21.61,
+   "gross_pct_oi": 51.58,
+   "net_contracts": -475543,
+   "pctile_5y": 14.0
+  },
+  {
+   "date": "2007-06-05",
+   "net_pct_oi": -20.87,
+   "gross_pct_oi": 51.06,
+   "net_contracts": -501867,
+   "pctile_5y": 19.6
+  },
+  {
+   "date": "2007-06-12",
+   "net_pct_oi": -18.4,
+   "gross_pct_oi": 42.1,
+   "net_contracts": -526510,
+   "pctile_5y": 32.7
+  },
+  {
+   "date": "2007-06-19",
+   "net_pct_oi": -15.57,
+   "gross_pct_oi": 47.65,
+   "net_contracts": -245593,
+   "pctile_5y": 50.9
+  },
+  {
+   "date": "2007-06-26",
+   "net_pct_oi": -15.72,
+   "gross_pct_oi": 47.34,
+   "net_contracts": -258217,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2007-07-03",
+   "net_pct_oi": -20.38,
+   "gross_pct_oi": 49.47,
+   "net_contracts": -330209,
+   "pctile_5y": 20.0
+  },
+  {
+   "date": "2007-07-10",
+   "net_pct_oi": -21.88,
+   "gross_pct_oi": 49.02,
+   "net_contracts": -368125,
+   "pctile_5y": 12.5
+  },
+  {
+   "date": "2007-07-17",
+   "net_pct_oi": -22.74,
+   "gross_pct_oi": 51.29,
+   "net_contracts": -386984,
+   "pctile_5y": 8.8
+  },
+  {
+   "date": "2007-07-24",
+   "net_pct_oi": -23.48,
+   "gross_pct_oi": 49.61,
+   "net_contracts": -419621,
+   "pctile_5y": 6.9
+  },
+  {
+   "date": "2007-07-31",
+   "net_pct_oi": -21.72,
+   "gross_pct_oi": 48.63,
+   "net_contracts": -430215,
+   "pctile_5y": 16.9
+  },
+  {
+   "date": "2007-08-07",
+   "net_pct_oi": -19.46,
+   "gross_pct_oi": 48.35,
+   "net_contracts": -410904,
+   "pctile_5y": 30.0
+  },
+  {
+   "date": "2007-08-14",
+   "net_pct_oi": -18.42,
+   "gross_pct_oi": 53.06,
+   "net_contracts": -390894,
+   "pctile_5y": 37.7
+  },
+  {
+   "date": "2007-08-21",
+   "net_pct_oi": -17.46,
+   "gross_pct_oi": 50.03,
+   "net_contracts": -364228,
+   "pctile_5y": 45.2
+  },
+  {
+   "date": "2007-08-28",
+   "net_pct_oi": -17.29,
+   "gross_pct_oi": 47.2,
+   "net_contracts": -365714,
+   "pctile_5y": 49.2
+  },
+  {
+   "date": "2007-09-04",
+   "net_pct_oi": -18.3,
+   "gross_pct_oi": 45.29,
+   "net_contracts": -381906,
+   "pctile_5y": 39.1
+  },
+  {
+   "date": "2007-09-11",
+   "net_pct_oi": -18.1,
+   "gross_pct_oi": 42.5,
+   "net_contracts": -409993,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2007-09-18",
+   "net_pct_oi": -14.88,
+   "gross_pct_oi": 33.63,
+   "net_contracts": -424345,
+   "pctile_5y": 60.6
+  },
+  {
+   "date": "2007-09-25",
+   "net_pct_oi": -20.65,
+   "gross_pct_oi": 46.18,
+   "net_contracts": -360788,
+   "pctile_5y": 22.4
+  },
+  {
+   "date": "2007-10-02",
+   "net_pct_oi": -19.96,
+   "gross_pct_oi": 49.83,
+   "net_contracts": -372504,
+   "pctile_5y": 26.5
+  },
+  {
+   "date": "2007-10-09",
+   "net_pct_oi": -19.21,
+   "gross_pct_oi": 49.48,
+   "net_contracts": -374752,
+   "pctile_5y": 33.3
+  },
+  {
+   "date": "2007-10-16",
+   "net_pct_oi": -18.46,
+   "gross_pct_oi": 46.71,
+   "net_contracts": -369290,
+   "pctile_5y": 37.1
+  },
+  {
+   "date": "2007-10-23",
+   "net_pct_oi": -21.24,
+   "gross_pct_oi": 44.91,
+   "net_contracts": -420099,
+   "pctile_5y": 18.3
+  },
+  {
+   "date": "2007-10-30",
+   "net_pct_oi": -21.48,
+   "gross_pct_oi": 45.59,
+   "net_contracts": -435321,
+   "pctile_5y": 18.1
+  },
+  {
+   "date": "2007-11-06",
+   "net_pct_oi": -23.41,
+   "gross_pct_oi": 47.5,
+   "net_contracts": -476697,
+   "pctile_5y": 6.8
+  },
+  {
+   "date": "2007-11-13",
+   "net_pct_oi": -20.33,
+   "gross_pct_oi": 45.14,
+   "net_contracts": -417773,
+   "pctile_5y": 27.0
+  },
+  {
+   "date": "2007-11-20",
+   "net_pct_oi": -18.68,
+   "gross_pct_oi": 42.46,
+   "net_contracts": -401411,
+   "pctile_5y": 40.0
+  },
+  {
+   "date": "2007-11-27",
+   "net_pct_oi": -17.57,
+   "gross_pct_oi": 42.59,
+   "net_contracts": -377945,
+   "pctile_5y": 51.3
+  },
+  {
+   "date": "2007-12-04",
+   "net_pct_oi": -20.0,
+   "gross_pct_oi": 42.6,
+   "net_contracts": -432800,
+   "pctile_5y": 28.6
+  },
+  {
+   "date": "2007-12-11",
+   "net_pct_oi": -18.56,
+   "gross_pct_oi": 41.21,
+   "net_contracts": -434894,
+   "pctile_5y": 41.0
+  },
+  {
+   "date": "2007-12-18",
+   "net_pct_oi": -12.02,
+   "gross_pct_oi": 36.81,
+   "net_contracts": -331485,
+   "pctile_5y": 68.4
+  },
+  {
+   "date": "2007-12-24",
+   "net_pct_oi": -12.59,
+   "gross_pct_oi": 47.59,
+   "net_contracts": -220002,
+   "pctile_5y": 67.5
+  },
+  {
+   "date": "2007-12-31",
+   "net_pct_oi": -12.36,
+   "gross_pct_oi": 50.61,
+   "net_contracts": -213301,
+   "pctile_5y": 67.9
+  },
+  {
+   "date": "2008-01-08",
+   "net_pct_oi": -12.87,
+   "gross_pct_oi": 53.51,
+   "net_contracts": -256444,
+   "pctile_5y": 65.9
+  },
+  {
+   "date": "2008-01-15",
+   "net_pct_oi": -9.01,
+   "gross_pct_oi": 50.08,
+   "net_contracts": -192680,
+   "pctile_5y": 72.3
+  },
+  {
+   "date": "2008-01-22",
+   "net_pct_oi": -2.87,
+   "gross_pct_oi": 46.69,
+   "net_contracts": -71969,
+   "pctile_5y": 84.5
+  },
+  {
+   "date": "2008-01-29",
+   "net_pct_oi": -6.84,
+   "gross_pct_oi": 45.88,
+   "net_contracts": -163436,
+   "pctile_5y": 76.5
+  },
+  {
+   "date": "2008-02-05",
+   "net_pct_oi": -8.42,
+   "gross_pct_oi": 49.74,
+   "net_contracts": -209704,
+   "pctile_5y": 72.1
+  },
+  {
+   "date": "2008-02-12",
+   "net_pct_oi": -11.03,
+   "gross_pct_oi": 49.77,
+   "net_contracts": -272810,
+   "pctile_5y": 69.0
+  },
+  {
+   "date": "2008-02-19",
+   "net_pct_oi": -13.93,
+   "gross_pct_oi": 53.23,
+   "net_contracts": -330427,
+   "pctile_5y": 60.2
+  },
+  {
+   "date": "2008-02-26",
+   "net_pct_oi": -14.74,
+   "gross_pct_oi": 53.54,
+   "net_contracts": -347617,
+   "pctile_5y": 59.6
+  },
+  {
+   "date": "2008-03-04",
+   "net_pct_oi": -11.99,
+   "gross_pct_oi": 52.24,
+   "net_contracts": -288003,
+   "pctile_5y": 66.7
+  },
+  {
+   "date": "2008-03-11",
+   "net_pct_oi": -11.87,
+   "gross_pct_oi": 50.05,
+   "net_contracts": -296148,
+   "pctile_5y": 67.0
+  },
+  {
+   "date": "2008-03-18",
+   "net_pct_oi": -5.55,
+   "gross_pct_oi": 39.15,
+   "net_contracts": -171405,
+   "pctile_5y": 80.4
+  },
+  {
+   "date": "2008-03-25",
+   "net_pct_oi": -20.67,
+   "gross_pct_oi": 45.58,
+   "net_contracts": -430731,
+   "pctile_5y": 19.4
+  },
+  {
+   "date": "2008-04-01",
+   "net_pct_oi": -20.27,
+   "gross_pct_oi": 47.47,
+   "net_contracts": -428159,
+   "pctile_5y": 23.4
+  },
+  {
+   "date": "2008-04-08",
+   "net_pct_oi": -20.83,
+   "gross_pct_oi": 46.84,
+   "net_contracts": -437186,
+   "pctile_5y": 18.9
+  },
+  {
+   "date": "2008-04-15",
+   "net_pct_oi": -18.44,
+   "gross_pct_oi": 48.13,
+   "net_contracts": -376255,
+   "pctile_5y": 38.5
+  },
+  {
+   "date": "2008-04-22",
+   "net_pct_oi": -19.66,
+   "gross_pct_oi": 47.43,
+   "net_contracts": -401423,
+   "pctile_5y": 27.8
+  },
+  {
+   "date": "2008-04-29",
+   "net_pct_oi": -20.37,
+   "gross_pct_oi": 47.19,
+   "net_contracts": -421673,
+   "pctile_5y": 22.4
+  },
+  {
+   "date": "2008-05-06",
+   "net_pct_oi": -16.17,
+   "gross_pct_oi": 47.69,
+   "net_contracts": -342353,
+   "pctile_5y": 55.6
+  },
+  {
+   "date": "2008-05-13",
+   "net_pct_oi": -18.63,
+   "gross_pct_oi": 48.81,
+   "net_contracts": -396601,
+   "pctile_5y": 37.0
+  },
+  {
+   "date": "2008-05-20",
+   "net_pct_oi": -19.32,
+   "gross_pct_oi": 49.81,
+   "net_contracts": -429931,
+   "pctile_5y": 30.7
+  },
+  {
+   "date": "2008-05-27",
+   "net_pct_oi": -18.34,
+   "gross_pct_oi": 50.59,
+   "net_contracts": -420009,
+   "pctile_5y": 43.1
+  },
+  {
+   "date": "2008-06-03",
+   "net_pct_oi": -16.93,
+   "gross_pct_oi": 51.1,
+   "net_contracts": -397596,
+   "pctile_5y": 54.4
+  },
+  {
+   "date": "2008-06-10",
+   "net_pct_oi": -15.64,
+   "gross_pct_oi": 52.23,
+   "net_contracts": -383536,
+   "pctile_5y": 59.6
+  },
+  {
+   "date": "2008-06-17",
+   "net_pct_oi": -12.91,
+   "gross_pct_oi": 45.46,
+   "net_contracts": -369601,
+   "pctile_5y": 64.8
+  },
+  {
+   "date": "2008-06-24",
+   "net_pct_oi": -20.73,
+   "gross_pct_oi": 45.42,
+   "net_contracts": -403293,
+   "pctile_5y": 17.9
+  },
+  {
+   "date": "2008-07-01",
+   "net_pct_oi": -17.52,
+   "gross_pct_oi": 44.95,
+   "net_contracts": -372926,
+   "pctile_5y": 48.6
+  },
+  {
+   "date": "2008-07-08",
+   "net_pct_oi": -17.07,
+   "gross_pct_oi": 46.04,
+   "net_contracts": -393621,
+   "pctile_5y": 53.7
+  },
+  {
+   "date": "2008-07-15",
+   "net_pct_oi": -11.76,
+   "gross_pct_oi": 45.19,
+   "net_contracts": -299931,
+   "pctile_5y": 71.6
+  },
+  {
+   "date": "2008-07-22",
+   "net_pct_oi": -17.77,
+   "gross_pct_oi": 48.15,
+   "net_contracts": -432816,
+   "pctile_5y": 46.4
+  },
+  {
+   "date": "2008-07-29",
+   "net_pct_oi": -15.7,
+   "gross_pct_oi": 47.59,
+   "net_contracts": -390654,
+   "pctile_5y": 59.5
+  },
+  {
+   "date": "2008-08-05",
+   "net_pct_oi": -14.31,
+   "gross_pct_oi": 46.6,
+   "net_contracts": -356846,
+   "pctile_5y": 63.4
+  },
+  {
+   "date": "2008-08-12",
+   "net_pct_oi": -14.03,
+   "gross_pct_oi": 45.05,
+   "net_contracts": -345652,
+   "pctile_5y": 63.7
+  },
+  {
+   "date": "2008-08-19",
+   "net_pct_oi": -15.1,
+   "gross_pct_oi": 48.08,
+   "net_contracts": -374547,
+   "pctile_5y": 60.5
+  },
+  {
+   "date": "2008-08-26",
+   "net_pct_oi": -14.44,
+   "gross_pct_oi": 46.88,
+   "net_contracts": -353065,
+   "pctile_5y": 62.6
+  },
+  {
+   "date": "2008-09-02",
+   "net_pct_oi": -13.72,
+   "gross_pct_oi": 49.3,
+   "net_contracts": -337391,
+   "pctile_5y": 65.5
+  },
+  {
+   "date": "2008-09-09",
+   "net_pct_oi": -11.48,
+   "gross_pct_oi": 50.07,
+   "net_contracts": -296665,
+   "pctile_5y": 74.4
+  },
+  {
+   "date": "2008-09-16",
+   "net_pct_oi": -2.61,
+   "gross_pct_oi": 43.17,
+   "net_contracts": -83683,
+   "pctile_5y": 89.0
+  },
+  {
+   "date": "2008-09-23",
+   "net_pct_oi": -10.0,
+   "gross_pct_oi": 41.94,
+   "net_contracts": -226576,
+   "pctile_5y": 75.6
+  },
+  {
+   "date": "2008-09-30",
+   "net_pct_oi": -7.05,
+   "gross_pct_oi": 42.32,
+   "net_contracts": -180931,
+   "pctile_5y": 80.8
+  },
+  {
+   "date": "2008-10-07",
+   "net_pct_oi": -2.07,
+   "gross_pct_oi": 47.44,
+   "net_contracts": -59814,
+   "pctile_5y": 90.1
+  },
+  {
+   "date": "2008-10-14",
+   "net_pct_oi": -3.1,
+   "gross_pct_oi": 45.88,
+   "net_contracts": -98840,
+   "pctile_5y": 86.9
+  },
+  {
+   "date": "2008-10-21",
+   "net_pct_oi": -2.01,
+   "gross_pct_oi": 42.89,
+   "net_contracts": -60657,
+   "pctile_5y": 90.2
+  },
+  {
+   "date": "2008-10-28",
+   "net_pct_oi": 0.2,
+   "gross_pct_oi": 39.44,
+   "net_contracts": 6127,
+   "pctile_5y": 96.0
+  },
+  {
+   "date": "2008-11-04",
+   "net_pct_oi": 1.93,
+   "gross_pct_oi": 37.83,
+   "net_contracts": 55981,
+   "pctile_5y": 98.4
+  },
+  {
+   "date": "2008-11-11",
+   "net_pct_oi": 0.06,
+   "gross_pct_oi": 41.24,
+   "net_contracts": 1965,
+   "pctile_5y": 94.4
+  },
+  {
+   "date": "2008-11-18",
+   "net_pct_oi": 2.45,
+   "gross_pct_oi": 37.8,
+   "net_contracts": 78487,
+   "pctile_5y": 98.4
+  },
+  {
+   "date": "2008-11-25",
+   "net_pct_oi": 5.3,
+   "gross_pct_oi": 35.82,
+   "net_contracts": 172560,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2008-12-02",
+   "net_pct_oi": 5.48,
+   "gross_pct_oi": 35.3,
+   "net_contracts": 176969,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2008-12-09",
+   "net_pct_oi": 7.73,
+   "gross_pct_oi": 34.68,
+   "net_contracts": 243400,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2008-12-16",
+   "net_pct_oi": 8.11,
+   "gross_pct_oi": 30.15,
+   "net_contracts": 309302,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2008-12-22",
+   "net_pct_oi": 7.99,
+   "gross_pct_oi": 29.04,
+   "net_contracts": 181862,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2008-12-30",
+   "net_pct_oi": 7.3,
+   "gross_pct_oi": 29.01,
+   "net_contracts": 168418,
+   "pctile_5y": 97.7
+  },
+  {
+   "date": "2009-01-06",
+   "net_pct_oi": 2.51,
+   "gross_pct_oi": 29.88,
+   "net_contracts": 60464,
+   "pctile_5y": 94.0
+  },
+  {
+   "date": "2009-01-13",
+   "net_pct_oi": 5.33,
+   "gross_pct_oi": 34.3,
+   "net_contracts": 130064,
+   "pctile_5y": 96.3
+  },
+  {
+   "date": "2009-01-20",
+   "net_pct_oi": 5.53,
+   "gross_pct_oi": 36.66,
+   "net_contracts": 141855,
+   "pctile_5y": 97.1
+  },
+  {
+   "date": "2009-01-27",
+   "net_pct_oi": 7.47,
+   "gross_pct_oi": 35.05,
+   "net_contracts": 195768,
+   "pctile_5y": 97.8
+  },
+  {
+   "date": "2009-02-03",
+   "net_pct_oi": 8.4,
+   "gross_pct_oi": 35.88,
+   "net_contracts": 225376,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2009-02-10",
+   "net_pct_oi": 2.93,
+   "gross_pct_oi": 41.01,
+   "net_contracts": 80451,
+   "pctile_5y": 91.4
+  },
+  {
+   "date": "2009-02-17",
+   "net_pct_oi": 4.7,
+   "gross_pct_oi": 39.83,
+   "net_contracts": 143384,
+   "pctile_5y": 92.9
+  },
+  {
+   "date": "2009-02-24",
+   "net_pct_oi": 5.16,
+   "gross_pct_oi": 40.84,
+   "net_contracts": 159915,
+   "pctile_5y": 92.9
+  },
+  {
+   "date": "2009-03-03",
+   "net_pct_oi": 5.76,
+   "gross_pct_oi": 42.19,
+   "net_contracts": 190498,
+   "pctile_5y": 95.8
+  },
+  {
+   "date": "2009-03-10",
+   "net_pct_oi": 5.8,
+   "gross_pct_oi": 42.14,
+   "net_contracts": 207641,
+   "pctile_5y": 95.8
+  },
+  {
+   "date": "2009-03-17",
+   "net_pct_oi": 2.33,
+   "gross_pct_oi": 39.62,
+   "net_contracts": 91359,
+   "pctile_5y": 86.8
+  },
+  {
+   "date": "2009-03-24",
+   "net_pct_oi": -10.15,
+   "gross_pct_oi": 36.3,
+   "net_contracts": -246448,
+   "pctile_5y": 62.1
+  },
+  {
+   "date": "2009-03-31",
+   "net_pct_oi": -7.05,
+   "gross_pct_oi": 36.87,
+   "net_contracts": -171946,
+   "pctile_5y": 67.8
+  },
+  {
+   "date": "2009-04-07",
+   "net_pct_oi": -8.49,
+   "gross_pct_oi": 37.03,
+   "net_contracts": -204750,
+   "pctile_5y": 63.9
+  },
+  {
+   "date": "2009-04-14",
+   "net_pct_oi": -9.6,
+   "gross_pct_oi": 38.77,
+   "net_contracts": -235614,
+   "pctile_5y": 62.2
+  },
+  {
+   "date": "2009-04-21",
+   "net_pct_oi": -7.89,
+   "gross_pct_oi": 37.16,
+   "net_contracts": -198080,
+   "pctile_5y": 66.4
+  },
+  {
+   "date": "2009-04-28",
+   "net_pct_oi": -9.86,
+   "gross_pct_oi": 38.09,
+   "net_contracts": -257975,
+   "pctile_5y": 61.3
+  },
+  {
+   "date": "2009-05-05",
+   "net_pct_oi": -13.45,
+   "gross_pct_oi": 40.68,
+   "net_contracts": -353717,
+   "pctile_5y": 51.7
+  },
+  {
+   "date": "2009-05-12",
+   "net_pct_oi": -12.52,
+   "gross_pct_oi": 41.55,
+   "net_contracts": -331322,
+   "pctile_5y": 53.9
+  },
+  {
+   "date": "2009-05-19",
+   "net_pct_oi": -11.95,
+   "gross_pct_oi": 42.48,
+   "net_contracts": -322595,
+   "pctile_5y": 56.2
+  },
+  {
+   "date": "2009-05-26",
+   "net_pct_oi": -12.39,
+   "gross_pct_oi": 41.44,
+   "net_contracts": -339120,
+   "pctile_5y": 53.9
+  },
+  {
+   "date": "2009-06-02",
+   "net_pct_oi": -12.49,
+   "gross_pct_oi": 42.14,
+   "net_contracts": -344491,
+   "pctile_5y": 53.5
+  },
+  {
+   "date": "2009-06-09",
+   "net_pct_oi": -12.93,
+   "gross_pct_oi": 41.64,
+   "net_contracts": -364013,
+   "pctile_5y": 50.6
+  },
+  {
+   "date": "2009-06-16",
+   "net_pct_oi": -9.57,
+   "gross_pct_oi": 35.86,
+   "net_contracts": -310346,
+   "pctile_5y": 63.7
+  },
+  {
+   "date": "2009-06-23",
+   "net_pct_oi": -7.56,
+   "gross_pct_oi": 34.15,
+   "net_contracts": -174181,
+   "pctile_5y": 69.0
+  },
+  {
+   "date": "2009-06-30",
+   "net_pct_oi": -9.3,
+   "gross_pct_oi": 35.92,
+   "net_contracts": -216680,
+   "pctile_5y": 63.5
+  },
+  {
+   "date": "2009-07-07",
+   "net_pct_oi": -12.13,
+   "gross_pct_oi": 39.11,
+   "net_contracts": -292665,
+   "pctile_5y": 54.4
+  },
+  {
+   "date": "2009-07-14",
+   "net_pct_oi": -11.2,
+   "gross_pct_oi": 39.65,
+   "net_contracts": -269047,
+   "pctile_5y": 59.6
+  },
+  {
+   "date": "2009-07-21",
+   "net_pct_oi": -12.01,
+   "gross_pct_oi": 39.78,
+   "net_contracts": -290605,
+   "pctile_5y": 54.9
+  },
+  {
+   "date": "2009-07-28",
+   "net_pct_oi": -8.0,
+   "gross_pct_oi": 37.67,
+   "net_contracts": -200374,
+   "pctile_5y": 68.1
+  },
+  {
+   "date": "2009-08-04",
+   "net_pct_oi": -8.47,
+   "gross_pct_oi": 36.49,
+   "net_contracts": -215754,
+   "pctile_5y": 65.9
+  },
+  {
+   "date": "2009-08-11",
+   "net_pct_oi": -9.29,
+   "gross_pct_oi": 36.62,
+   "net_contracts": -241182,
+   "pctile_5y": 63.6
+  },
+  {
+   "date": "2009-08-18",
+   "net_pct_oi": -9.31,
+   "gross_pct_oi": 38.57,
+   "net_contracts": -244012,
+   "pctile_5y": 62.7
+  },
+  {
+   "date": "2009-08-25",
+   "net_pct_oi": -11.12,
+   "gross_pct_oi": 37.97,
+   "net_contracts": -294784,
+   "pctile_5y": 58.7
+  },
+  {
+   "date": "2009-09-01",
+   "net_pct_oi": -9.52,
+   "gross_pct_oi": 37.4,
+   "net_contracts": -254669,
+   "pctile_5y": 62.5
+  },
+  {
+   "date": "2009-09-08",
+   "net_pct_oi": -9.75,
+   "gross_pct_oi": 38.27,
+   "net_contracts": -262188,
+   "pctile_5y": 60.9
+  },
+  {
+   "date": "2009-09-15",
+   "net_pct_oi": -8.88,
+   "gross_pct_oi": 35.21,
+   "net_contracts": -273975,
+   "pctile_5y": 65.3
+  },
+  {
+   "date": "2009-09-22",
+   "net_pct_oi": -10.93,
+   "gross_pct_oi": 38.61,
+   "net_contracts": -249648,
+   "pctile_5y": 58.5
+  },
+  {
+   "date": "2009-09-29",
+   "net_pct_oi": -10.56,
+   "gross_pct_oi": 41.9,
+   "net_contracts": -246958,
+   "pctile_5y": 58.7
+  },
+  {
+   "date": "2009-10-06",
+   "net_pct_oi": -10.35,
+   "gross_pct_oi": 43.28,
+   "net_contracts": -241546,
+   "pctile_5y": 59.0
+  },
+  {
+   "date": "2009-10-13",
+   "net_pct_oi": -12.33,
+   "gross_pct_oi": 42.48,
+   "net_contracts": -286445,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2009-10-20",
+   "net_pct_oi": -14.04,
+   "gross_pct_oi": 42.28,
+   "net_contracts": -335799,
+   "pctile_5y": 42.3
+  },
+  {
+   "date": "2009-10-27",
+   "net_pct_oi": -12.27,
+   "gross_pct_oi": 42.36,
+   "net_contracts": -303303,
+   "pctile_5y": 50.6
+  },
+  {
+   "date": "2009-11-03",
+   "net_pct_oi": -7.18,
+   "gross_pct_oi": 40.38,
+   "net_contracts": -181796,
+   "pctile_5y": 72.3
+  },
+  {
+   "date": "2009-11-09",
+   "net_pct_oi": -8.55,
+   "gross_pct_oi": 40.06,
+   "net_contracts": -218970,
+   "pctile_5y": 66.9
+  },
+  {
+   "date": "2009-11-17",
+   "net_pct_oi": -7.03,
+   "gross_pct_oi": 39.05,
+   "net_contracts": -183233,
+   "pctile_5y": 73.7
+  },
+  {
+   "date": "2009-11-24",
+   "net_pct_oi": -5.27,
+   "gross_pct_oi": 38.89,
+   "net_contracts": -139141,
+   "pctile_5y": 76.1
+  },
+  {
+   "date": "2009-12-01",
+   "net_pct_oi": -4.61,
+   "gross_pct_oi": 37.81,
+   "net_contracts": -122505,
+   "pctile_5y": 76.8
+  },
+  {
+   "date": "2009-12-08",
+   "net_pct_oi": -5.73,
+   "gross_pct_oi": 38.26,
+   "net_contracts": -158742,
+   "pctile_5y": 74.7
+  },
+  {
+   "date": "2009-12-15",
+   "net_pct_oi": -2.82,
+   "gross_pct_oi": 33.5,
+   "net_contracts": -95415,
+   "pctile_5y": 79.8
+  },
+  {
+   "date": "2009-12-22",
+   "net_pct_oi": -11.62,
+   "gross_pct_oi": 37.66,
+   "net_contracts": -275916,
+   "pctile_5y": 53.3
+  },
+  {
+   "date": "2009-12-29",
+   "net_pct_oi": -12.52,
+   "gross_pct_oi": 37.88,
+   "net_contracts": -300643,
+   "pctile_5y": 45.4
+  },
+  {
+   "date": "2010-01-05",
+   "net_pct_oi": -10.29,
+   "gross_pct_oi": 36.91,
+   "net_contracts": -247778,
+   "pctile_5y": 58.1
+  },
+  {
+   "date": "2010-01-12",
+   "net_pct_oi": -13.48,
+   "gross_pct_oi": 39.6,
+   "net_contracts": -329543,
+   "pctile_5y": 42.2
+  },
+  {
+   "date": "2010-01-19",
+   "net_pct_oi": -12.66,
+   "gross_pct_oi": 41.11,
+   "net_contracts": -313919,
+   "pctile_5y": 44.7
+  },
+  {
+   "date": "2010-01-26",
+   "net_pct_oi": -13.65,
+   "gross_pct_oi": 47.91,
+   "net_contracts": -359338,
+   "pctile_5y": 41.8
+  },
+  {
+   "date": "2010-02-02",
+   "net_pct_oi": -12.03,
+   "gross_pct_oi": 48.6,
+   "net_contracts": -326082,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2010-02-09",
+   "net_pct_oi": -7.55,
+   "gross_pct_oi": 51.25,
+   "net_contracts": -214155,
+   "pctile_5y": 71.2
+  },
+  {
+   "date": "2010-02-16",
+   "net_pct_oi": -8.29,
+   "gross_pct_oi": 52.12,
+   "net_contracts": -234531,
+   "pctile_5y": 67.7
+  },
+  {
+   "date": "2010-02-23",
+   "net_pct_oi": -8.56,
+   "gross_pct_oi": 53.18,
+   "net_contracts": -243699,
+   "pctile_5y": 65.3
+  },
+  {
+   "date": "2010-03-02",
+   "net_pct_oi": -8.84,
+   "gross_pct_oi": 53.89,
+   "net_contracts": -253646,
+   "pctile_5y": 64.4
+  },
+  {
+   "date": "2010-03-09",
+   "net_pct_oi": -8.98,
+   "gross_pct_oi": 52.57,
+   "net_contracts": -267022,
+   "pctile_5y": 63.6
+  },
+  {
+   "date": "2010-03-16",
+   "net_pct_oi": -7.25,
+   "gross_pct_oi": 43.94,
+   "net_contracts": -259338,
+   "pctile_5y": 71.9
+  },
+  {
+   "date": "2010-03-23",
+   "net_pct_oi": -20.83,
+   "gross_pct_oi": 44.74,
+   "net_contracts": -489208,
+   "pctile_5y": 9.6
+  },
+  {
+   "date": "2010-03-30",
+   "net_pct_oi": -21.53,
+   "gross_pct_oi": 45.52,
+   "net_contracts": -520809,
+   "pctile_5y": 7.1
+  },
+  {
+   "date": "2010-04-06",
+   "net_pct_oi": -20.4,
+   "gross_pct_oi": 45.38,
+   "net_contracts": -491344,
+   "pctile_5y": 12.1
+  },
+  {
+   "date": "2010-04-13",
+   "net_pct_oi": -21.2,
+   "gross_pct_oi": 46.24,
+   "net_contracts": -514408,
+   "pctile_5y": 8.5
+  },
+  {
+   "date": "2010-04-20",
+   "net_pct_oi": -18.9,
+   "gross_pct_oi": 44.87,
+   "net_contracts": -471856,
+   "pctile_5y": 19.9
+  },
+  {
+   "date": "2010-04-27",
+   "net_pct_oi": -18.81,
+   "gross_pct_oi": 47.43,
+   "net_contracts": -484601,
+   "pctile_5y": 20.3
+  },
+  {
+   "date": "2010-05-04",
+   "net_pct_oi": -18.84,
+   "gross_pct_oi": 48.6,
+   "net_contracts": -483474,
+   "pctile_5y": 20.2
+  },
+  {
+   "date": "2010-05-11",
+   "net_pct_oi": -15.64,
+   "gross_pct_oi": 47.33,
+   "net_contracts": -415907,
+   "pctile_5y": 36.3
+  },
+  {
+   "date": "2010-05-18",
+   "net_pct_oi": -13.65,
+   "gross_pct_oi": 44.74,
+   "net_contracts": -360454,
+   "pctile_5y": 42.4
+  },
+  {
+   "date": "2010-05-25",
+   "net_pct_oi": -10.29,
+   "gross_pct_oi": 49.43,
+   "net_contracts": -281432,
+   "pctile_5y": 59.2
+  },
+  {
+   "date": "2010-06-01",
+   "net_pct_oi": -13.41,
+   "gross_pct_oi": 48.77,
+   "net_contracts": -378189,
+   "pctile_5y": 44.0
+  },
+  {
+   "date": "2010-06-08",
+   "net_pct_oi": -10.82,
+   "gross_pct_oi": 47.89,
+   "net_contracts": -329541,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2010-06-15",
+   "net_pct_oi": -10.79,
+   "gross_pct_oi": 39.68,
+   "net_contracts": -369603,
+   "pctile_5y": 57.9
+  },
+  {
+   "date": "2010-06-22",
+   "net_pct_oi": -19.75,
+   "gross_pct_oi": 40.76,
+   "net_contracts": -514953,
+   "pctile_5y": 15.7
+  },
+  {
+   "date": "2010-06-29",
+   "net_pct_oi": -15.54,
+   "gross_pct_oi": 41.41,
+   "net_contracts": -427643,
+   "pctile_5y": 37.0
+  },
+  {
+   "date": "2010-07-06",
+   "net_pct_oi": -16.36,
+   "gross_pct_oi": 44.24,
+   "net_contracts": -470500,
+   "pctile_5y": 33.0
+  },
+  {
+   "date": "2010-07-13",
+   "net_pct_oi": -21.13,
+   "gross_pct_oi": 46.6,
+   "net_contracts": -594379,
+   "pctile_5y": 8.5
+  },
+  {
+   "date": "2010-07-20",
+   "net_pct_oi": -17.35,
+   "gross_pct_oi": 45.97,
+   "net_contracts": -488368,
+   "pctile_5y": 30.8
+  },
+  {
+   "date": "2010-07-27",
+   "net_pct_oi": -17.62,
+   "gross_pct_oi": 44.38,
+   "net_contracts": -489858,
+   "pctile_5y": 28.4
+  },
+  {
+   "date": "2010-08-03",
+   "net_pct_oi": -17.8,
+   "gross_pct_oi": 43.29,
+   "net_contracts": -488670,
+   "pctile_5y": 27.8
+  },
+  {
+   "date": "2010-08-10",
+   "net_pct_oi": -17.27,
+   "gross_pct_oi": 42.23,
+   "net_contracts": -475142,
+   "pctile_5y": 32.7
+  },
+  {
+   "date": "2010-08-17",
+   "net_pct_oi": -14.23,
+   "gross_pct_oi": 44.69,
+   "net_contracts": -402112,
+   "pctile_5y": 41.3
+  },
+  {
+   "date": "2010-08-24",
+   "net_pct_oi": -12.93,
+   "gross_pct_oi": 50.15,
+   "net_contracts": -379903,
+   "pctile_5y": 46.6
+  },
+  {
+   "date": "2010-08-31",
+   "net_pct_oi": -11.96,
+   "gross_pct_oi": 51.58,
+   "net_contracts": -363889,
+   "pctile_5y": 54.1
+  },
+  {
+   "date": "2010-09-07",
+   "net_pct_oi": -13.28,
+   "gross_pct_oi": 48.2,
+   "net_contracts": -401955,
+   "pctile_5y": 45.7
+  },
+  {
+   "date": "2010-09-14",
+   "net_pct_oi": -12.13,
+   "gross_pct_oi": 42.34,
+   "net_contracts": -419818,
+   "pctile_5y": 52.3
+  },
+  {
+   "date": "2010-09-21",
+   "net_pct_oi": -17.17,
+   "gross_pct_oi": 39.56,
+   "net_contracts": -425878,
+   "pctile_5y": 32.3
+  },
+  {
+   "date": "2010-09-28",
+   "net_pct_oi": -15.89,
+   "gross_pct_oi": 41.83,
+   "net_contracts": -408460,
+   "pctile_5y": 35.3
+  },
+  {
+   "date": "2010-10-05",
+   "net_pct_oi": -15.66,
+   "gross_pct_oi": 43.23,
+   "net_contracts": -413977,
+   "pctile_5y": 36.9
+  },
+  {
+   "date": "2010-10-12",
+   "net_pct_oi": -15.71,
+   "gross_pct_oi": 42.86,
+   "net_contracts": -422170,
+   "pctile_5y": 36.3
+  },
+  {
+   "date": "2010-10-19",
+   "net_pct_oi": -15.68,
+   "gross_pct_oi": 43.6,
+   "net_contracts": -421705,
+   "pctile_5y": 37.0
+  },
+  {
+   "date": "2010-10-26",
+   "net_pct_oi": -12.77,
+   "gross_pct_oi": 44.23,
+   "net_contracts": -344407,
+   "pctile_5y": 48.7
+  },
+  {
+   "date": "2010-11-02",
+   "net_pct_oi": -11.26,
+   "gross_pct_oi": 45.56,
+   "net_contracts": -305011,
+   "pctile_5y": 59.0
+  },
+  {
+   "date": "2010-11-09",
+   "net_pct_oi": -13.09,
+   "gross_pct_oi": 46.52,
+   "net_contracts": -366745,
+   "pctile_5y": 46.5
+  },
+  {
+   "date": "2010-11-16",
+   "net_pct_oi": -13.76,
+   "gross_pct_oi": 45.58,
+   "net_contracts": -393363,
+   "pctile_5y": 42.9
+  },
+  {
+   "date": "2010-11-23",
+   "net_pct_oi": -13.79,
+   "gross_pct_oi": 47.98,
+   "net_contracts": -391121,
+   "pctile_5y": 42.7
+  },
+  {
+   "date": "2010-11-30",
+   "net_pct_oi": -11.55,
+   "gross_pct_oi": 45.18,
+   "net_contracts": -333068,
+   "pctile_5y": 58.4
+  },
+  {
+   "date": "2010-12-07",
+   "net_pct_oi": -12.92,
+   "gross_pct_oi": 46.71,
+   "net_contracts": -384915,
+   "pctile_5y": 47.9
+  },
+  {
+   "date": "2010-12-14",
+   "net_pct_oi": -10.56,
+   "gross_pct_oi": 41.52,
+   "net_contracts": -358115,
+   "pctile_5y": 62.6
+  },
+  {
+   "date": "2010-12-21",
+   "net_pct_oi": -10.49,
+   "gross_pct_oi": 37.26,
+   "net_contracts": -255557,
+   "pctile_5y": 63.1
+  },
+  {
+   "date": "2010-12-28",
+   "net_pct_oi": -11.44,
+   "gross_pct_oi": 37.23,
+   "net_contracts": -283713,
+   "pctile_5y": 58.6
+  },
+  {
+   "date": "2011-01-04",
+   "net_pct_oi": -10.57,
+   "gross_pct_oi": 36.87,
+   "net_contracts": -264142,
+   "pctile_5y": 62.2
+  },
+  {
+   "date": "2011-01-11",
+   "net_pct_oi": -9.06,
+   "gross_pct_oi": 39.56,
+   "net_contracts": -229551,
+   "pctile_5y": 69.0
+  },
+  {
+   "date": "2011-01-18",
+   "net_pct_oi": -11.41,
+   "gross_pct_oi": 39.98,
+   "net_contracts": -293835,
+   "pctile_5y": 58.3
+  },
+  {
+   "date": "2011-01-25",
+   "net_pct_oi": -10.96,
+   "gross_pct_oi": 40.49,
+   "net_contracts": -290430,
+   "pctile_5y": 60.6
+  },
+  {
+   "date": "2011-02-01",
+   "net_pct_oi": -10.71,
+   "gross_pct_oi": 40.94,
+   "net_contracts": -289891,
+   "pctile_5y": 62.0
+  },
+  {
+   "date": "2011-02-08",
+   "net_pct_oi": -12.48,
+   "gross_pct_oi": 44.33,
+   "net_contracts": -346546,
+   "pctile_5y": 49.8
+  },
+  {
+   "date": "2011-02-15",
+   "net_pct_oi": -13.29,
+   "gross_pct_oi": 46.07,
+   "net_contracts": -377122,
+   "pctile_5y": 44.3
+  },
+  {
+   "date": "2011-02-22",
+   "net_pct_oi": -10.95,
+   "gross_pct_oi": 46.46,
+   "net_contracts": -317642,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2011-03-01",
+   "net_pct_oi": -11.27,
+   "gross_pct_oi": 47.25,
+   "net_contracts": -334740,
+   "pctile_5y": 58.5
+  },
+  {
+   "date": "2011-03-08",
+   "net_pct_oi": -8.08,
+   "gross_pct_oi": 47.12,
+   "net_contracts": -245500,
+   "pctile_5y": 74.9
+  },
+  {
+   "date": "2011-03-15",
+   "net_pct_oi": -3.97,
+   "gross_pct_oi": 46.85,
+   "net_contracts": -142816,
+   "pctile_5y": 83.5
+  },
+  {
+   "date": "2011-03-22",
+   "net_pct_oi": -19.74,
+   "gross_pct_oi": 43.56,
+   "net_contracts": -507465,
+   "pctile_5y": 14.1
+  },
+  {
+   "date": "2011-03-29",
+   "net_pct_oi": -19.88,
+   "gross_pct_oi": 45.51,
+   "net_contracts": -527899,
+   "pctile_5y": 13.6
+  },
+  {
+   "date": "2011-04-05",
+   "net_pct_oi": -19.4,
+   "gross_pct_oi": 45.27,
+   "net_contracts": -520309,
+   "pctile_5y": 15.9
+  },
+  {
+   "date": "2011-04-12",
+   "net_pct_oi": -20.07,
+   "gross_pct_oi": 45.61,
+   "net_contracts": -541014,
+   "pctile_5y": 12.7
+  },
+  {
+   "date": "2011-04-19",
+   "net_pct_oi": -18.57,
+   "gross_pct_oi": 44.83,
+   "net_contracts": -502877,
+   "pctile_5y": 20.9
+  },
+  {
+   "date": "2011-04-26",
+   "net_pct_oi": -17.15,
+   "gross_pct_oi": 42.23,
+   "net_contracts": -470953,
+   "pctile_5y": 30.7
+  },
+  {
+   "date": "2011-05-03",
+   "net_pct_oi": -14.83,
+   "gross_pct_oi": 45.16,
+   "net_contracts": -417701,
+   "pctile_5y": 38.4
+  },
+  {
+   "date": "2011-05-10",
+   "net_pct_oi": -16.16,
+   "gross_pct_oi": 43.74,
+   "net_contracts": -437564,
+   "pctile_5y": 33.2
+  },
+  {
+   "date": "2011-05-17",
+   "net_pct_oi": -16.06,
+   "gross_pct_oi": 42.96,
+   "net_contracts": -437759,
+   "pctile_5y": 33.5
+  },
+  {
+   "date": "2011-05-24",
+   "net_pct_oi": -15.23,
+   "gross_pct_oi": 42.77,
+   "net_contracts": -426897,
+   "pctile_5y": 38.0
+  },
+  {
+   "date": "2011-05-31",
+   "net_pct_oi": -15.59,
+   "gross_pct_oi": 44.33,
+   "net_contracts": -446892,
+   "pctile_5y": 37.1
+  },
+  {
+   "date": "2011-06-07",
+   "net_pct_oi": -13.09,
+   "gross_pct_oi": 48.44,
+   "net_contracts": -393813,
+   "pctile_5y": 46.9
+  },
+  {
+   "date": "2011-06-14",
+   "net_pct_oi": -10.61,
+   "gross_pct_oi": 42.21,
+   "net_contracts": -363501,
+   "pctile_5y": 64.2
+  },
+  {
+   "date": "2011-06-21",
+   "net_pct_oi": -18.93,
+   "gross_pct_oi": 40.33,
+   "net_contracts": -480466,
+   "pctile_5y": 17.7
+  },
+  {
+   "date": "2011-06-28",
+   "net_pct_oi": -16.24,
+   "gross_pct_oi": 40.96,
+   "net_contracts": -408736,
+   "pctile_5y": 31.9
+  },
+  {
+   "date": "2011-07-05",
+   "net_pct_oi": -16.01,
+   "gross_pct_oi": 42.41,
+   "net_contracts": -399344,
+   "pctile_5y": 33.1
+  },
+  {
+   "date": "2011-07-12",
+   "net_pct_oi": -12.04,
+   "gross_pct_oi": 42.91,
+   "net_contracts": -313291,
+   "pctile_5y": 53.8
+  },
+  {
+   "date": "2011-07-19",
+   "net_pct_oi": -12.8,
+   "gross_pct_oi": 42.22,
+   "net_contracts": -332668,
+   "pctile_5y": 48.5
+  },
+  {
+   "date": "2011-07-26",
+   "net_pct_oi": -14.75,
+   "gross_pct_oi": 43.57,
+   "net_contracts": -380835,
+   "pctile_5y": 38.5
+  },
+  {
+   "date": "2011-08-02",
+   "net_pct_oi": -8.87,
+   "gross_pct_oi": 44.81,
+   "net_contracts": -249487,
+   "pctile_5y": 72.3
+  },
+  {
+   "date": "2011-08-09",
+   "net_pct_oi": -1.63,
+   "gross_pct_oi": 48.51,
+   "net_contracts": -55301,
+   "pctile_5y": 88.1
+  },
+  {
+   "date": "2011-08-16",
+   "net_pct_oi": -8.75,
+   "gross_pct_oi": 52.92,
+   "net_contracts": -282624,
+   "pctile_5y": 72.3
+  },
+  {
+   "date": "2011-08-23",
+   "net_pct_oi": -6.91,
+   "gross_pct_oi": 54.03,
+   "net_contracts": -237563,
+   "pctile_5y": 79.6
+  },
+  {
+   "date": "2011-08-30",
+   "net_pct_oi": -10.67,
+   "gross_pct_oi": 52.44,
+   "net_contracts": -380944,
+   "pctile_5y": 62.3
+  },
+  {
+   "date": "2011-09-06",
+   "net_pct_oi": -7.91,
+   "gross_pct_oi": 52.79,
+   "net_contracts": -297767,
+   "pctile_5y": 75.8
+  },
+  {
+   "date": "2011-09-13",
+   "net_pct_oi": -6.18,
+   "gross_pct_oi": 49.56,
+   "net_contracts": -252646,
+   "pctile_5y": 80.4
+  },
+  {
+   "date": "2011-09-20",
+   "net_pct_oi": -20.2,
+   "gross_pct_oi": 36.31,
+   "net_contracts": -589816,
+   "pctile_5y": 10.8
+  },
+  {
+   "date": "2011-09-27",
+   "net_pct_oi": -10.78,
+   "gross_pct_oi": 38.48,
+   "net_contracts": -320856,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2011-10-04",
+   "net_pct_oi": -9.87,
+   "gross_pct_oi": 38.6,
+   "net_contracts": -310211,
+   "pctile_5y": 65.8
+  },
+  {
+   "date": "2011-10-11",
+   "net_pct_oi": -12.64,
+   "gross_pct_oi": 38.36,
+   "net_contracts": -380751,
+   "pctile_5y": 46.9
+  },
+  {
+   "date": "2011-10-18",
+   "net_pct_oi": -14.52,
+   "gross_pct_oi": 37.94,
+   "net_contracts": -436107,
+   "pctile_5y": 36.5
+  },
+  {
+   "date": "2011-10-25",
+   "net_pct_oi": -12.57,
+   "gross_pct_oi": 39.1,
+   "net_contracts": -377789,
+   "pctile_5y": 48.1
+  },
+  {
+   "date": "2011-11-01",
+   "net_pct_oi": -9.21,
+   "gross_pct_oi": 41.0,
+   "net_contracts": -262481,
+   "pctile_5y": 70.4
+  },
+  {
+   "date": "2011-11-08",
+   "net_pct_oi": -11.44,
+   "gross_pct_oi": 40.5,
+   "net_contracts": -330796,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2011-11-15",
+   "net_pct_oi": -9.11,
+   "gross_pct_oi": 40.06,
+   "net_contracts": -269848,
+   "pctile_5y": 71.2
+  },
+  {
+   "date": "2011-11-22",
+   "net_pct_oi": -10.27,
+   "gross_pct_oi": 42.46,
+   "net_contracts": -311699,
+   "pctile_5y": 66.5
+  },
+  {
+   "date": "2011-11-29",
+   "net_pct_oi": -10.74,
+   "gross_pct_oi": 42.33,
+   "net_contracts": -323829,
+   "pctile_5y": 62.7
+  },
+  {
+   "date": "2011-12-06",
+   "net_pct_oi": -6.43,
+   "gross_pct_oi": 41.33,
+   "net_contracts": -193920,
+   "pctile_5y": 82.7
+  },
+  {
+   "date": "2011-12-13",
+   "net_pct_oi": -5.55,
+   "gross_pct_oi": 38.41,
+   "net_contracts": -188987,
+   "pctile_5y": 84.2
+  },
+  {
+   "date": "2011-12-20",
+   "net_pct_oi": -11.42,
+   "gross_pct_oi": 39.72,
+   "net_contracts": -292618,
+   "pctile_5y": 58.1
+  },
+  {
+   "date": "2011-12-27",
+   "net_pct_oi": -13.53,
+   "gross_pct_oi": 40.51,
+   "net_contracts": -353090,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2012-01-03",
+   "net_pct_oi": -12.44,
+   "gross_pct_oi": 41.44,
+   "net_contracts": -332155,
+   "pctile_5y": 50.2
+  },
+  {
+   "date": "2012-01-10",
+   "net_pct_oi": -10.56,
+   "gross_pct_oi": 40.33,
+   "net_contracts": -273829,
+   "pctile_5y": 65.8
+  },
+  {
+   "date": "2012-01-17",
+   "net_pct_oi": -11.39,
+   "gross_pct_oi": 41.34,
+   "net_contracts": -298909,
+   "pctile_5y": 59.6
+  },
+  {
+   "date": "2012-01-24",
+   "net_pct_oi": -12.12,
+   "gross_pct_oi": 42.4,
+   "net_contracts": -325276,
+   "pctile_5y": 53.1
+  },
+  {
+   "date": "2012-01-31",
+   "net_pct_oi": -9.78,
+   "gross_pct_oi": 43.86,
+   "net_contracts": -267026,
+   "pctile_5y": 71.2
+  },
+  {
+   "date": "2012-02-07",
+   "net_pct_oi": -10.75,
+   "gross_pct_oi": 43.01,
+   "net_contracts": -292811,
+   "pctile_5y": 64.6
+  },
+  {
+   "date": "2012-02-14",
+   "net_pct_oi": -12.97,
+   "gross_pct_oi": 43.44,
+   "net_contracts": -357546,
+   "pctile_5y": 44.6
+  },
+  {
+   "date": "2012-02-21",
+   "net_pct_oi": -13.1,
+   "gross_pct_oi": 45.03,
+   "net_contracts": -367109,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2012-02-28",
+   "net_pct_oi": -13.14,
+   "gross_pct_oi": 45.72,
+   "net_contracts": -371721,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2012-03-06",
+   "net_pct_oi": -13.93,
+   "gross_pct_oi": 46.71,
+   "net_contracts": -413873,
+   "pctile_5y": 38.8
+  },
+  {
+   "date": "2012-03-13",
+   "net_pct_oi": -12.07,
+   "gross_pct_oi": 43.68,
+   "net_contracts": -400616,
+   "pctile_5y": 54.6
+  },
+  {
+   "date": "2012-03-20",
+   "net_pct_oi": -14.36,
+   "gross_pct_oi": 42.69,
+   "net_contracts": -386880,
+   "pctile_5y": 36.9
+  },
+  {
+   "date": "2012-03-27",
+   "net_pct_oi": -14.99,
+   "gross_pct_oi": 42.36,
+   "net_contracts": -409712,
+   "pctile_5y": 34.2
+  },
+  {
+   "date": "2012-04-03",
+   "net_pct_oi": -11.84,
+   "gross_pct_oi": 42.68,
+   "net_contracts": -326021,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2012-04-10",
+   "net_pct_oi": -12.98,
+   "gross_pct_oi": 43.88,
+   "net_contracts": -360338,
+   "pctile_5y": 44.6
+  },
+  {
+   "date": "2012-04-17",
+   "net_pct_oi": -12.51,
+   "gross_pct_oi": 43.59,
+   "net_contracts": -350772,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2012-04-24",
+   "net_pct_oi": -12.28,
+   "gross_pct_oi": 43.72,
+   "net_contracts": -346360,
+   "pctile_5y": 52.3
+  },
+  {
+   "date": "2012-05-01",
+   "net_pct_oi": -11.01,
+   "gross_pct_oi": 46.25,
+   "net_contracts": -314860,
+   "pctile_5y": 63.1
+  },
+  {
+   "date": "2012-05-08",
+   "net_pct_oi": -14.33,
+   "gross_pct_oi": 46.96,
+   "net_contracts": -410880,
+   "pctile_5y": 35.0
+  },
+  {
+   "date": "2012-05-15",
+   "net_pct_oi": -11.89,
+   "gross_pct_oi": 46.68,
+   "net_contracts": -352937,
+   "pctile_5y": 56.5
+  },
+  {
+   "date": "2012-05-22",
+   "net_pct_oi": -15.78,
+   "gross_pct_oi": 47.3,
+   "net_contracts": -473552,
+   "pctile_5y": 26.5
+  },
+  {
+   "date": "2012-05-29",
+   "net_pct_oi": -16.01,
+   "gross_pct_oi": 47.71,
+   "net_contracts": -486617,
+   "pctile_5y": 25.8
+  },
+  {
+   "date": "2012-06-05",
+   "net_pct_oi": -14.38,
+   "gross_pct_oi": 45.13,
+   "net_contracts": -455426,
+   "pctile_5y": 33.8
+  },
+  {
+   "date": "2012-06-12",
+   "net_pct_oi": -15.95,
+   "gross_pct_oi": 42.8,
+   "net_contracts": -545425,
+   "pctile_5y": 25.4
+  },
+  {
+   "date": "2012-06-19",
+   "net_pct_oi": -18.94,
+   "gross_pct_oi": 41.39,
+   "net_contracts": -490606,
+   "pctile_5y": 12.3
+  },
+  {
+   "date": "2012-06-26",
+   "net_pct_oi": -16.8,
+   "gross_pct_oi": 42.93,
+   "net_contracts": -460569,
+   "pctile_5y": 23.1
+  },
+  {
+   "date": "2012-07-03",
+   "net_pct_oi": -15.37,
+   "gross_pct_oi": 42.09,
+   "net_contracts": -419630,
+   "pctile_5y": 30.0
+  },
+  {
+   "date": "2012-07-10",
+   "net_pct_oi": -17.89,
+   "gross_pct_oi": 44.65,
+   "net_contracts": -500210,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2012-07-17",
+   "net_pct_oi": -18.07,
+   "gross_pct_oi": 43.29,
+   "net_contracts": -507505,
+   "pctile_5y": 16.9
+  },
+  {
+   "date": "2012-07-24",
+   "net_pct_oi": -17.9,
+   "gross_pct_oi": 44.17,
+   "net_contracts": -511954,
+   "pctile_5y": 16.9
+  },
+  {
+   "date": "2012-07-31",
+   "net_pct_oi": -15.59,
+   "gross_pct_oi": 45.19,
+   "net_contracts": -429757,
+   "pctile_5y": 28.8
+  },
+  {
+   "date": "2012-08-07",
+   "net_pct_oi": -15.68,
+   "gross_pct_oi": 45.27,
+   "net_contracts": -444124,
+   "pctile_5y": 26.9
+  },
+  {
+   "date": "2012-08-14",
+   "net_pct_oi": -17.96,
+   "gross_pct_oi": 47.25,
+   "net_contracts": -524787,
+   "pctile_5y": 15.8
+  },
+  {
+   "date": "2012-08-21",
+   "net_pct_oi": -17.42,
+   "gross_pct_oi": 47.91,
+   "net_contracts": -522197,
+   "pctile_5y": 18.8
+  },
+  {
+   "date": "2012-08-28",
+   "net_pct_oi": -17.79,
+   "gross_pct_oi": 49.69,
+   "net_contracts": -543772,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2012-09-04",
+   "net_pct_oi": -18.07,
+   "gross_pct_oi": 50.18,
+   "net_contracts": -560250,
+   "pctile_5y": 15.0
+  },
+  {
+   "date": "2012-09-11",
+   "net_pct_oi": -16.96,
+   "gross_pct_oi": 49.94,
+   "net_contracts": -541630,
+   "pctile_5y": 21.2
+  },
+  {
+   "date": "2012-09-18",
+   "net_pct_oi": -13.45,
+   "gross_pct_oi": 43.97,
+   "net_contracts": -482212,
+   "pctile_5y": 39.6
+  },
+  {
+   "date": "2012-09-25",
+   "net_pct_oi": -10.34,
+   "gross_pct_oi": 44.41,
+   "net_contracts": -292854,
+   "pctile_5y": 69.6
+  },
+  {
+   "date": "2012-10-02",
+   "net_pct_oi": -10.57,
+   "gross_pct_oi": 46.41,
+   "net_contracts": -309405,
+   "pctile_5y": 66.9
+  },
+  {
+   "date": "2012-10-09",
+   "net_pct_oi": -11.29,
+   "gross_pct_oi": 46.0,
+   "net_contracts": -327779,
+   "pctile_5y": 60.0
+  },
+  {
+   "date": "2012-10-16",
+   "net_pct_oi": -9.81,
+   "gross_pct_oi": 45.19,
+   "net_contracts": -287165,
+   "pctile_5y": 72.3
+  },
+  {
+   "date": "2012-10-23",
+   "net_pct_oi": -10.48,
+   "gross_pct_oi": 45.52,
+   "net_contracts": -313258,
+   "pctile_5y": 68.5
+  },
+  {
+   "date": "2012-10-30",
+   "net_pct_oi": -10.59,
+   "gross_pct_oi": 45.06,
+   "net_contracts": -319337,
+   "pctile_5y": 65.8
+  },
+  {
+   "date": "2012-11-06",
+   "net_pct_oi": -9.15,
+   "gross_pct_oi": 45.46,
+   "net_contracts": -274032,
+   "pctile_5y": 75.8
+  },
+  {
+   "date": "2012-11-13",
+   "net_pct_oi": -5.8,
+   "gross_pct_oi": 47.84,
+   "net_contracts": -178520,
+   "pctile_5y": 86.9
+  },
+  {
+   "date": "2012-11-20",
+   "net_pct_oi": -9.03,
+   "gross_pct_oi": 46.68,
+   "net_contracts": -281965,
+   "pctile_5y": 76.2
+  },
+  {
+   "date": "2012-11-27",
+   "net_pct_oi": -9.07,
+   "gross_pct_oi": 47.2,
+   "net_contracts": -282868,
+   "pctile_5y": 75.4
+  },
+  {
+   "date": "2012-12-04",
+   "net_pct_oi": -6.72,
+   "gross_pct_oi": 46.19,
+   "net_contracts": -212247,
+   "pctile_5y": 85.8
+  },
+  {
+   "date": "2012-12-11",
+   "net_pct_oi": -4.34,
+   "gross_pct_oi": 46.02,
+   "net_contracts": -139952,
+   "pctile_5y": 88.8
+  },
+  {
+   "date": "2012-12-18",
+   "net_pct_oi": -3.97,
+   "gross_pct_oi": 44.01,
+   "net_contracts": -134761,
+   "pctile_5y": 89.2
+  },
+  {
+   "date": "2012-12-24",
+   "net_pct_oi": -12.49,
+   "gross_pct_oi": 42.05,
+   "net_contracts": -345309,
+   "pctile_5y": 44.2
+  },
+  {
+   "date": "2012-12-31",
+   "net_pct_oi": -11.08,
+   "gross_pct_oi": 43.08,
+   "net_contracts": -306268,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2013-01-08",
+   "net_pct_oi": -12.78,
+   "gross_pct_oi": 44.06,
+   "net_contracts": -357771,
+   "pctile_5y": 41.2
+  },
+  {
+   "date": "2013-01-15",
+   "net_pct_oi": -14.53,
+   "gross_pct_oi": 44.89,
+   "net_contracts": -413090,
+   "pctile_5y": 28.1
+  },
+  {
+   "date": "2013-01-22",
+   "net_pct_oi": -14.31,
+   "gross_pct_oi": 47.47,
+   "net_contracts": -421609,
+   "pctile_5y": 30.8
+  },
+  {
+   "date": "2013-01-29",
+   "net_pct_oi": -15.27,
+   "gross_pct_oi": 45.7,
+   "net_contracts": -456592,
+   "pctile_5y": 25.8
+  },
+  {
+   "date": "2013-02-05",
+   "net_pct_oi": -13.57,
+   "gross_pct_oi": 44.94,
+   "net_contracts": -407367,
+   "pctile_5y": 35.4
+  },
+  {
+   "date": "2013-02-12",
+   "net_pct_oi": -14.01,
+   "gross_pct_oi": 44.69,
+   "net_contracts": -432400,
+   "pctile_5y": 32.7
+  },
+  {
+   "date": "2013-02-19",
+   "net_pct_oi": -12.25,
+   "gross_pct_oi": 46.49,
+   "net_contracts": -385652,
+   "pctile_5y": 48.8
+  },
+  {
+   "date": "2013-02-26",
+   "net_pct_oi": -11.85,
+   "gross_pct_oi": 44.56,
+   "net_contracts": -383475,
+   "pctile_5y": 53.5
+  },
+  {
+   "date": "2013-03-05",
+   "net_pct_oi": -9.3,
+   "gross_pct_oi": 46.67,
+   "net_contracts": -304631,
+   "pctile_5y": 73.5
+  },
+  {
+   "date": "2013-03-12",
+   "net_pct_oi": -8.65,
+   "gross_pct_oi": 41.9,
+   "net_contracts": -328510,
+   "pctile_5y": 78.5
+  },
+  {
+   "date": "2013-03-19",
+   "net_pct_oi": -11.3,
+   "gross_pct_oi": 46.92,
+   "net_contracts": -321512,
+   "pctile_5y": 56.9
+  },
+  {
+   "date": "2013-03-26",
+   "net_pct_oi": -12.58,
+   "gross_pct_oi": 46.95,
+   "net_contracts": -368547,
+   "pctile_5y": 43.5
+  },
+  {
+   "date": "2013-04-02",
+   "net_pct_oi": -13.0,
+   "gross_pct_oi": 46.94,
+   "net_contracts": -391400,
+   "pctile_5y": 38.8
+  },
+  {
+   "date": "2013-04-09",
+   "net_pct_oi": -10.89,
+   "gross_pct_oi": 46.56,
+   "net_contracts": -331136,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2013-04-16",
+   "net_pct_oi": -10.84,
+   "gross_pct_oi": 47.32,
+   "net_contracts": -328763,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2013-04-23",
+   "net_pct_oi": -11.2,
+   "gross_pct_oi": 47.0,
+   "net_contracts": -339206,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2013-04-30",
+   "net_pct_oi": -8.82,
+   "gross_pct_oi": 48.97,
+   "net_contracts": -272194,
+   "pctile_5y": 78.1
+  },
+  {
+   "date": "2013-05-07",
+   "net_pct_oi": -9.95,
+   "gross_pct_oi": 49.76,
+   "net_contracts": -317448,
+   "pctile_5y": 69.2
+  },
+  {
+   "date": "2013-05-14",
+   "net_pct_oi": -11.61,
+   "gross_pct_oi": 49.83,
+   "net_contracts": -381761,
+   "pctile_5y": 51.9
+  },
+  {
+   "date": "2013-05-21",
+   "net_pct_oi": -12.99,
+   "gross_pct_oi": 46.31,
+   "net_contracts": -434007,
+   "pctile_5y": 36.5
+  },
+  {
+   "date": "2013-05-28",
+   "net_pct_oi": -13.56,
+   "gross_pct_oi": 45.61,
+   "net_contracts": -459086,
+   "pctile_5y": 31.5
+  },
+  {
+   "date": "2013-06-04",
+   "net_pct_oi": -12.52,
+   "gross_pct_oi": 45.9,
+   "net_contracts": -414024,
+   "pctile_5y": 42.3
+  },
+  {
+   "date": "2013-06-11",
+   "net_pct_oi": -11.85,
+   "gross_pct_oi": 42.36,
+   "net_contracts": -402675,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2013-06-18",
+   "net_pct_oi": -12.75,
+   "gross_pct_oi": 39.26,
+   "net_contracts": -477627,
+   "pctile_5y": 39.2
+  },
+  {
+   "date": "2013-06-25",
+   "net_pct_oi": -8.75,
+   "gross_pct_oi": 41.9,
+   "net_contracts": -238898,
+   "pctile_5y": 78.1
+  },
+  {
+   "date": "2013-07-02",
+   "net_pct_oi": -8.72,
+   "gross_pct_oi": 45.14,
+   "net_contracts": -235972,
+   "pctile_5y": 78.5
+  },
+  {
+   "date": "2013-07-09",
+   "net_pct_oi": -10.67,
+   "gross_pct_oi": 46.12,
+   "net_contracts": -290567,
+   "pctile_5y": 61.9
+  },
+  {
+   "date": "2013-07-16",
+   "net_pct_oi": -11.2,
+   "gross_pct_oi": 46.88,
+   "net_contracts": -311793,
+   "pctile_5y": 55.8
+  },
+  {
+   "date": "2013-07-23",
+   "net_pct_oi": -11.55,
+   "gross_pct_oi": 47.1,
+   "net_contracts": -325039,
+   "pctile_5y": 50.8
+  },
+  {
+   "date": "2013-07-30",
+   "net_pct_oi": -10.3,
+   "gross_pct_oi": 47.15,
+   "net_contracts": -292654,
+   "pctile_5y": 66.2
+  },
+  {
+   "date": "2013-08-06",
+   "net_pct_oi": -11.49,
+   "gross_pct_oi": 45.24,
+   "net_contracts": -326867,
+   "pctile_5y": 50.4
+  },
+  {
+   "date": "2013-08-13",
+   "net_pct_oi": -11.72,
+   "gross_pct_oi": 45.23,
+   "net_contracts": -336989,
+   "pctile_5y": 48.5
+  },
+  {
+   "date": "2013-08-20",
+   "net_pct_oi": -10.28,
+   "gross_pct_oi": 43.98,
+   "net_contracts": -301039,
+   "pctile_5y": 66.9
+  },
+  {
+   "date": "2013-08-27",
+   "net_pct_oi": -9.93,
+   "gross_pct_oi": 45.7,
+   "net_contracts": -297696,
+   "pctile_5y": 68.5
+  },
+  {
+   "date": "2013-09-03",
+   "net_pct_oi": -10.5,
+   "gross_pct_oi": 48.08,
+   "net_contracts": -313466,
+   "pctile_5y": 63.5
+  },
+  {
+   "date": "2013-09-10",
+   "net_pct_oi": -11.29,
+   "gross_pct_oi": 47.56,
+   "net_contracts": -343803,
+   "pctile_5y": 52.3
+  },
+  {
+   "date": "2013-09-17",
+   "net_pct_oi": -9.02,
+   "gross_pct_oi": 44.31,
+   "net_contracts": -301106,
+   "pctile_5y": 75.8
+  },
+  {
+   "date": "2013-09-24",
+   "net_pct_oi": -10.93,
+   "gross_pct_oi": 43.77,
+   "net_contracts": -286732,
+   "pctile_5y": 56.5
+  },
+  {
+   "date": "2013-10-01",
+   "net_pct_oi": -9.48,
+   "gross_pct_oi": 43.84,
+   "net_contracts": -248851,
+   "pctile_5y": 71.9
+  },
+  {
+   "date": "2013-10-08",
+   "net_pct_oi": -7.24,
+   "gross_pct_oi": 44.62,
+   "net_contracts": -197962,
+   "pctile_5y": 84.6
+  },
+  {
+   "date": "2013-10-15",
+   "net_pct_oi": -6.83,
+   "gross_pct_oi": 46.26,
+   "net_contracts": -183689,
+   "pctile_5y": 86.5
+  },
+  {
+   "date": "2013-10-22",
+   "net_pct_oi": -5.64,
+   "gross_pct_oi": 46.87,
+   "net_contracts": -154226,
+   "pctile_5y": 88.8
+  },
+  {
+   "date": "2013-10-29",
+   "net_pct_oi": -6.12,
+   "gross_pct_oi": 46.84,
+   "net_contracts": -169629,
+   "pctile_5y": 88.1
+  },
+  {
+   "date": "2013-11-05",
+   "net_pct_oi": -5.16,
+   "gross_pct_oi": 48.11,
+   "net_contracts": -145291,
+   "pctile_5y": 90.4
+  },
+  {
+   "date": "2013-11-12",
+   "net_pct_oi": -4.61,
+   "gross_pct_oi": 48.35,
+   "net_contracts": -129551,
+   "pctile_5y": 91.2
+  },
+  {
+   "date": "2013-11-19",
+   "net_pct_oi": -4.93,
+   "gross_pct_oi": 47.44,
+   "net_contracts": -142047,
+   "pctile_5y": 90.8
+  },
+  {
+   "date": "2013-11-26",
+   "net_pct_oi": -4.59,
+   "gross_pct_oi": 47.89,
+   "net_contracts": -131517,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2013-12-03",
+   "net_pct_oi": -3.59,
+   "gross_pct_oi": 47.86,
+   "net_contracts": -104658,
+   "pctile_5y": 93.5
+  },
+  {
+   "date": "2013-12-10",
+   "net_pct_oi": -4.79,
+   "gross_pct_oi": 46.01,
+   "net_contracts": -141228,
+   "pctile_5y": 91.2
+  },
+  {
+   "date": "2013-12-17",
+   "net_pct_oi": -1.13,
+   "gross_pct_oi": 40.34,
+   "net_contracts": -38211,
+   "pctile_5y": 95.0
+  },
+  {
+   "date": "2013-12-24",
+   "net_pct_oi": -9.82,
+   "gross_pct_oi": 46.5,
+   "net_contracts": -270022,
+   "pctile_5y": 69.6
+  },
+  {
+   "date": "2013-12-31",
+   "net_pct_oi": -9.38,
+   "gross_pct_oi": 46.61,
+   "net_contracts": -261604,
+   "pctile_5y": 72.7
+  },
+  {
+   "date": "2014-01-07",
+   "net_pct_oi": -9.0,
+   "gross_pct_oi": 45.76,
+   "net_contracts": -251131,
+   "pctile_5y": 77.3
+  },
+  {
+   "date": "2014-01-14",
+   "net_pct_oi": -9.94,
+   "gross_pct_oi": 47.63,
+   "net_contracts": -286886,
+   "pctile_5y": 68.5
+  },
+  {
+   "date": "2014-01-21",
+   "net_pct_oi": -12.12,
+   "gross_pct_oi": 48.14,
+   "net_contracts": -348133,
+   "pctile_5y": 43.1
+  },
+  {
+   "date": "2014-01-28",
+   "net_pct_oi": -10.84,
+   "gross_pct_oi": 49.12,
+   "net_contracts": -315751,
+   "pctile_5y": 58.1
+  },
+  {
+   "date": "2014-02-04",
+   "net_pct_oi": -10.56,
+   "gross_pct_oi": 50.69,
+   "net_contracts": -315421,
+   "pctile_5y": 63.8
+  },
+  {
+   "date": "2014-02-11",
+   "net_pct_oi": -14.53,
+   "gross_pct_oi": 50.39,
+   "net_contracts": -447262,
+   "pctile_5y": 21.2
+  },
+  {
+   "date": "2014-02-18",
+   "net_pct_oi": -14.68,
+   "gross_pct_oi": 49.87,
+   "net_contracts": -464288,
+   "pctile_5y": 21.2
+  },
+  {
+   "date": "2014-02-25",
+   "net_pct_oi": -13.49,
+   "gross_pct_oi": 49.41,
+   "net_contracts": -430330,
+   "pctile_5y": 28.5
+  },
+  {
+   "date": "2014-03-04",
+   "net_pct_oi": -13.64,
+   "gross_pct_oi": 50.1,
+   "net_contracts": -450112,
+   "pctile_5y": 27.3
+  },
+  {
+   "date": "2014-03-11",
+   "net_pct_oi": -14.15,
+   "gross_pct_oi": 47.35,
+   "net_contracts": -476639,
+   "pctile_5y": 24.6
+  },
+  {
+   "date": "2014-03-18",
+   "net_pct_oi": -10.45,
+   "gross_pct_oi": 43.07,
+   "net_contracts": -405196,
+   "pctile_5y": 68.1
+  },
+  {
+   "date": "2014-03-25",
+   "net_pct_oi": -15.29,
+   "gross_pct_oi": 47.18,
+   "net_contracts": -428405,
+   "pctile_5y": 19.2
+  },
+  {
+   "date": "2014-04-01",
+   "net_pct_oi": -13.38,
+   "gross_pct_oi": 47.07,
+   "net_contracts": -374881,
+   "pctile_5y": 31.5
+  },
+  {
+   "date": "2014-04-08",
+   "net_pct_oi": -14.48,
+   "gross_pct_oi": 45.19,
+   "net_contracts": -399893,
+   "pctile_5y": 23.1
+  },
+  {
+   "date": "2014-04-15",
+   "net_pct_oi": -13.37,
+   "gross_pct_oi": 46.66,
+   "net_contracts": -375512,
+   "pctile_5y": 32.3
+  },
+  {
+   "date": "2014-04-22",
+   "net_pct_oi": -12.29,
+   "gross_pct_oi": 48.19,
+   "net_contracts": -343248,
+   "pctile_5y": 44.6
+  },
+  {
+   "date": "2014-04-29",
+   "net_pct_oi": -11.77,
+   "gross_pct_oi": 46.96,
+   "net_contracts": -335710,
+   "pctile_5y": 51.5
+  },
+  {
+   "date": "2014-05-06",
+   "net_pct_oi": -13.47,
+   "gross_pct_oi": 47.73,
+   "net_contracts": -384051,
+   "pctile_5y": 30.8
+  },
+  {
+   "date": "2014-05-13",
+   "net_pct_oi": -13.27,
+   "gross_pct_oi": 47.69,
+   "net_contracts": -391800,
+   "pctile_5y": 33.5
+  },
+  {
+   "date": "2014-05-20",
+   "net_pct_oi": -14.81,
+   "gross_pct_oi": 47.72,
+   "net_contracts": -439037,
+   "pctile_5y": 21.2
+  },
+  {
+   "date": "2014-05-27",
+   "net_pct_oi": -13.3,
+   "gross_pct_oi": 46.84,
+   "net_contracts": -404744,
+   "pctile_5y": 33.1
+  },
+  {
+   "date": "2014-06-03",
+   "net_pct_oi": -13.5,
+   "gross_pct_oi": 47.34,
+   "net_contracts": -417112,
+   "pctile_5y": 30.4
+  },
+  {
+   "date": "2014-06-10",
+   "net_pct_oi": -14.14,
+   "gross_pct_oi": 47.15,
+   "net_contracts": -454693,
+   "pctile_5y": 26.2
+  },
+  {
+   "date": "2014-06-17",
+   "net_pct_oi": -12.91,
+   "gross_pct_oi": 45.84,
+   "net_contracts": -457202,
+   "pctile_5y": 39.2
+  },
+  {
+   "date": "2014-06-24",
+   "net_pct_oi": -20.13,
+   "gross_pct_oi": 49.32,
+   "net_contracts": -576453,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2014-07-01",
+   "net_pct_oi": -18.09,
+   "gross_pct_oi": 49.35,
+   "net_contracts": -532149,
+   "pctile_5y": 6.9
+  },
+  {
+   "date": "2014-07-08",
+   "net_pct_oi": -18.85,
+   "gross_pct_oi": 49.02,
+   "net_contracts": -552432,
+   "pctile_5y": 5.8
+  },
+  {
+   "date": "2014-07-15",
+   "net_pct_oi": -15.95,
+   "gross_pct_oi": 48.01,
+   "net_contracts": -468593,
+   "pctile_5y": 15.8
+  },
+  {
+   "date": "2014-07-22",
+   "net_pct_oi": -14.79,
+   "gross_pct_oi": 48.31,
+   "net_contracts": -437746,
+   "pctile_5y": 23.1
+  },
+  {
+   "date": "2014-07-29",
+   "net_pct_oi": -16.47,
+   "gross_pct_oi": 48.73,
+   "net_contracts": -489497,
+   "pctile_5y": 13.5
+  },
+  {
+   "date": "2014-08-05",
+   "net_pct_oi": -14.11,
+   "gross_pct_oi": 51.52,
+   "net_contracts": -413754,
+   "pctile_5y": 28.8
+  },
+  {
+   "date": "2014-08-12",
+   "net_pct_oi": -15.64,
+   "gross_pct_oi": 51.05,
+   "net_contracts": -462894,
+   "pctile_5y": 19.2
+  },
+  {
+   "date": "2014-08-19",
+   "net_pct_oi": -15.61,
+   "gross_pct_oi": 50.52,
+   "net_contracts": -468901,
+   "pctile_5y": 20.0
+  },
+  {
+   "date": "2014-08-26",
+   "net_pct_oi": -14.36,
+   "gross_pct_oi": 48.55,
+   "net_contracts": -434904,
+   "pctile_5y": 27.3
+  },
+  {
+   "date": "2014-09-02",
+   "net_pct_oi": -14.19,
+   "gross_pct_oi": 48.34,
+   "net_contracts": -437333,
+   "pctile_5y": 29.2
+  },
+  {
+   "date": "2014-09-09",
+   "net_pct_oi": -13.19,
+   "gross_pct_oi": 47.05,
+   "net_contracts": -428107,
+   "pctile_5y": 39.6
+  },
+  {
+   "date": "2014-09-16",
+   "net_pct_oi": -12.77,
+   "gross_pct_oi": 44.61,
+   "net_contracts": -467089,
+   "pctile_5y": 45.4
+  },
+  {
+   "date": "2014-09-23",
+   "net_pct_oi": -16.38,
+   "gross_pct_oi": 48.6,
+   "net_contracts": -458382,
+   "pctile_5y": 13.8
+  },
+  {
+   "date": "2014-09-30",
+   "net_pct_oi": -15.44,
+   "gross_pct_oi": 49.28,
+   "net_contracts": -432347,
+   "pctile_5y": 21.9
+  },
+  {
+   "date": "2014-10-07",
+   "net_pct_oi": -13.7,
+   "gross_pct_oi": 51.57,
+   "net_contracts": -380268,
+   "pctile_5y": 33.5
+  },
+  {
+   "date": "2014-10-14",
+   "net_pct_oi": -12.1,
+   "gross_pct_oi": 50.87,
+   "net_contracts": -342379,
+   "pctile_5y": 53.8
+  },
+  {
+   "date": "2014-10-21",
+   "net_pct_oi": -19.2,
+   "gross_pct_oi": 50.89,
+   "net_contracts": -543183,
+   "pctile_5y": 4.6
+  },
+  {
+   "date": "2014-10-28",
+   "net_pct_oi": -17.03,
+   "gross_pct_oi": 50.29,
+   "net_contracts": -490821,
+   "pctile_5y": 13.1
+  },
+  {
+   "date": "2014-11-04",
+   "net_pct_oi": -10.85,
+   "gross_pct_oi": 47.67,
+   "net_contracts": -312487,
+   "pctile_5y": 66.9
+  },
+  {
+   "date": "2014-11-11",
+   "net_pct_oi": -9.68,
+   "gross_pct_oi": 47.67,
+   "net_contracts": -282665,
+   "pctile_5y": 80.4
+  },
+  {
+   "date": "2014-11-18",
+   "net_pct_oi": -8.67,
+   "gross_pct_oi": 46.58,
+   "net_contracts": -262380,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2014-11-25",
+   "net_pct_oi": -8.61,
+   "gross_pct_oi": 46.31,
+   "net_contracts": -265863,
+   "pctile_5y": 88.5
+  },
+  {
+   "date": "2014-12-02",
+   "net_pct_oi": -6.58,
+   "gross_pct_oi": 48.88,
+   "net_contracts": -204806,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2014-12-09",
+   "net_pct_oi": -4.61,
+   "gross_pct_oi": 45.95,
+   "net_contracts": -143060,
+   "pctile_5y": 96.9
+  },
+  {
+   "date": "2014-12-16",
+   "net_pct_oi": -0.49,
+   "gross_pct_oi": 43.39,
+   "net_contracts": -16082,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2014-12-23",
+   "net_pct_oi": -6.79,
+   "gross_pct_oi": 45.83,
+   "net_contracts": -185924,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2014-12-30",
+   "net_pct_oi": -6.9,
+   "gross_pct_oi": 46.05,
+   "net_contracts": -189636,
+   "pctile_5y": 91.2
+  },
+  {
+   "date": "2015-01-06",
+   "net_pct_oi": -3.82,
+   "gross_pct_oi": 46.09,
+   "net_contracts": -105169,
+   "pctile_5y": 98.5
+  },
+  {
+   "date": "2015-01-13",
+   "net_pct_oi": -6.44,
+   "gross_pct_oi": 45.29,
+   "net_contracts": -174694,
+   "pctile_5y": 92.3
+  },
+  {
+   "date": "2015-01-20",
+   "net_pct_oi": -6.93,
+   "gross_pct_oi": 43.81,
+   "net_contracts": -187553,
+   "pctile_5y": 89.6
+  },
+  {
+   "date": "2015-01-27",
+   "net_pct_oi": -7.33,
+   "gross_pct_oi": 43.1,
+   "net_contracts": -198135,
+   "pctile_5y": 88.5
+  },
+  {
+   "date": "2015-02-03",
+   "net_pct_oi": -9.18,
+   "gross_pct_oi": 45.3,
+   "net_contracts": -251118,
+   "pctile_5y": 79.6
+  },
+  {
+   "date": "2015-02-10",
+   "net_pct_oi": -9.35,
+   "gross_pct_oi": 46.18,
+   "net_contracts": -260885,
+   "pctile_5y": 78.8
+  },
+  {
+   "date": "2015-02-17",
+   "net_pct_oi": -9.44,
+   "gross_pct_oi": 45.03,
+   "net_contracts": -265450,
+   "pctile_5y": 78.5
+  },
+  {
+   "date": "2015-02-24",
+   "net_pct_oi": -9.86,
+   "gross_pct_oi": 44.26,
+   "net_contracts": -284483,
+   "pctile_5y": 76.5
+  },
+  {
+   "date": "2015-03-03",
+   "net_pct_oi": -9.57,
+   "gross_pct_oi": 44.87,
+   "net_contracts": -285515,
+   "pctile_5y": 78.5
+  },
+  {
+   "date": "2015-03-10",
+   "net_pct_oi": -10.92,
+   "gross_pct_oi": 45.36,
+   "net_contracts": -347360,
+   "pctile_5y": 64.2
+  },
+  {
+   "date": "2015-03-17",
+   "net_pct_oi": -9.68,
+   "gross_pct_oi": 39.55,
+   "net_contracts": -331223,
+   "pctile_5y": 78.8
+  },
+  {
+   "date": "2015-03-24",
+   "net_pct_oi": -14.07,
+   "gross_pct_oi": 43.13,
+   "net_contracts": -370324,
+   "pctile_5y": 31.9
+  },
+  {
+   "date": "2015-03-31",
+   "net_pct_oi": -13.16,
+   "gross_pct_oi": 45.1,
+   "net_contracts": -350575,
+   "pctile_5y": 40.4
+  },
+  {
+   "date": "2015-04-07",
+   "net_pct_oi": -12.87,
+   "gross_pct_oi": 43.66,
+   "net_contracts": -343778,
+   "pctile_5y": 44.6
+  },
+  {
+   "date": "2015-04-14",
+   "net_pct_oi": -11.78,
+   "gross_pct_oi": 43.84,
+   "net_contracts": -317003,
+   "pctile_5y": 55.0
+  },
+  {
+   "date": "2015-04-21",
+   "net_pct_oi": -10.14,
+   "gross_pct_oi": 43.37,
+   "net_contracts": -275374,
+   "pctile_5y": 75.0
+  },
+  {
+   "date": "2015-04-28",
+   "net_pct_oi": -10.36,
+   "gross_pct_oi": 42.96,
+   "net_contracts": -284479,
+   "pctile_5y": 72.7
+  },
+  {
+   "date": "2015-05-05",
+   "net_pct_oi": -12.68,
+   "gross_pct_oi": 43.47,
+   "net_contracts": -348160,
+   "pctile_5y": 45.4
+  },
+  {
+   "date": "2015-05-12",
+   "net_pct_oi": -10.92,
+   "gross_pct_oi": 41.98,
+   "net_contracts": -301075,
+   "pctile_5y": 63.1
+  },
+  {
+   "date": "2015-05-19",
+   "net_pct_oi": -9.9,
+   "gross_pct_oi": 41.47,
+   "net_contracts": -274172,
+   "pctile_5y": 76.2
+  },
+  {
+   "date": "2015-05-26",
+   "net_pct_oi": -12.07,
+   "gross_pct_oi": 42.05,
+   "net_contracts": -335963,
+   "pctile_5y": 50.8
+  },
+  {
+   "date": "2015-06-02",
+   "net_pct_oi": -10.47,
+   "gross_pct_oi": 41.57,
+   "net_contracts": -298263,
+   "pctile_5y": 71.9
+  },
+  {
+   "date": "2015-06-09",
+   "net_pct_oi": -11.98,
+   "gross_pct_oi": 42.35,
+   "net_contracts": -355879,
+   "pctile_5y": 51.5
+  },
+  {
+   "date": "2015-06-16",
+   "net_pct_oi": -10.75,
+   "gross_pct_oi": 39.84,
+   "net_contracts": -345290,
+   "pctile_5y": 65.8
+  },
+  {
+   "date": "2015-06-23",
+   "net_pct_oi": -18.25,
+   "gross_pct_oi": 44.83,
+   "net_contracts": -469940,
+   "pctile_5y": 4.6
+  },
+  {
+   "date": "2015-06-30",
+   "net_pct_oi": -16.06,
+   "gross_pct_oi": 47.0,
+   "net_contracts": -424062,
+   "pctile_5y": 13.8
+  },
+  {
+   "date": "2015-07-07",
+   "net_pct_oi": -16.74,
+   "gross_pct_oi": 44.61,
+   "net_contracts": -449811,
+   "pctile_5y": 11.5
+  },
+  {
+   "date": "2015-07-14",
+   "net_pct_oi": -15.43,
+   "gross_pct_oi": 43.88,
+   "net_contracts": -405832,
+   "pctile_5y": 19.6
+  },
+  {
+   "date": "2015-07-21",
+   "net_pct_oi": -14.07,
+   "gross_pct_oi": 45.4,
+   "net_contracts": -373045,
+   "pctile_5y": 29.2
+  },
+  {
+   "date": "2015-07-28",
+   "net_pct_oi": -11.78,
+   "gross_pct_oi": 45.77,
+   "net_contracts": -318566,
+   "pctile_5y": 53.8
+  },
+  {
+   "date": "2015-08-04",
+   "net_pct_oi": -12.89,
+   "gross_pct_oi": 45.41,
+   "net_contracts": -349676,
+   "pctile_5y": 41.2
+  },
+  {
+   "date": "2015-08-11",
+   "net_pct_oi": -13.63,
+   "gross_pct_oi": 45.76,
+   "net_contracts": -378936,
+   "pctile_5y": 30.8
+  },
+  {
+   "date": "2015-08-18",
+   "net_pct_oi": -12.51,
+   "gross_pct_oi": 45.19,
+   "net_contracts": -355725,
+   "pctile_5y": 45.4
+  },
+  {
+   "date": "2015-08-25",
+   "net_pct_oi": -8.13,
+   "gross_pct_oi": 40.26,
+   "net_contracts": -255959,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2015-09-01",
+   "net_pct_oi": -11.95,
+   "gross_pct_oi": 40.55,
+   "net_contracts": -384797,
+   "pctile_5y": 51.2
+  },
+  {
+   "date": "2015-09-08",
+   "net_pct_oi": -14.3,
+   "gross_pct_oi": 38.76,
+   "net_contracts": -469344,
+   "pctile_5y": 25.8
+  },
+  {
+   "date": "2015-09-15",
+   "net_pct_oi": -14.86,
+   "gross_pct_oi": 35.5,
+   "net_contracts": -525772,
+   "pctile_5y": 20.4
+  },
+  {
+   "date": "2015-09-22",
+   "net_pct_oi": -16.69,
+   "gross_pct_oi": 43.84,
+   "net_contracts": -481491,
+   "pctile_5y": 9.6
+  },
+  {
+   "date": "2015-09-29",
+   "net_pct_oi": -15.74,
+   "gross_pct_oi": 46.1,
+   "net_contracts": -459084,
+   "pctile_5y": 14.2
+  },
+  {
+   "date": "2015-10-06",
+   "net_pct_oi": -20.63,
+   "gross_pct_oi": 44.86,
+   "net_contracts": -604638,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2015-10-13",
+   "net_pct_oi": -21.32,
+   "gross_pct_oi": 44.65,
+   "net_contracts": -625833,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2015-10-20",
+   "net_pct_oi": -21.2,
+   "gross_pct_oi": 42.41,
+   "net_contracts": -631341,
+   "pctile_5y": 0.4
+  },
+  {
+   "date": "2015-10-27",
+   "net_pct_oi": -19.32,
+   "gross_pct_oi": 42.27,
+   "net_contracts": -549735,
+   "pctile_5y": 3.5
+  },
+  {
+   "date": "2015-11-03",
+   "net_pct_oi": -18.44,
+   "gross_pct_oi": 41.62,
+   "net_contracts": -527452,
+   "pctile_5y": 5.8
+  },
+  {
+   "date": "2015-11-10",
+   "net_pct_oi": -18.43,
+   "gross_pct_oi": 43.86,
+   "net_contracts": -539250,
+   "pctile_5y": 6.2
+  },
+  {
+   "date": "2015-11-17",
+   "net_pct_oi": -17.32,
+   "gross_pct_oi": 42.07,
+   "net_contracts": -498028,
+   "pctile_5y": 10.0
+  },
+  {
+   "date": "2015-11-24",
+   "net_pct_oi": -12.96,
+   "gross_pct_oi": 40.55,
+   "net_contracts": -372817,
+   "pctile_5y": 40.4
+  },
+  {
+   "date": "2015-12-01",
+   "net_pct_oi": -11.7,
+   "gross_pct_oi": 40.43,
+   "net_contracts": -340137,
+   "pctile_5y": 55.0
+  },
+  {
+   "date": "2015-12-08",
+   "net_pct_oi": -9.68,
+   "gross_pct_oi": 40.53,
+   "net_contracts": -283996,
+   "pctile_5y": 77.7
+  },
+  {
+   "date": "2015-12-15",
+   "net_pct_oi": -6.81,
+   "gross_pct_oi": 36.4,
+   "net_contracts": -214189,
+   "pctile_5y": 90.8
+  },
+  {
+   "date": "2015-12-22",
+   "net_pct_oi": -10.54,
+   "gross_pct_oi": 39.4,
+   "net_contracts": -268883,
+   "pctile_5y": 69.6
+  },
+  {
+   "date": "2015-12-29",
+   "net_pct_oi": -11.45,
+   "gross_pct_oi": 38.31,
+   "net_contracts": -286875,
+   "pctile_5y": 56.2
+  },
+  {
+   "date": "2016-01-05",
+   "net_pct_oi": -11.79,
+   "gross_pct_oi": 37.24,
+   "net_contracts": -303466,
+   "pctile_5y": 53.1
+  },
+  {
+   "date": "2016-01-12",
+   "net_pct_oi": -9.69,
+   "gross_pct_oi": 33.86,
+   "net_contracts": -266050,
+   "pctile_5y": 77.3
+  },
+  {
+   "date": "2016-01-19",
+   "net_pct_oi": -14.14,
+   "gross_pct_oi": 36.0,
+   "net_contracts": -404994,
+   "pctile_5y": 28.8
+  },
+  {
+   "date": "2016-01-26",
+   "net_pct_oi": -12.17,
+   "gross_pct_oi": 38.37,
+   "net_contracts": -352821,
+   "pctile_5y": 48.8
+  },
+  {
+   "date": "2016-02-02",
+   "net_pct_oi": -14.7,
+   "gross_pct_oi": 37.88,
+   "net_contracts": -439354,
+   "pctile_5y": 23.8
+  },
+  {
+   "date": "2016-02-09",
+   "net_pct_oi": -12.38,
+   "gross_pct_oi": 35.14,
+   "net_contracts": -379593,
+   "pctile_5y": 47.7
+  },
+  {
+   "date": "2016-02-16",
+   "net_pct_oi": -12.47,
+   "gross_pct_oi": 36.68,
+   "net_contracts": -386713,
+   "pctile_5y": 46.9
+  },
+  {
+   "date": "2016-02-23",
+   "net_pct_oi": -12.12,
+   "gross_pct_oi": 35.52,
+   "net_contracts": -374936,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2016-03-01",
+   "net_pct_oi": -11.81,
+   "gross_pct_oi": 35.46,
+   "net_contracts": -371951,
+   "pctile_5y": 54.6
+  },
+  {
+   "date": "2016-03-08",
+   "net_pct_oi": -12.58,
+   "gross_pct_oi": 36.36,
+   "net_contracts": -411691,
+   "pctile_5y": 44.6
+  },
+  {
+   "date": "2016-03-15",
+   "net_pct_oi": -10.84,
+   "gross_pct_oi": 35.2,
+   "net_contracts": -368045,
+   "pctile_5y": 65.8
+  },
+  {
+   "date": "2016-03-22",
+   "net_pct_oi": -12.53,
+   "gross_pct_oi": 37.86,
+   "net_contracts": -353555,
+   "pctile_5y": 45.4
+  },
+  {
+   "date": "2016-03-29",
+   "net_pct_oi": -12.55,
+   "gross_pct_oi": 38.24,
+   "net_contracts": -357527,
+   "pctile_5y": 45.0
+  },
+  {
+   "date": "2016-04-05",
+   "net_pct_oi": -10.94,
+   "gross_pct_oi": 39.47,
+   "net_contracts": -313764,
+   "pctile_5y": 62.7
+  },
+  {
+   "date": "2016-04-12",
+   "net_pct_oi": -10.95,
+   "gross_pct_oi": 38.22,
+   "net_contracts": -312815,
+   "pctile_5y": 62.3
+  },
+  {
+   "date": "2016-04-19",
+   "net_pct_oi": -10.27,
+   "gross_pct_oi": 39.93,
+   "net_contracts": -295156,
+   "pctile_5y": 73.5
+  },
+  {
+   "date": "2016-04-26",
+   "net_pct_oi": -7.76,
+   "gross_pct_oi": 39.83,
+   "net_contracts": -222564,
+   "pctile_5y": 88.5
+  },
+  {
+   "date": "2016-05-03",
+   "net_pct_oi": -8.0,
+   "gross_pct_oi": 39.18,
+   "net_contracts": -225010,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2016-05-10",
+   "net_pct_oi": -9.03,
+   "gross_pct_oi": 39.69,
+   "net_contracts": -258680,
+   "pctile_5y": 82.7
+  },
+  {
+   "date": "2016-05-17",
+   "net_pct_oi": -11.15,
+   "gross_pct_oi": 39.78,
+   "net_contracts": -317763,
+   "pctile_5y": 59.6
+  },
+  {
+   "date": "2016-05-24",
+   "net_pct_oi": -10.88,
+   "gross_pct_oi": 44.0,
+   "net_contracts": -323611,
+   "pctile_5y": 62.7
+  },
+  {
+   "date": "2016-05-31",
+   "net_pct_oi": -11.56,
+   "gross_pct_oi": 44.01,
+   "net_contracts": -345759,
+   "pctile_5y": 54.6
+  },
+  {
+   "date": "2016-06-07",
+   "net_pct_oi": -14.08,
+   "gross_pct_oi": 44.32,
+   "net_contracts": -439735,
+   "pctile_5y": 26.2
+  },
+  {
+   "date": "2016-06-14",
+   "net_pct_oi": -9.16,
+   "gross_pct_oi": 38.3,
+   "net_contracts": -305976,
+   "pctile_5y": 81.2
+  },
+  {
+   "date": "2016-06-21",
+   "net_pct_oi": -12.74,
+   "gross_pct_oi": 38.13,
+   "net_contracts": -354450,
+   "pctile_5y": 39.2
+  },
+  {
+   "date": "2016-06-28",
+   "net_pct_oi": -14.0,
+   "gross_pct_oi": 38.13,
+   "net_contracts": -413150,
+   "pctile_5y": 26.9
+  },
+  {
+   "date": "2016-07-05",
+   "net_pct_oi": -15.26,
+   "gross_pct_oi": 38.49,
+   "net_contracts": -458287,
+   "pctile_5y": 16.5
+  },
+  {
+   "date": "2016-07-12",
+   "net_pct_oi": -12.09,
+   "gross_pct_oi": 38.55,
+   "net_contracts": -359029,
+   "pctile_5y": 48.1
+  },
+  {
+   "date": "2016-07-19",
+   "net_pct_oi": -10.72,
+   "gross_pct_oi": 38.68,
+   "net_contracts": -317903,
+   "pctile_5y": 65.8
+  },
+  {
+   "date": "2016-07-26",
+   "net_pct_oi": -10.59,
+   "gross_pct_oi": 39.48,
+   "net_contracts": -313901,
+   "pctile_5y": 66.5
+  },
+  {
+   "date": "2016-08-02",
+   "net_pct_oi": -11.17,
+   "gross_pct_oi": 40.93,
+   "net_contracts": -328614,
+   "pctile_5y": 58.5
+  },
+  {
+   "date": "2016-08-09",
+   "net_pct_oi": -11.28,
+   "gross_pct_oi": 39.34,
+   "net_contracts": -329460,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2016-08-16",
+   "net_pct_oi": -9.89,
+   "gross_pct_oi": 38.75,
+   "net_contracts": -291128,
+   "pctile_5y": 75.4
+  },
+  {
+   "date": "2016-08-23",
+   "net_pct_oi": -8.56,
+   "gross_pct_oi": 39.81,
+   "net_contracts": -257076,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2016-08-30",
+   "net_pct_oi": -7.73,
+   "gross_pct_oi": 38.77,
+   "net_contracts": -235967,
+   "pctile_5y": 89.2
+  },
+  {
+   "date": "2016-09-06",
+   "net_pct_oi": -8.31,
+   "gross_pct_oi": 37.67,
+   "net_contracts": -262005,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2016-09-13",
+   "net_pct_oi": -7.72,
+   "gross_pct_oi": 33.06,
+   "net_contracts": -271440,
+   "pctile_5y": 89.6
+  },
+  {
+   "date": "2016-09-20",
+   "net_pct_oi": -12.87,
+   "gross_pct_oi": 36.52,
+   "net_contracts": -373040,
+   "pctile_5y": 36.5
+  },
+  {
+   "date": "2016-09-27",
+   "net_pct_oi": -14.54,
+   "gross_pct_oi": 38.09,
+   "net_contracts": -419894,
+   "pctile_5y": 18.8
+  },
+  {
+   "date": "2016-10-04",
+   "net_pct_oi": -14.84,
+   "gross_pct_oi": 39.85,
+   "net_contracts": -434176,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2016-10-11",
+   "net_pct_oi": -15.42,
+   "gross_pct_oi": 39.09,
+   "net_contracts": -454159,
+   "pctile_5y": 15.0
+  },
+  {
+   "date": "2016-10-18",
+   "net_pct_oi": -13.14,
+   "gross_pct_oi": 37.39,
+   "net_contracts": -387092,
+   "pctile_5y": 34.2
+  },
+  {
+   "date": "2016-10-25",
+   "net_pct_oi": -13.29,
+   "gross_pct_oi": 38.99,
+   "net_contracts": -398752,
+   "pctile_5y": 32.7
+  },
+  {
+   "date": "2016-11-01",
+   "net_pct_oi": -10.04,
+   "gross_pct_oi": 37.2,
+   "net_contracts": -299866,
+   "pctile_5y": 73.8
+  },
+  {
+   "date": "2016-11-08",
+   "net_pct_oi": -6.77,
+   "gross_pct_oi": 37.0,
+   "net_contracts": -198349,
+   "pctile_5y": 92.3
+  },
+  {
+   "date": "2016-11-15",
+   "net_pct_oi": -7.93,
+   "gross_pct_oi": 37.12,
+   "net_contracts": -231137,
+   "pctile_5y": 88.1
+  },
+  {
+   "date": "2016-11-22",
+   "net_pct_oi": -8.44,
+   "gross_pct_oi": 37.0,
+   "net_contracts": -256255,
+   "pctile_5y": 86.5
+  },
+  {
+   "date": "2016-11-29",
+   "net_pct_oi": -9.76,
+   "gross_pct_oi": 37.41,
+   "net_contracts": -300794,
+   "pctile_5y": 76.5
+  },
+  {
+   "date": "2016-12-06",
+   "net_pct_oi": -8.21,
+   "gross_pct_oi": 35.31,
+   "net_contracts": -250537,
+   "pctile_5y": 87.3
+  },
+  {
+   "date": "2016-12-13",
+   "net_pct_oi": -9.31,
+   "gross_pct_oi": 35.15,
+   "net_contracts": -315664,
+   "pctile_5y": 80.4
+  },
+  {
+   "date": "2016-12-20",
+   "net_pct_oi": -8.12,
+   "gross_pct_oi": 32.53,
+   "net_contracts": -223850,
+   "pctile_5y": 88.1
+  },
+  {
+   "date": "2016-12-27",
+   "net_pct_oi": -6.24,
+   "gross_pct_oi": 32.51,
+   "net_contracts": -171815,
+   "pctile_5y": 94.2
+  },
+  {
+   "date": "2017-01-03",
+   "net_pct_oi": -3.58,
+   "gross_pct_oi": 33.02,
+   "net_contracts": -100558,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2017-01-10",
+   "net_pct_oi": -6.78,
+   "gross_pct_oi": 34.51,
+   "net_contracts": -192064,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2017-01-17",
+   "net_pct_oi": -9.48,
+   "gross_pct_oi": 35.11,
+   "net_contracts": -266399,
+   "pctile_5y": 77.3
+  },
+  {
+   "date": "2017-01-24",
+   "net_pct_oi": -9.04,
+   "gross_pct_oi": 35.98,
+   "net_contracts": -259390,
+   "pctile_5y": 80.8
+  },
+  {
+   "date": "2017-01-31",
+   "net_pct_oi": -7.62,
+   "gross_pct_oi": 35.27,
+   "net_contracts": -216265,
+   "pctile_5y": 88.8
+  },
+  {
+   "date": "2017-02-07",
+   "net_pct_oi": -8.3,
+   "gross_pct_oi": 35.13,
+   "net_contracts": -239875,
+   "pctile_5y": 85.4
+  },
+  {
+   "date": "2017-02-14",
+   "net_pct_oi": -7.15,
+   "gross_pct_oi": 33.89,
+   "net_contracts": -215944,
+   "pctile_5y": 89.6
+  },
+  {
+   "date": "2017-02-21",
+   "net_pct_oi": -5.46,
+   "gross_pct_oi": 33.84,
+   "net_contracts": -166826,
+   "pctile_5y": 95.0
+  },
+  {
+   "date": "2017-02-28",
+   "net_pct_oi": -5.86,
+   "gross_pct_oi": 35.07,
+   "net_contracts": -182595,
+   "pctile_5y": 93.8
+  },
+  {
+   "date": "2017-03-07",
+   "net_pct_oi": -2.4,
+   "gross_pct_oi": 33.35,
+   "net_contracts": -77706,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2017-03-14",
+   "net_pct_oi": -3.29,
+   "gross_pct_oi": 31.27,
+   "net_contracts": -116692,
+   "pctile_5y": 98.8
+  },
+  {
+   "date": "2017-03-21",
+   "net_pct_oi": -8.96,
+   "gross_pct_oi": 34.43,
+   "net_contracts": -256933,
+   "pctile_5y": 79.6
+  },
+  {
+   "date": "2017-03-28",
+   "net_pct_oi": -7.83,
+   "gross_pct_oi": 35.14,
+   "net_contracts": -225885,
+   "pctile_5y": 85.4
+  },
+  {
+   "date": "2017-04-04",
+   "net_pct_oi": -6.75,
+   "gross_pct_oi": 33.7,
+   "net_contracts": -192624,
+   "pctile_5y": 90.8
+  },
+  {
+   "date": "2017-04-11",
+   "net_pct_oi": -6.33,
+   "gross_pct_oi": 34.74,
+   "net_contracts": -182759,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2017-04-18",
+   "net_pct_oi": -6.77,
+   "gross_pct_oi": 35.57,
+   "net_contracts": -197417,
+   "pctile_5y": 89.6
+  },
+  {
+   "date": "2017-04-25",
+   "net_pct_oi": -6.87,
+   "gross_pct_oi": 38.32,
+   "net_contracts": -203106,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2017-05-02",
+   "net_pct_oi": -7.09,
+   "gross_pct_oi": 36.95,
+   "net_contracts": -209847,
+   "pctile_5y": 86.5
+  },
+  {
+   "date": "2017-05-09",
+   "net_pct_oi": -6.4,
+   "gross_pct_oi": 37.48,
+   "net_contracts": -194572,
+   "pctile_5y": 91.5
+  },
+  {
+   "date": "2017-05-16",
+   "net_pct_oi": -7.28,
+   "gross_pct_oi": 36.57,
+   "net_contracts": -223038,
+   "pctile_5y": 85.0
+  },
+  {
+   "date": "2017-05-23",
+   "net_pct_oi": -6.25,
+   "gross_pct_oi": 38.24,
+   "net_contracts": -191993,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2017-05-30",
+   "net_pct_oi": -5.94,
+   "gross_pct_oi": 39.39,
+   "net_contracts": -183452,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2017-06-06",
+   "net_pct_oi": -5.78,
+   "gross_pct_oi": 39.07,
+   "net_contracts": -181600,
+   "pctile_5y": 93.5
+  },
+  {
+   "date": "2017-06-13",
+   "net_pct_oi": -5.13,
+   "gross_pct_oi": 34.83,
+   "net_contracts": -178093,
+   "pctile_5y": 94.6
+  },
+  {
+   "date": "2017-06-20",
+   "net_pct_oi": -9.7,
+   "gross_pct_oi": 32.09,
+   "net_contracts": -273895,
+   "pctile_5y": 66.5
+  },
+  {
+   "date": "2017-06-27",
+   "net_pct_oi": -7.89,
+   "gross_pct_oi": 32.49,
+   "net_contracts": -226950,
+   "pctile_5y": 80.8
+  },
+  {
+   "date": "2017-07-03",
+   "net_pct_oi": -4.61,
+   "gross_pct_oi": 29.66,
+   "net_contracts": -131414,
+   "pctile_5y": 95.8
+  },
+  {
+   "date": "2017-07-11",
+   "net_pct_oi": -4.34,
+   "gross_pct_oi": 29.91,
+   "net_contracts": -123333,
+   "pctile_5y": 96.9
+  },
+  {
+   "date": "2017-07-18",
+   "net_pct_oi": -4.96,
+   "gross_pct_oi": 32.14,
+   "net_contracts": -144532,
+   "pctile_5y": 93.8
+  },
+  {
+   "date": "2017-07-25",
+   "net_pct_oi": -5.26,
+   "gross_pct_oi": 32.58,
+   "net_contracts": -157571,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2017-08-01",
+   "net_pct_oi": -7.88,
+   "gross_pct_oi": 33.41,
+   "net_contracts": -241207,
+   "pctile_5y": 79.2
+  },
+  {
+   "date": "2017-08-08",
+   "net_pct_oi": -8.76,
+   "gross_pct_oi": 32.84,
+   "net_contracts": -272811,
+   "pctile_5y": 73.1
+  },
+  {
+   "date": "2017-08-15",
+   "net_pct_oi": -4.87,
+   "gross_pct_oi": 31.76,
+   "net_contracts": -154314,
+   "pctile_5y": 94.2
+  },
+  {
+   "date": "2017-08-22",
+   "net_pct_oi": -3.44,
+   "gross_pct_oi": 33.28,
+   "net_contracts": -111091,
+   "pctile_5y": 98.5
+  },
+  {
+   "date": "2017-08-29",
+   "net_pct_oi": -2.2,
+   "gross_pct_oi": 33.15,
+   "net_contracts": -72686,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2017-09-05",
+   "net_pct_oi": -3.67,
+   "gross_pct_oi": 31.72,
+   "net_contracts": -122154,
+   "pctile_5y": 96.9
+  },
+  {
+   "date": "2017-09-12",
+   "net_pct_oi": -3.93,
+   "gross_pct_oi": 29.39,
+   "net_contracts": -145218,
+   "pctile_5y": 96.2
+  },
+  {
+   "date": "2017-09-19",
+   "net_pct_oi": -9.53,
+   "gross_pct_oi": 31.92,
+   "net_contracts": -294398,
+   "pctile_5y": 63.8
+  },
+  {
+   "date": "2017-09-26",
+   "net_pct_oi": -9.28,
+   "gross_pct_oi": 32.15,
+   "net_contracts": -284130,
+   "pctile_5y": 66.5
+  },
+  {
+   "date": "2017-10-03",
+   "net_pct_oi": -7.09,
+   "gross_pct_oi": 32.25,
+   "net_contracts": -213639,
+   "pctile_5y": 81.2
+  },
+  {
+   "date": "2017-10-10",
+   "net_pct_oi": -6.14,
+   "gross_pct_oi": 32.41,
+   "net_contracts": -188407,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2017-10-17",
+   "net_pct_oi": -6.02,
+   "gross_pct_oi": 31.51,
+   "net_contracts": -185452,
+   "pctile_5y": 88.1
+  },
+  {
+   "date": "2017-10-24",
+   "net_pct_oi": -5.18,
+   "gross_pct_oi": 31.6,
+   "net_contracts": -163828,
+   "pctile_5y": 90.8
+  },
+  {
+   "date": "2017-10-31",
+   "net_pct_oi": -3.78,
+   "gross_pct_oi": 31.4,
+   "net_contracts": -120417,
+   "pctile_5y": 96.5
+  },
+  {
+   "date": "2017-11-07",
+   "net_pct_oi": -4.79,
+   "gross_pct_oi": 34.67,
+   "net_contracts": -155483,
+   "pctile_5y": 92.3
+  },
+  {
+   "date": "2017-11-14",
+   "net_pct_oi": -3.6,
+   "gross_pct_oi": 34.35,
+   "net_contracts": -117504,
+   "pctile_5y": 96.9
+  },
+  {
+   "date": "2017-11-21",
+   "net_pct_oi": -3.25,
+   "gross_pct_oi": 34.6,
+   "net_contracts": -108220,
+   "pctile_5y": 98.5
+  },
+  {
+   "date": "2017-11-28",
+   "net_pct_oi": -3.48,
+   "gross_pct_oi": 35.29,
+   "net_contracts": -117742,
+   "pctile_5y": 97.3
+  },
+  {
+   "date": "2017-12-05",
+   "net_pct_oi": -1.95,
+   "gross_pct_oi": 34.71,
+   "net_contracts": -68643,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2017-12-12",
+   "net_pct_oi": -4.17,
+   "gross_pct_oi": 29.47,
+   "net_contracts": -159787,
+   "pctile_5y": 93.5
+  },
+  {
+   "date": "2017-12-19",
+   "net_pct_oi": -5.16,
+   "gross_pct_oi": 32.09,
+   "net_contracts": -154044,
+   "pctile_5y": 89.2
+  },
+  {
+   "date": "2017-12-26",
+   "net_pct_oi": -4.89,
+   "gross_pct_oi": 32.38,
+   "net_contracts": -149636,
+   "pctile_5y": 90.4
+  },
+  {
+   "date": "2018-01-02",
+   "net_pct_oi": -5.02,
+   "gross_pct_oi": 27.89,
+   "net_contracts": -153031,
+   "pctile_5y": 89.2
+  },
+  {
+   "date": "2018-01-09",
+   "net_pct_oi": -7.9,
+   "gross_pct_oi": 29.97,
+   "net_contracts": -256217,
+   "pctile_5y": 72.7
+  },
+  {
+   "date": "2018-01-16",
+   "net_pct_oi": -5.55,
+   "gross_pct_oi": 31.21,
+   "net_contracts": -184491,
+   "pctile_5y": 86.5
+  },
+  {
+   "date": "2018-01-23",
+   "net_pct_oi": -3.63,
+   "gross_pct_oi": 31.73,
+   "net_contracts": -124009,
+   "pctile_5y": 95.4
+  },
+  {
+   "date": "2018-01-30",
+   "net_pct_oi": -0.82,
+   "gross_pct_oi": 30.8,
+   "net_contracts": -27916,
+   "pctile_5y": 99.6
+  },
+  {
+   "date": "2018-02-06",
+   "net_pct_oi": 2.03,
+   "gross_pct_oi": 30.48,
+   "net_contracts": 69679,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2018-02-13",
+   "net_pct_oi": -0.57,
+   "gross_pct_oi": 28.7,
+   "net_contracts": -19081,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2018-02-20",
+   "net_pct_oi": -3.52,
+   "gross_pct_oi": 28.7,
+   "net_contracts": -117065,
+   "pctile_5y": 95.4
+  },
+  {
+   "date": "2018-02-27",
+   "net_pct_oi": -3.81,
+   "gross_pct_oi": 28.56,
+   "net_contracts": -127011,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2018-03-06",
+   "net_pct_oi": -1.6,
+   "gross_pct_oi": 28.37,
+   "net_contracts": -53162,
+   "pctile_5y": 98.1
+  },
+  {
+   "date": "2018-03-13",
+   "net_pct_oi": -2.22,
+   "gross_pct_oi": 26.69,
+   "net_contracts": -83711,
+   "pctile_5y": 96.9
+  },
+  {
+   "date": "2018-03-20",
+   "net_pct_oi": -4.02,
+   "gross_pct_oi": 28.24,
+   "net_contracts": -110920,
+   "pctile_5y": 90.8
+  },
+  {
+   "date": "2018-03-27",
+   "net_pct_oi": 0.67,
+   "gross_pct_oi": 27.82,
+   "net_contracts": 20021,
+   "pctile_5y": 99.6
+  },
+  {
+   "date": "2018-04-03",
+   "net_pct_oi": -0.13,
+   "gross_pct_oi": 27.54,
+   "net_contracts": -4085,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2018-04-10",
+   "net_pct_oi": -1.23,
+   "gross_pct_oi": 27.42,
+   "net_contracts": -37139,
+   "pctile_5y": 97.3
+  },
+  {
+   "date": "2018-04-17",
+   "net_pct_oi": -1.99,
+   "gross_pct_oi": 26.58,
+   "net_contracts": -59762,
+   "pctile_5y": 96.2
+  },
+  {
+   "date": "2018-04-24",
+   "net_pct_oi": -0.61,
+   "gross_pct_oi": 28.56,
+   "net_contracts": -18416,
+   "pctile_5y": 98.1
+  },
+  {
+   "date": "2018-05-01",
+   "net_pct_oi": 2.79,
+   "gross_pct_oi": 27.19,
+   "net_contracts": 83570,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2018-05-08",
+   "net_pct_oi": -0.16,
+   "gross_pct_oi": 26.66,
+   "net_contracts": -4792,
+   "pctile_5y": 98.5
+  },
+  {
+   "date": "2018-05-15",
+   "net_pct_oi": -0.64,
+   "gross_pct_oi": 26.92,
+   "net_contracts": -19599,
+   "pctile_5y": 96.9
+  },
+  {
+   "date": "2018-05-22",
+   "net_pct_oi": -0.68,
+   "gross_pct_oi": 26.67,
+   "net_contracts": -21414,
+   "pctile_5y": 96.5
+  },
+  {
+   "date": "2018-05-29",
+   "net_pct_oi": -2.04,
+   "gross_pct_oi": 27.32,
+   "net_contracts": -65435,
+   "pctile_5y": 93.8
+  },
+  {
+   "date": "2018-06-05",
+   "net_pct_oi": -2.64,
+   "gross_pct_oi": 24.85,
+   "net_contracts": -85642,
+   "pctile_5y": 92.3
+  },
+  {
+   "date": "2018-06-12",
+   "net_pct_oi": -2.86,
+   "gross_pct_oi": 24.65,
+   "net_contracts": -97444,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2018-06-19",
+   "net_pct_oi": -3.67,
+   "gross_pct_oi": 27.13,
+   "net_contracts": -98399,
+   "pctile_5y": 87.7
+  },
+  {
+   "date": "2018-06-26",
+   "net_pct_oi": -3.49,
+   "gross_pct_oi": 28.49,
+   "net_contracts": -93735,
+   "pctile_5y": 90.0
+  },
+  {
+   "date": "2018-07-03",
+   "net_pct_oi": -3.42,
+   "gross_pct_oi": 26.32,
+   "net_contracts": -91524,
+   "pctile_5y": 90.8
+  },
+  {
+   "date": "2018-07-10",
+   "net_pct_oi": -4.56,
+   "gross_pct_oi": 27.35,
+   "net_contracts": -124150,
+   "pctile_5y": 83.8
+  },
+  {
+   "date": "2018-07-17",
+   "net_pct_oi": -5.41,
+   "gross_pct_oi": 28.59,
+   "net_contracts": -150118,
+   "pctile_5y": 77.3
+  },
+  {
+   "date": "2018-07-24",
+   "net_pct_oi": -5.43,
+   "gross_pct_oi": 29.7,
+   "net_contracts": -150784,
+   "pctile_5y": 76.9
+  },
+  {
+   "date": "2018-07-31",
+   "net_pct_oi": -3.42,
+   "gross_pct_oi": 27.53,
+   "net_contracts": -94440,
+   "pctile_5y": 90.4
+  },
+  {
+   "date": "2018-08-07",
+   "net_pct_oi": -5.04,
+   "gross_pct_oi": 29.04,
+   "net_contracts": -142598,
+   "pctile_5y": 78.8
+  },
+  {
+   "date": "2018-08-14",
+   "net_pct_oi": -4.5,
+   "gross_pct_oi": 28.96,
+   "net_contracts": -126911,
+   "pctile_5y": 83.5
+  },
+  {
+   "date": "2018-08-21",
+   "net_pct_oi": -5.87,
+   "gross_pct_oi": 29.94,
+   "net_contracts": -166028,
+   "pctile_5y": 73.5
+  },
+  {
+   "date": "2018-08-28",
+   "net_pct_oi": -5.97,
+   "gross_pct_oi": 30.14,
+   "net_contracts": -171710,
+   "pctile_5y": 72.7
+  },
+  {
+   "date": "2018-09-04",
+   "net_pct_oi": -7.88,
+   "gross_pct_oi": 28.3,
+   "net_contracts": -228074,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2018-09-11",
+   "net_pct_oi": -7.61,
+   "gross_pct_oi": 27.56,
+   "net_contracts": -222047,
+   "pctile_5y": 62.7
+  },
+  {
+   "date": "2018-09-18",
+   "net_pct_oi": -7.11,
+   "gross_pct_oi": 21.87,
+   "net_contracts": -234534,
+   "pctile_5y": 64.2
+  },
+  {
+   "date": "2018-09-25",
+   "net_pct_oi": -9.07,
+   "gross_pct_oi": 22.56,
+   "net_contracts": -247721,
+   "pctile_5y": 52.3
+  },
+  {
+   "date": "2018-10-02",
+   "net_pct_oi": -7.82,
+   "gross_pct_oi": 22.08,
+   "net_contracts": -217539,
+   "pctile_5y": 60.4
+  },
+  {
+   "date": "2018-10-09",
+   "net_pct_oi": -5.87,
+   "gross_pct_oi": 21.66,
+   "net_contracts": -166742,
+   "pctile_5y": 73.1
+  },
+  {
+   "date": "2018-10-16",
+   "net_pct_oi": -0.85,
+   "gross_pct_oi": 22.02,
+   "net_contracts": -24449,
+   "pctile_5y": 95.8
+  },
+  {
+   "date": "2018-10-23",
+   "net_pct_oi": -2.13,
+   "gross_pct_oi": 25.32,
+   "net_contracts": -62258,
+   "pctile_5y": 93.1
+  },
+  {
+   "date": "2018-10-30",
+   "net_pct_oi": -0.97,
+   "gross_pct_oi": 26.53,
+   "net_contracts": -29018,
+   "pctile_5y": 95.4
+  },
+  {
+   "date": "2018-11-06",
+   "net_pct_oi": -3.68,
+   "gross_pct_oi": 23.99,
+   "net_contracts": -108226,
+   "pctile_5y": 85.0
+  },
+  {
+   "date": "2018-11-13",
+   "net_pct_oi": -4.48,
+   "gross_pct_oi": 23.72,
+   "net_contracts": -132955,
+   "pctile_5y": 81.9
+  },
+  {
+   "date": "2018-11-20",
+   "net_pct_oi": -2.49,
+   "gross_pct_oi": 22.31,
+   "net_contracts": -75876,
+   "pctile_5y": 91.2
+  },
+  {
+   "date": "2018-11-27",
+   "net_pct_oi": -1.61,
+   "gross_pct_oi": 23.21,
+   "net_contracts": -48787,
+   "pctile_5y": 93.8
+  },
+  {
+   "date": "2018-12-04",
+   "net_pct_oi": -3.65,
+   "gross_pct_oi": 23.51,
+   "net_contracts": -111993,
+   "pctile_5y": 85.4
+  },
+  {
+   "date": "2018-12-11",
+   "net_pct_oi": -0.54,
+   "gross_pct_oi": 23.48,
+   "net_contracts": -16928,
+   "pctile_5y": 97.7
+  },
+  {
+   "date": "2018-12-18",
+   "net_pct_oi": 1.48,
+   "gross_pct_oi": 23.65,
+   "net_contracts": 47777,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2018-12-24",
+   "net_pct_oi": 5.31,
+   "gross_pct_oi": 25.78,
+   "net_contracts": 149057,
+   "pctile_5y": 100.0
+  },
+  {
+   "date": "2018-12-31",
+   "net_pct_oi": 0.4,
+   "gross_pct_oi": 21.57,
+   "net_contracts": 10815,
+   "pctile_5y": 98.1
+  },
+  {
+   "date": "2019-01-08",
+   "net_pct_oi": -2.14,
+   "gross_pct_oi": 20.12,
+   "net_contracts": -56227,
+   "pctile_5y": 90.8
+  },
+  {
+   "date": "2019-01-15",
+   "net_pct_oi": -4.31,
+   "gross_pct_oi": 20.85,
+   "net_contracts": -114427,
+   "pctile_5y": 80.0
+  },
+  {
+   "date": "2019-01-22",
+   "net_pct_oi": -5.32,
+   "gross_pct_oi": 23.88,
+   "net_contracts": -142469,
+   "pctile_5y": 73.5
+  },
+  {
+   "date": "2019-01-29",
+   "net_pct_oi": -3.87,
+   "gross_pct_oi": 24.85,
+   "net_contracts": -104350,
+   "pctile_5y": 81.2
+  },
+  {
+   "date": "2019-02-05",
+   "net_pct_oi": -6.99,
+   "gross_pct_oi": 24.91,
+   "net_contracts": -185377,
+   "pctile_5y": 62.3
+  },
+  {
+   "date": "2019-02-12",
+   "net_pct_oi": -6.74,
+   "gross_pct_oi": 22.41,
+   "net_contracts": -178450,
+   "pctile_5y": 65.8
+  },
+  {
+   "date": "2019-02-19",
+   "net_pct_oi": -7.47,
+   "gross_pct_oi": 22.88,
+   "net_contracts": -196301,
+   "pctile_5y": 59.2
+  },
+  {
+   "date": "2019-02-26",
+   "net_pct_oi": -8.09,
+   "gross_pct_oi": 23.35,
+   "net_contracts": -218469,
+   "pctile_5y": 53.8
+  },
+  {
+   "date": "2019-03-05",
+   "net_pct_oi": -7.32,
+   "gross_pct_oi": 24.98,
+   "net_contracts": -192128,
+   "pctile_5y": 59.6
+  },
+  {
+   "date": "2019-03-12",
+   "net_pct_oi": -5.98,
+   "gross_pct_oi": 20.97,
+   "net_contracts": -172279,
+   "pctile_5y": 68.8
+  },
+  {
+   "date": "2019-03-19",
+   "net_pct_oi": -8.14,
+   "gross_pct_oi": 23.88,
+   "net_contracts": -203264,
+   "pctile_5y": 51.9
+  },
+  {
+   "date": "2019-03-26",
+   "net_pct_oi": -5.69,
+   "gross_pct_oi": 23.33,
+   "net_contracts": -142568,
+   "pctile_5y": 71.2
+  },
+  {
+   "date": "2019-04-02",
+   "net_pct_oi": -7.04,
+   "gross_pct_oi": 23.96,
+   "net_contracts": -177920,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2019-04-09",
+   "net_pct_oi": -7.36,
+   "gross_pct_oi": 24.85,
+   "net_contracts": -188370,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2019-04-16",
+   "net_pct_oi": -7.17,
+   "gross_pct_oi": 25.31,
+   "net_contracts": -188014,
+   "pctile_5y": 58.8
+  },
+  {
+   "date": "2019-04-23",
+   "net_pct_oi": -4.95,
+   "gross_pct_oi": 25.62,
+   "net_contracts": -132764,
+   "pctile_5y": 75.8
+  },
+  {
+   "date": "2019-04-30",
+   "net_pct_oi": -3.25,
+   "gross_pct_oi": 23.09,
+   "net_contracts": -85743,
+   "pctile_5y": 88.1
+  },
+  {
+   "date": "2019-05-07",
+   "net_pct_oi": -2.46,
+   "gross_pct_oi": 22.72,
+   "net_contracts": -65002,
+   "pctile_5y": 89.2
+  },
+  {
+   "date": "2019-05-14",
+   "net_pct_oi": -4.19,
+   "gross_pct_oi": 23.8,
+   "net_contracts": -111395,
+   "pctile_5y": 78.8
+  },
+  {
+   "date": "2019-05-21",
+   "net_pct_oi": -4.66,
+   "gross_pct_oi": 23.55,
+   "net_contracts": -123616,
+   "pctile_5y": 75.8
+  },
+  {
+   "date": "2019-05-28",
+   "net_pct_oi": -3.71,
+   "gross_pct_oi": 24.16,
+   "net_contracts": -99883,
+   "pctile_5y": 81.5
+  },
+  {
+   "date": "2019-06-04",
+   "net_pct_oi": -2.53,
+   "gross_pct_oi": 25.33,
+   "net_contracts": -68549,
+   "pctile_5y": 88.5
+  },
+  {
+   "date": "2019-06-11",
+   "net_pct_oi": -6.98,
+   "gross_pct_oi": 23.48,
+   "net_contracts": -190501,
+   "pctile_5y": 58.5
+  },
+  {
+   "date": "2019-06-18",
+   "net_pct_oi": -7.2,
+   "gross_pct_oi": 20.98,
+   "net_contracts": -220876,
+   "pctile_5y": 55.4
+  },
+  {
+   "date": "2019-06-25",
+   "net_pct_oi": -10.05,
+   "gross_pct_oi": 22.6,
+   "net_contracts": -248044,
+   "pctile_5y": 34.6
+  },
+  {
+   "date": "2019-07-02",
+   "net_pct_oi": -9.79,
+   "gross_pct_oi": 24.04,
+   "net_contracts": -249288,
+   "pctile_5y": 36.2
+  },
+  {
+   "date": "2019-07-09",
+   "net_pct_oi": -10.65,
+   "gross_pct_oi": 23.58,
+   "net_contracts": -273276,
+   "pctile_5y": 31.5
+  },
+  {
+   "date": "2019-07-16",
+   "net_pct_oi": -10.26,
+   "gross_pct_oi": 23.54,
+   "net_contracts": -270972,
+   "pctile_5y": 33.5
+  },
+  {
+   "date": "2019-07-23",
+   "net_pct_oi": -8.1,
+   "gross_pct_oi": 22.41,
+   "net_contracts": -213781,
+   "pctile_5y": 47.7
+  },
+  {
+   "date": "2019-07-30",
+   "net_pct_oi": -8.32,
+   "gross_pct_oi": 22.18,
+   "net_contracts": -219687,
+   "pctile_5y": 45.0
+  },
+  {
+   "date": "2019-08-06",
+   "net_pct_oi": -6.62,
+   "gross_pct_oi": 20.17,
+   "net_contracts": -172383,
+   "pctile_5y": 62.3
+  },
+  {
+   "date": "2019-08-13",
+   "net_pct_oi": -9.84,
+   "gross_pct_oi": 19.64,
+   "net_contracts": -251461,
+   "pctile_5y": 34.6
+  },
+  {
+   "date": "2019-08-20",
+   "net_pct_oi": -8.11,
+   "gross_pct_oi": 18.37,
+   "net_contracts": -208858,
+   "pctile_5y": 46.9
+  },
+  {
+   "date": "2019-08-27",
+   "net_pct_oi": -9.17,
+   "gross_pct_oi": 19.53,
+   "net_contracts": -238459,
+   "pctile_5y": 40.0
+  },
+  {
+   "date": "2019-09-03",
+   "net_pct_oi": -10.5,
+   "gross_pct_oi": 21.1,
+   "net_contracts": -275063,
+   "pctile_5y": 29.6
+  },
+  {
+   "date": "2019-09-10",
+   "net_pct_oi": -10.5,
+   "gross_pct_oi": 22.2,
+   "net_contracts": -286982,
+   "pctile_5y": 29.6
+  },
+  {
+   "date": "2019-09-17",
+   "net_pct_oi": -8.15,
+   "gross_pct_oi": 20.33,
+   "net_contracts": -241744,
+   "pctile_5y": 45.4
+  },
+  {
+   "date": "2019-09-24",
+   "net_pct_oi": -7.85,
+   "gross_pct_oi": 19.63,
+   "net_contracts": -194538,
+   "pctile_5y": 50.0
+  },
+  {
+   "date": "2019-10-01",
+   "net_pct_oi": -6.68,
+   "gross_pct_oi": 18.48,
+   "net_contracts": -165424,
+   "pctile_5y": 61.9
+  },
+  {
+   "date": "2019-10-08",
+   "net_pct_oi": -5.2,
+   "gross_pct_oi": 18.69,
+   "net_contracts": -129519,
+   "pctile_5y": 70.8
+  },
+  {
+   "date": "2019-10-15",
+   "net_pct_oi": -7.83,
+   "gross_pct_oi": 20.96,
+   "net_contracts": -197914,
+   "pctile_5y": 49.6
+  },
+  {
+   "date": "2019-10-22",
+   "net_pct_oi": -8.46,
+   "gross_pct_oi": 22.2,
+   "net_contracts": -214280,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2019-10-29",
+   "net_pct_oi": -8.79,
+   "gross_pct_oi": 22.72,
+   "net_contracts": -230748,
+   "pctile_5y": 39.6
+  },
+  {
+   "date": "2019-11-05",
+   "net_pct_oi": -10.41,
+   "gross_pct_oi": 24.26,
+   "net_contracts": -278791,
+   "pctile_5y": 27.3
+  },
+  {
+   "date": "2019-11-12",
+   "net_pct_oi": -10.35,
+   "gross_pct_oi": 23.7,
+   "net_contracts": -284638,
+   "pctile_5y": 28.1
+  },
+  {
+   "date": "2019-11-19",
+   "net_pct_oi": -10.41,
+   "gross_pct_oi": 23.5,
+   "net_contracts": -290727,
+   "pctile_5y": 27.7
+  },
+  {
+   "date": "2019-11-26",
+   "net_pct_oi": -10.34,
+   "gross_pct_oi": 24.65,
+   "net_contracts": -298617,
+   "pctile_5y": 28.8
+  },
+  {
+   "date": "2019-12-03",
+   "net_pct_oi": -7.89,
+   "gross_pct_oi": 22.64,
+   "net_contracts": -228341,
+   "pctile_5y": 47.7
+  },
+  {
+   "date": "2019-12-10",
+   "net_pct_oi": -7.81,
+   "gross_pct_oi": 22.59,
+   "net_contracts": -231381,
+   "pctile_5y": 50.8
+  },
+  {
+   "date": "2019-12-17",
+   "net_pct_oi": -5.53,
+   "gross_pct_oi": 24.42,
+   "net_contracts": -176808,
+   "pctile_5y": 69.2
+  },
+  {
+   "date": "2019-12-24",
+   "net_pct_oi": -7.72,
+   "gross_pct_oi": 27.03,
+   "net_contracts": -209606,
+   "pctile_5y": 52.3
+  },
+  {
+   "date": "2019-12-31",
+   "net_pct_oi": -6.96,
+   "gross_pct_oi": 28.53,
+   "net_contracts": -189331,
+   "pctile_5y": 58.8
+  },
+  {
+   "date": "2020-01-07",
+   "net_pct_oi": -7.02,
+   "gross_pct_oi": 29.66,
+   "net_contracts": -190292,
+   "pctile_5y": 58.1
+  },
+  {
+   "date": "2020-01-14",
+   "net_pct_oi": -8.73,
+   "gross_pct_oi": 28.22,
+   "net_contracts": -235957,
+   "pctile_5y": 41.2
+  },
+  {
+   "date": "2020-01-21",
+   "net_pct_oi": -9.29,
+   "gross_pct_oi": 29.31,
+   "net_contracts": -257716,
+   "pctile_5y": 37.3
+  },
+  {
+   "date": "2020-01-28",
+   "net_pct_oi": -8.35,
+   "gross_pct_oi": 28.36,
+   "net_contracts": -228881,
+   "pctile_5y": 43.1
+  },
+  {
+   "date": "2020-02-04",
+   "net_pct_oi": -8.14,
+   "gross_pct_oi": 27.43,
+   "net_contracts": -219482,
+   "pctile_5y": 45.0
+  },
+  {
+   "date": "2020-02-11",
+   "net_pct_oi": -10.21,
+   "gross_pct_oi": 29.22,
+   "net_contracts": -283632,
+   "pctile_5y": 30.0
+  },
+  {
+   "date": "2020-02-18",
+   "net_pct_oi": -8.52,
+   "gross_pct_oi": 27.79,
+   "net_contracts": -241878,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2020-02-25",
+   "net_pct_oi": -4.35,
+   "gross_pct_oi": 24.45,
+   "net_contracts": -123693,
+   "pctile_5y": 77.7
+  },
+  {
+   "date": "2020-03-03",
+   "net_pct_oi": -4.28,
+   "gross_pct_oi": 26.07,
+   "net_contracts": -131096,
+   "pctile_5y": 78.5
+  },
+  {
+   "date": "2020-03-10",
+   "net_pct_oi": -5.42,
+   "gross_pct_oi": 23.19,
+   "net_contracts": -186449,
+   "pctile_5y": 69.6
+  },
+  {
+   "date": "2020-03-17",
+   "net_pct_oi": -1.67,
+   "gross_pct_oi": 19.24,
+   "net_contracts": -75926,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2020-03-24",
+   "net_pct_oi": -0.1,
+   "gross_pct_oi": 21.9,
+   "net_contracts": -3446,
+   "pctile_5y": 97.7
+  },
+  {
+   "date": "2020-03-31",
+   "net_pct_oi": -3.65,
+   "gross_pct_oi": 24.26,
+   "net_contracts": -125420,
+   "pctile_5y": 81.9
+  },
+  {
+   "date": "2020-04-07",
+   "net_pct_oi": -5.01,
+   "gross_pct_oi": 23.15,
+   "net_contracts": -172824,
+   "pctile_5y": 71.9
+  },
+  {
+   "date": "2020-04-14",
+   "net_pct_oi": -8.22,
+   "gross_pct_oi": 24.97,
+   "net_contracts": -282170,
+   "pctile_5y": 41.2
+  },
+  {
+   "date": "2020-04-21",
+   "net_pct_oi": -7.13,
+   "gross_pct_oi": 24.48,
+   "net_contracts": -241636,
+   "pctile_5y": 54.2
+  },
+  {
+   "date": "2020-04-28",
+   "net_pct_oi": -9.91,
+   "gross_pct_oi": 25.12,
+   "net_contracts": -329668,
+   "pctile_5y": 28.8
+  },
+  {
+   "date": "2020-05-05",
+   "net_pct_oi": -9.31,
+   "gross_pct_oi": 24.83,
+   "net_contracts": -302013,
+   "pctile_5y": 33.1
+  },
+  {
+   "date": "2020-05-12",
+   "net_pct_oi": -10.15,
+   "gross_pct_oi": 24.48,
+   "net_contracts": -329951,
+   "pctile_5y": 27.3
+  },
+  {
+   "date": "2020-05-19",
+   "net_pct_oi": -11.22,
+   "gross_pct_oi": 25.47,
+   "net_contracts": -360437,
+   "pctile_5y": 19.2
+  },
+  {
+   "date": "2020-05-26",
+   "net_pct_oi": -13.04,
+   "gross_pct_oi": 27.13,
+   "net_contracts": -417603,
+   "pctile_5y": 10.4
+  },
+  {
+   "date": "2020-06-02",
+   "net_pct_oi": -12.21,
+   "gross_pct_oi": 29.05,
+   "net_contracts": -392468,
+   "pctile_5y": 14.6
+  },
+  {
+   "date": "2020-06-09",
+   "net_pct_oi": -12.75,
+   "gross_pct_oi": 28.86,
+   "net_contracts": -417804,
+   "pctile_5y": 11.9
+  },
+  {
+   "date": "2020-06-16",
+   "net_pct_oi": -12.95,
+   "gross_pct_oi": 26.88,
+   "net_contracts": -452535,
+   "pctile_5y": 11.2
+  },
+  {
+   "date": "2020-06-23",
+   "net_pct_oi": -13.51,
+   "gross_pct_oi": 25.84,
+   "net_contracts": -351700,
+   "pctile_5y": 9.2
+  },
+  {
+   "date": "2020-06-30",
+   "net_pct_oi": -10.29,
+   "gross_pct_oi": 26.62,
+   "net_contracts": -272379,
+   "pctile_5y": 26.2
+  },
+  {
+   "date": "2020-07-07",
+   "net_pct_oi": -11.06,
+   "gross_pct_oi": 26.62,
+   "net_contracts": -289567,
+   "pctile_5y": 20.4
+  },
+  {
+   "date": "2020-07-14",
+   "net_pct_oi": -12.09,
+   "gross_pct_oi": 27.48,
+   "net_contracts": -317495,
+   "pctile_5y": 15.8
+  },
+  {
+   "date": "2020-07-21",
+   "net_pct_oi": -11.99,
+   "gross_pct_oi": 28.17,
+   "net_contracts": -315853,
+   "pctile_5y": 15.8
+  },
+  {
+   "date": "2020-07-28",
+   "net_pct_oi": -10.0,
+   "gross_pct_oi": 26.79,
+   "net_contracts": -264644,
+   "pctile_5y": 28.5
+  },
+  {
+   "date": "2020-08-04",
+   "net_pct_oi": -13.03,
+   "gross_pct_oi": 27.82,
+   "net_contracts": -348736,
+   "pctile_5y": 9.2
+  },
+  {
+   "date": "2020-08-11",
+   "net_pct_oi": -13.49,
+   "gross_pct_oi": 28.75,
+   "net_contracts": -363314,
+   "pctile_5y": 7.7
+  },
+  {
+   "date": "2020-08-18",
+   "net_pct_oi": -12.68,
+   "gross_pct_oi": 28.12,
+   "net_contracts": -345949,
+   "pctile_5y": 11.5
+  },
+  {
+   "date": "2020-08-25",
+   "net_pct_oi": -13.49,
+   "gross_pct_oi": 28.67,
+   "net_contracts": -370500,
+   "pctile_5y": 7.7
+  },
+  {
+   "date": "2020-09-01",
+   "net_pct_oi": -12.28,
+   "gross_pct_oi": 29.72,
+   "net_contracts": -342502,
+   "pctile_5y": 14.2
+  },
+  {
+   "date": "2020-09-08",
+   "net_pct_oi": -9.11,
+   "gross_pct_oi": 27.27,
+   "net_contracts": -246685,
+   "pctile_5y": 35.0
+  },
+  {
+   "date": "2020-09-15",
+   "net_pct_oi": -8.76,
+   "gross_pct_oi": 23.74,
+   "net_contracts": -254884,
+   "pctile_5y": 36.9
+  },
+  {
+   "date": "2020-09-22",
+   "net_pct_oi": -6.57,
+   "gross_pct_oi": 20.78,
+   "net_contracts": -162380,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2020-09-29",
+   "net_pct_oi": -6.58,
+   "gross_pct_oi": 21.71,
+   "net_contracts": -162739,
+   "pctile_5y": 60.4
+  },
+  {
+   "date": "2020-10-06",
+   "net_pct_oi": -7.02,
+   "gross_pct_oi": 23.81,
+   "net_contracts": -173708,
+   "pctile_5y": 55.4
+  },
+  {
+   "date": "2020-10-13",
+   "net_pct_oi": -9.88,
+   "gross_pct_oi": 24.72,
+   "net_contracts": -244247,
+   "pctile_5y": 27.7
+  },
+  {
+   "date": "2020-10-20",
+   "net_pct_oi": -7.83,
+   "gross_pct_oi": 24.14,
+   "net_contracts": -190619,
+   "pctile_5y": 46.9
+  },
+  {
+   "date": "2020-10-27",
+   "net_pct_oi": -6.43,
+   "gross_pct_oi": 24.21,
+   "net_contracts": -156666,
+   "pctile_5y": 60.8
+  },
+  {
+   "date": "2020-11-03",
+   "net_pct_oi": -6.71,
+   "gross_pct_oi": 23.83,
+   "net_contracts": -161748,
+   "pctile_5y": 58.8
+  },
+  {
+   "date": "2020-11-10",
+   "net_pct_oi": -6.51,
+   "gross_pct_oi": 24.08,
+   "net_contracts": -160262,
+   "pctile_5y": 60.4
+  },
+  {
+   "date": "2020-11-17",
+   "net_pct_oi": -5.79,
+   "gross_pct_oi": 25.43,
+   "net_contracts": -146687,
+   "pctile_5y": 65.4
+  },
+  {
+   "date": "2020-11-24",
+   "net_pct_oi": -6.66,
+   "gross_pct_oi": 27.53,
+   "net_contracts": -169762,
+   "pctile_5y": 58.5
+  },
+  {
+   "date": "2020-12-01",
+   "net_pct_oi": -5.87,
+   "gross_pct_oi": 27.58,
+   "net_contracts": -153527,
+   "pctile_5y": 64.6
+  },
+  {
+   "date": "2020-12-08",
+   "net_pct_oi": -6.25,
+   "gross_pct_oi": 27.86,
+   "net_contracts": -169642,
+   "pctile_5y": 61.2
+  },
+  {
+   "date": "2020-12-15",
+   "net_pct_oi": -4.33,
+   "gross_pct_oi": 24.11,
+   "net_contracts": -129970,
+   "pctile_5y": 76.5
+  },
+  {
+   "date": "2020-12-21",
+   "net_pct_oi": -6.02,
+   "gross_pct_oi": 25.2,
+   "net_contracts": -149107,
+   "pctile_5y": 61.7
+  },
+  {
+   "date": "2020-12-29",
+   "net_pct_oi": -6.82,
+   "gross_pct_oi": 26.18,
+   "net_contracts": -170422,
+   "pctile_5y": 53.8
+  },
+  {
+   "date": "2021-01-05",
+   "net_pct_oi": -7.09,
+   "gross_pct_oi": 26.35,
+   "net_contracts": -181018,
+   "pctile_5y": 50.8
+  },
+  {
+   "date": "2021-01-12",
+   "net_pct_oi": -7.37,
+   "gross_pct_oi": 27.42,
+   "net_contracts": -189908,
+   "pctile_5y": 46.5
+  },
+  {
+   "date": "2021-01-19",
+   "net_pct_oi": -7.74,
+   "gross_pct_oi": 26.41,
+   "net_contracts": -201097,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2021-01-26",
+   "net_pct_oi": -9.02,
+   "gross_pct_oi": 27.64,
+   "net_contracts": -235953,
+   "pctile_5y": 29.6
+  },
+  {
+   "date": "2021-02-02",
+   "net_pct_oi": -7.22,
+   "gross_pct_oi": 29.35,
+   "net_contracts": -190534,
+   "pctile_5y": 47.7
+  },
+  {
+   "date": "2021-02-09",
+   "net_pct_oi": -8.81,
+   "gross_pct_oi": 29.78,
+   "net_contracts": -230792,
+   "pctile_5y": 29.6
+  },
+  {
+   "date": "2021-02-16",
+   "net_pct_oi": -10.94,
+   "gross_pct_oi": 31.13,
+   "net_contracts": -288303,
+   "pctile_5y": 13.8
+  },
+  {
+   "date": "2021-02-23",
+   "net_pct_oi": -7.94,
+   "gross_pct_oi": 30.37,
+   "net_contracts": -210705,
+   "pctile_5y": 38.1
+  },
+  {
+   "date": "2021-03-02",
+   "net_pct_oi": -5.01,
+   "gross_pct_oi": 29.29,
+   "net_contracts": -138715,
+   "pctile_5y": 71.5
+  },
+  {
+   "date": "2021-03-09",
+   "net_pct_oi": -3.66,
+   "gross_pct_oi": 28.12,
+   "net_contracts": -101882,
+   "pctile_5y": 81.5
+  },
+  {
+   "date": "2021-03-16",
+   "net_pct_oi": -4.69,
+   "gross_pct_oi": 25.61,
+   "net_contracts": -143556,
+   "pctile_5y": 73.1
+  },
+  {
+   "date": "2021-03-23",
+   "net_pct_oi": -7.93,
+   "gross_pct_oi": 23.11,
+   "net_contracts": -201510,
+   "pctile_5y": 36.9
+  },
+  {
+   "date": "2021-03-30",
+   "net_pct_oi": -7.76,
+   "gross_pct_oi": 24.31,
+   "net_contracts": -199124,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2021-04-06",
+   "net_pct_oi": -9.77,
+   "gross_pct_oi": 26.48,
+   "net_contracts": -255231,
+   "pctile_5y": 20.8
+  },
+  {
+   "date": "2021-04-13",
+   "net_pct_oi": -10.17,
+   "gross_pct_oi": 27.48,
+   "net_contracts": -268906,
+   "pctile_5y": 16.9
+  },
+  {
+   "date": "2021-04-20",
+   "net_pct_oi": -9.22,
+   "gross_pct_oi": 28.31,
+   "net_contracts": -247826,
+   "pctile_5y": 23.8
+  },
+  {
+   "date": "2021-04-27",
+   "net_pct_oi": -9.11,
+   "gross_pct_oi": 29.73,
+   "net_contracts": -247119,
+   "pctile_5y": 25.4
+  },
+  {
+   "date": "2021-05-04",
+   "net_pct_oi": -9.52,
+   "gross_pct_oi": 28.59,
+   "net_contracts": -257556,
+   "pctile_5y": 21.9
+  },
+  {
+   "date": "2021-05-11",
+   "net_pct_oi": -8.46,
+   "gross_pct_oi": 27.87,
+   "net_contracts": -224507,
+   "pctile_5y": 30.8
+  },
+  {
+   "date": "2021-05-18",
+   "net_pct_oi": -7.77,
+   "gross_pct_oi": 26.56,
+   "net_contracts": -203621,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2021-05-25",
+   "net_pct_oi": -6.68,
+   "gross_pct_oi": 26.58,
+   "net_contracts": -182705,
+   "pctile_5y": 55.0
+  },
+  {
+   "date": "2021-06-01",
+   "net_pct_oi": -7.49,
+   "gross_pct_oi": 26.9,
+   "net_contracts": -207374,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2021-06-08",
+   "net_pct_oi": -6.66,
+   "gross_pct_oi": 25.34,
+   "net_contracts": -187523,
+   "pctile_5y": 55.8
+  },
+  {
+   "date": "2021-06-15",
+   "net_pct_oi": -7.53,
+   "gross_pct_oi": 23.35,
+   "net_contracts": -234869,
+   "pctile_5y": 43.1
+  },
+  {
+   "date": "2021-06-22",
+   "net_pct_oi": -6.68,
+   "gross_pct_oi": 20.65,
+   "net_contracts": -171238,
+   "pctile_5y": 54.2
+  },
+  {
+   "date": "2021-06-29",
+   "net_pct_oi": -7.36,
+   "gross_pct_oi": 22.77,
+   "net_contracts": -189410,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2021-07-06",
+   "net_pct_oi": -6.92,
+   "gross_pct_oi": 23.79,
+   "net_contracts": -180599,
+   "pctile_5y": 50.8
+  },
+  {
+   "date": "2021-07-13",
+   "net_pct_oi": -7.5,
+   "gross_pct_oi": 23.06,
+   "net_contracts": -197334,
+   "pctile_5y": 41.9
+  },
+  {
+   "date": "2021-07-20",
+   "net_pct_oi": -6.63,
+   "gross_pct_oi": 23.53,
+   "net_contracts": -176901,
+   "pctile_5y": 55.8
+  },
+  {
+   "date": "2021-07-27",
+   "net_pct_oi": -7.6,
+   "gross_pct_oi": 24.07,
+   "net_contracts": -202560,
+   "pctile_5y": 40.8
+  },
+  {
+   "date": "2021-08-03",
+   "net_pct_oi": -7.57,
+   "gross_pct_oi": 25.66,
+   "net_contracts": -204043,
+   "pctile_5y": 40.8
+  },
+  {
+   "date": "2021-08-10",
+   "net_pct_oi": -7.57,
+   "gross_pct_oi": 26.87,
+   "net_contracts": -204048,
+   "pctile_5y": 40.4
+  },
+  {
+   "date": "2021-08-17",
+   "net_pct_oi": -6.42,
+   "gross_pct_oi": 26.04,
+   "net_contracts": -174274,
+   "pctile_5y": 57.7
+  },
+  {
+   "date": "2021-08-24",
+   "net_pct_oi": -6.48,
+   "gross_pct_oi": 27.08,
+   "net_contracts": -177874,
+   "pctile_5y": 56.9
+  },
+  {
+   "date": "2021-08-31",
+   "net_pct_oi": -7.04,
+   "gross_pct_oi": 25.27,
+   "net_contracts": -195440,
+   "pctile_5y": 46.9
+  },
+  {
+   "date": "2021-09-07",
+   "net_pct_oi": -5.65,
+   "gross_pct_oi": 25.93,
+   "net_contracts": -159717,
+   "pctile_5y": 64.6
+  },
+  {
+   "date": "2021-09-14",
+   "net_pct_oi": -4.42,
+   "gross_pct_oi": 22.84,
+   "net_contracts": -134806,
+   "pctile_5y": 75.0
+  },
+  {
+   "date": "2021-09-21",
+   "net_pct_oi": -5.13,
+   "gross_pct_oi": 21.0,
+   "net_contracts": -125844,
+   "pctile_5y": 68.5
+  },
+  {
+   "date": "2021-09-28",
+   "net_pct_oi": -1.78,
+   "gross_pct_oi": 21.9,
+   "net_contracts": -43727,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2021-10-05",
+   "net_pct_oi": -1.73,
+   "gross_pct_oi": 22.33,
+   "net_contracts": -42202,
+   "pctile_5y": 91.9
+  },
+  {
+   "date": "2021-10-12",
+   "net_pct_oi": -0.9,
+   "gross_pct_oi": 22.3,
+   "net_contracts": -21707,
+   "pctile_5y": 93.8
+  },
+  {
+   "date": "2021-10-19",
+   "net_pct_oi": -3.95,
+   "gross_pct_oi": 23.08,
+   "net_contracts": -94309,
+   "pctile_5y": 76.9
+  },
+  {
+   "date": "2021-10-26",
+   "net_pct_oi": -2.95,
+   "gross_pct_oi": 22.41,
+   "net_contracts": -70876,
+   "pctile_5y": 85.8
+  },
+  {
+   "date": "2021-11-02",
+   "net_pct_oi": -1.56,
+   "gross_pct_oi": 22.88,
+   "net_contracts": -37859,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2021-11-09",
+   "net_pct_oi": -1.52,
+   "gross_pct_oi": 23.4,
+   "net_contracts": -36976,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2021-11-16",
+   "net_pct_oi": -1.76,
+   "gross_pct_oi": 22.03,
+   "net_contracts": -43262,
+   "pctile_5y": 90.4
+  },
+  {
+   "date": "2021-11-23",
+   "net_pct_oi": -0.1,
+   "gross_pct_oi": 21.14,
+   "net_contracts": -2533,
+   "pctile_5y": 97.7
+  },
+  {
+   "date": "2021-11-30",
+   "net_pct_oi": 2.31,
+   "gross_pct_oi": 23.02,
+   "net_contracts": 58122,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2021-12-07",
+   "net_pct_oi": 0.67,
+   "gross_pct_oi": 22.2,
+   "net_contracts": 16911,
+   "pctile_5y": 97.7
+  },
+  {
+   "date": "2021-12-14",
+   "net_pct_oi": 1.62,
+   "gross_pct_oi": 20.91,
+   "net_contracts": 44689,
+   "pctile_5y": 98.5
+  },
+  {
+   "date": "2021-12-21",
+   "net_pct_oi": -0.46,
+   "gross_pct_oi": 23.64,
+   "net_contracts": -10465,
+   "pctile_5y": 95.0
+  },
+  {
+   "date": "2021-12-28",
+   "net_pct_oi": -4.25,
+   "gross_pct_oi": 26.55,
+   "net_contracts": -97267,
+   "pctile_5y": 71.9
+  },
+  {
+   "date": "2022-01-04",
+   "net_pct_oi": -4.3,
+   "gross_pct_oi": 27.5,
+   "net_contracts": -98875,
+   "pctile_5y": 71.5
+  },
+  {
+   "date": "2022-01-11",
+   "net_pct_oi": -2.53,
+   "gross_pct_oi": 24.78,
+   "net_contracts": -57767,
+   "pctile_5y": 83.5
+  },
+  {
+   "date": "2022-01-18",
+   "net_pct_oi": -0.56,
+   "gross_pct_oi": 24.17,
+   "net_contracts": -12990,
+   "pctile_5y": 94.2
+  },
+  {
+   "date": "2022-01-25",
+   "net_pct_oi": 4.5,
+   "gross_pct_oi": 25.25,
+   "net_contracts": 107149,
+   "pctile_5y": 99.6
+  },
+  {
+   "date": "2022-02-01",
+   "net_pct_oi": 2.14,
+   "gross_pct_oi": 24.01,
+   "net_contracts": 48829,
+   "pctile_5y": 98.5
+  },
+  {
+   "date": "2022-02-08",
+   "net_pct_oi": 2.63,
+   "gross_pct_oi": 22.68,
+   "net_contracts": 58542,
+   "pctile_5y": 98.8
+  },
+  {
+   "date": "2022-02-15",
+   "net_pct_oi": 1.34,
+   "gross_pct_oi": 24.41,
+   "net_contracts": 30528,
+   "pctile_5y": 96.5
+  },
+  {
+   "date": "2022-02-22",
+   "net_pct_oi": 3.09,
+   "gross_pct_oi": 24.21,
+   "net_contracts": 73418,
+   "pctile_5y": 99.2
+  },
+  {
+   "date": "2022-03-01",
+   "net_pct_oi": -1.0,
+   "gross_pct_oi": 26.07,
+   "net_contracts": -23846,
+   "pctile_5y": 88.8
+  },
+  {
+   "date": "2022-03-08",
+   "net_pct_oi": 0.65,
+   "gross_pct_oi": 24.2,
+   "net_contracts": 15942,
+   "pctile_5y": 95.0
+  },
+  {
+   "date": "2022-03-15",
+   "net_pct_oi": -1.82,
+   "gross_pct_oi": 23.95,
+   "net_contracts": -46920,
+   "pctile_5y": 84.6
+  },
+  {
+   "date": "2022-03-22",
+   "net_pct_oi": -12.8,
+   "gross_pct_oi": 23.39,
+   "net_contracts": -270293,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2022-03-29",
+   "net_pct_oi": -13.32,
+   "gross_pct_oi": 25.4,
+   "net_contracts": -282408,
+   "pctile_5y": 1.2
+  },
+  {
+   "date": "2022-04-05",
+   "net_pct_oi": -11.72,
+   "gross_pct_oi": 24.55,
+   "net_contracts": -248763,
+   "pctile_5y": 5.4
+  },
+  {
+   "date": "2022-04-12",
+   "net_pct_oi": -4.67,
+   "gross_pct_oi": 21.79,
+   "net_contracts": -100759,
+   "pctile_5y": 64.2
+  },
+  {
+   "date": "2022-04-19",
+   "net_pct_oi": -5.4,
+   "gross_pct_oi": 23.08,
+   "net_contracts": -116483,
+   "pctile_5y": 57.3
+  },
+  {
+   "date": "2022-04-26",
+   "net_pct_oi": -0.31,
+   "gross_pct_oi": 23.06,
+   "net_contracts": -6720,
+   "pctile_5y": 92.7
+  },
+  {
+   "date": "2022-05-03",
+   "net_pct_oi": -3.78,
+   "gross_pct_oi": 27.43,
+   "net_contracts": -83501,
+   "pctile_5y": 71.5
+  },
+  {
+   "date": "2022-05-10",
+   "net_pct_oi": -0.38,
+   "gross_pct_oi": 26.14,
+   "net_contracts": -8652,
+   "pctile_5y": 92.3
+  },
+  {
+   "date": "2022-05-17",
+   "net_pct_oi": -4.33,
+   "gross_pct_oi": 26.38,
+   "net_contracts": -97523,
+   "pctile_5y": 66.5
+  },
+  {
+   "date": "2022-05-24",
+   "net_pct_oi": -6.47,
+   "gross_pct_oi": 26.92,
+   "net_contracts": -146369,
+   "pctile_5y": 47.3
+  },
+  {
+   "date": "2022-05-31",
+   "net_pct_oi": -9.0,
+   "gross_pct_oi": 26.11,
+   "net_contracts": -203422,
+   "pctile_5y": 18.8
+  },
+  {
+   "date": "2022-06-07",
+   "net_pct_oi": -10.2,
+   "gross_pct_oi": 26.92,
+   "net_contracts": -231338,
+   "pctile_5y": 10.8
+  },
+  {
+   "date": "2022-06-14",
+   "net_pct_oi": -6.63,
+   "gross_pct_oi": 25.3,
+   "net_contracts": -175912,
+   "pctile_5y": 46.2
+  },
+  {
+   "date": "2022-06-21",
+   "net_pct_oi": -9.06,
+   "gross_pct_oi": 24.31,
+   "net_contracts": -204836,
+   "pctile_5y": 18.5
+  },
+  {
+   "date": "2022-06-28",
+   "net_pct_oi": -11.81,
+   "gross_pct_oi": 24.72,
+   "net_contracts": -265565,
+   "pctile_5y": 5.4
+  },
+  {
+   "date": "2022-07-05",
+   "net_pct_oi": -13.77,
+   "gross_pct_oi": 26.0,
+   "net_contracts": -317976,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2022-07-12",
+   "net_pct_oi": -15.94,
+   "gross_pct_oi": 26.93,
+   "net_contracts": -369516,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2022-07-19",
+   "net_pct_oi": -18.22,
+   "gross_pct_oi": 29.93,
+   "net_contracts": -425568,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2022-07-26",
+   "net_pct_oi": -19.56,
+   "gross_pct_oi": 29.73,
+   "net_contracts": -454343,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2022-08-02",
+   "net_pct_oi": -21.9,
+   "gross_pct_oi": 32.97,
+   "net_contracts": -505957,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2022-08-09",
+   "net_pct_oi": -21.9,
+   "gross_pct_oi": 33.0,
+   "net_contracts": -503600,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2022-08-16",
+   "net_pct_oi": -25.52,
+   "gross_pct_oi": 36.22,
+   "net_contracts": -598669,
+   "pctile_5y": 0.0
+  },
+  {
+   "date": "2022-08-23",
+   "net_pct_oi": -22.05,
+   "gross_pct_oi": 33.76,
+   "net_contracts": -513698,
+   "pctile_5y": 0.4
+  },
+  {
+   "date": "2022-08-30",
+   "net_pct_oi": -21.07,
+   "gross_pct_oi": 32.61,
+   "net_contracts": -490807,
+   "pctile_5y": 1.5
+  },
+  {
+   "date": "2022-09-06",
+   "net_pct_oi": -19.56,
+   "gross_pct_oi": 30.98,
+   "net_contracts": -452569,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2022-09-13",
+   "net_pct_oi": -20.18,
+   "gross_pct_oi": 29.21,
+   "net_contracts": -525354,
+   "pctile_5y": 1.9
+  },
+  {
+   "date": "2022-09-20",
+   "net_pct_oi": -16.19,
+   "gross_pct_oi": 26.75,
+   "net_contracts": -346646,
+   "pctile_5y": 3.5
+  },
+  {
+   "date": "2022-09-27",
+   "net_pct_oi": -12.84,
+   "gross_pct_oi": 27.49,
+   "net_contracts": -286836,
+   "pctile_5y": 7.3
+  },
+  {
+   "date": "2022-10-04",
+   "net_pct_oi": -15.06,
+   "gross_pct_oi": 27.22,
+   "net_contracts": -340474,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2022-10-11",
+   "net_pct_oi": -15.23,
+   "gross_pct_oi": 28.45,
+   "net_contracts": -346985,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2022-10-18",
+   "net_pct_oi": -17.69,
+   "gross_pct_oi": 30.89,
+   "net_contracts": -413282,
+   "pctile_5y": 3.5
+  },
+  {
+   "date": "2022-10-25",
+   "net_pct_oi": -18.88,
+   "gross_pct_oi": 31.84,
+   "net_contracts": -445837,
+   "pctile_5y": 3.1
+  },
+  {
+   "date": "2022-11-01",
+   "net_pct_oi": -16.94,
+   "gross_pct_oi": 30.67,
+   "net_contracts": -395894,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2022-11-08",
+   "net_pct_oi": -16.91,
+   "gross_pct_oi": 31.22,
+   "net_contracts": -392104,
+   "pctile_5y": 4.6
+  },
+  {
+   "date": "2022-11-15",
+   "net_pct_oi": -20.11,
+   "gross_pct_oi": 33.16,
+   "net_contracts": -471274,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2022-11-22",
+   "net_pct_oi": -18.92,
+   "gross_pct_oi": 30.84,
+   "net_contracts": -435987,
+   "pctile_5y": 3.5
+  },
+  {
+   "date": "2022-11-29",
+   "net_pct_oi": -18.12,
+   "gross_pct_oi": 30.39,
+   "net_contracts": -419340,
+   "pctile_5y": 4.6
+  },
+  {
+   "date": "2022-12-06",
+   "net_pct_oi": -18.86,
+   "gross_pct_oi": 29.45,
+   "net_contracts": -431367,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2022-12-13",
+   "net_pct_oi": -19.24,
+   "gross_pct_oi": 28.2,
+   "net_contracts": -476530,
+   "pctile_5y": 3.5
+  },
+  {
+   "date": "2022-12-20",
+   "net_pct_oi": -11.0,
+   "gross_pct_oi": 27.17,
+   "net_contracts": -218488,
+   "pctile_5y": 16.2
+  },
+  {
+   "date": "2022-12-27",
+   "net_pct_oi": -12.58,
+   "gross_pct_oi": 27.16,
+   "net_contracts": -246774,
+   "pctile_5y": 13.1
+  },
+  {
+   "date": "2023-01-03",
+   "net_pct_oi": -13.74,
+   "gross_pct_oi": 29.19,
+   "net_contracts": -276214,
+   "pctile_5y": 8.8
+  },
+  {
+   "date": "2023-01-10",
+   "net_pct_oi": -15.51,
+   "gross_pct_oi": 30.3,
+   "net_contracts": -315325,
+   "pctile_5y": 7.7
+  },
+  {
+   "date": "2023-01-17",
+   "net_pct_oi": -18.78,
+   "gross_pct_oi": 32.46,
+   "net_contracts": -386243,
+   "pctile_5y": 5.0
+  },
+  {
+   "date": "2023-01-24",
+   "net_pct_oi": -18.53,
+   "gross_pct_oi": 32.48,
+   "net_contracts": -375173,
+   "pctile_5y": 5.4
+  },
+  {
+   "date": "2023-01-31",
+   "net_pct_oi": -19.22,
+   "gross_pct_oi": 33.23,
+   "net_contracts": -396262,
+   "pctile_5y": 3.8
+  },
+  {
+   "date": "2023-02-07",
+   "net_pct_oi": -19.11,
+   "gross_pct_oi": 32.46,
+   "net_contracts": -392326,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2023-02-14",
+   "net_pct_oi": -19.91,
+   "gross_pct_oi": 32.34,
+   "net_contracts": -413387,
+   "pctile_5y": 2.7
+  },
+  {
+   "date": "2023-02-21",
+   "net_pct_oi": -17.1,
+   "gross_pct_oi": 30.98,
+   "net_contracts": -354815,
+   "pctile_5y": 8.1
+  },
+  {
+   "date": "2023-02-28",
+   "net_pct_oi": -14.15,
+   "gross_pct_oi": 30.09,
+   "net_contracts": -298918,
+   "pctile_5y": 11.2
+  },
+  {
+   "date": "2023-03-07",
+   "net_pct_oi": -14.26,
+   "gross_pct_oi": 28.23,
+   "net_contracts": -304190,
+   "pctile_5y": 11.2
+  },
+  {
+   "date": "2023-03-14",
+   "net_pct_oi": -9.89,
+   "gross_pct_oi": 21.78,
+   "net_contracts": -252269,
+   "pctile_5y": 27.3
+  },
+  {
+   "date": "2023-03-21",
+   "net_pct_oi": -21.48,
+   "gross_pct_oi": 29.09,
+   "net_contracts": -461699,
+   "pctile_5y": 1.5
+  },
+  {
+   "date": "2023-03-28",
+   "net_pct_oi": -21.03,
+   "gross_pct_oi": 29.19,
+   "net_contracts": -450423,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2023-04-04",
+   "net_pct_oi": -25.49,
+   "gross_pct_oi": 33.83,
+   "net_contracts": -565812,
+   "pctile_5y": 0.4
+  },
+  {
+   "date": "2023-04-11",
+   "net_pct_oi": -23.61,
+   "gross_pct_oi": 34.2,
+   "net_contracts": -530918,
+   "pctile_5y": 0.8
+  },
+  {
+   "date": "2023-04-18",
+   "net_pct_oi": -24.02,
+   "gross_pct_oi": 34.52,
+   "net_contracts": -547296,
+   "pctile_5y": 0.8
+  },
+  {
+   "date": "2023-04-25",
+   "net_pct_oi": -20.97,
+   "gross_pct_oi": 33.54,
+   "net_contracts": -475066,
+   "pctile_5y": 3.8
+  },
+  {
+   "date": "2023-05-02",
+   "net_pct_oi": -20.55,
+   "gross_pct_oi": 32.41,
+   "net_contracts": -467864,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2023-05-09",
+   "net_pct_oi": -22.35,
+   "gross_pct_oi": 34.42,
+   "net_contracts": -513303,
+   "pctile_5y": 1.5
+  },
+  {
+   "date": "2023-05-16",
+   "net_pct_oi": -21.74,
+   "gross_pct_oi": 32.8,
+   "net_contracts": -501276,
+   "pctile_5y": 3.1
+  },
+  {
+   "date": "2023-05-23",
+   "net_pct_oi": -21.71,
+   "gross_pct_oi": 35.53,
+   "net_contracts": -517901,
+   "pctile_5y": 3.5
+  },
+  {
+   "date": "2023-05-30",
+   "net_pct_oi": -21.27,
+   "gross_pct_oi": 36.18,
+   "net_contracts": -530723,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2023-06-06",
+   "net_pct_oi": -23.04,
+   "gross_pct_oi": 37.59,
+   "net_contracts": -576131,
+   "pctile_5y": 1.5
+  },
+  {
+   "date": "2023-06-13",
+   "net_pct_oi": -18.52,
+   "gross_pct_oi": 30.43,
+   "net_contracts": -538565,
+   "pctile_5y": 11.5
+  },
+  {
+   "date": "2023-06-20",
+   "net_pct_oi": -17.11,
+   "gross_pct_oi": 28.46,
+   "net_contracts": -380423,
+   "pctile_5y": 13.1
+  },
+  {
+   "date": "2023-06-27",
+   "net_pct_oi": -14.43,
+   "gross_pct_oi": 26.89,
+   "net_contracts": -315623,
+   "pctile_5y": 16.5
+  },
+  {
+   "date": "2023-07-03",
+   "net_pct_oi": -13.24,
+   "gross_pct_oi": 28.56,
+   "net_contracts": -292640,
+   "pctile_5y": 19.9
+  },
+  {
+   "date": "2023-07-11",
+   "net_pct_oi": -13.9,
+   "gross_pct_oi": 29.57,
+   "net_contracts": -307136,
+   "pctile_5y": 17.7
+  },
+  {
+   "date": "2023-07-18",
+   "net_pct_oi": -16.89,
+   "gross_pct_oi": 32.17,
+   "net_contracts": -385153,
+   "pctile_5y": 14.6
+  },
+  {
+   "date": "2023-07-25",
+   "net_pct_oi": -17.98,
+   "gross_pct_oi": 32.03,
+   "net_contracts": -403332,
+   "pctile_5y": 12.7
+  },
+  {
+   "date": "2023-08-01",
+   "net_pct_oi": -17.06,
+   "gross_pct_oi": 30.24,
+   "net_contracts": -382505,
+   "pctile_5y": 14.2
+  },
+  {
+   "date": "2023-08-08",
+   "net_pct_oi": -14.74,
+   "gross_pct_oi": 30.14,
+   "net_contracts": -327526,
+   "pctile_5y": 17.7
+  },
+  {
+   "date": "2023-08-15",
+   "net_pct_oi": -13.33,
+   "gross_pct_oi": 26.52,
+   "net_contracts": -296032,
+   "pctile_5y": 21.5
+  },
+  {
+   "date": "2023-08-22",
+   "net_pct_oi": -14.87,
+   "gross_pct_oi": 25.64,
+   "net_contracts": -331822,
+   "pctile_5y": 17.7
+  },
+  {
+   "date": "2023-08-29",
+   "net_pct_oi": -15.6,
+   "gross_pct_oi": 27.78,
+   "net_contracts": -353723,
+   "pctile_5y": 16.5
+  },
+  {
+   "date": "2023-09-05",
+   "net_pct_oi": -14.84,
+   "gross_pct_oi": 26.02,
+   "net_contracts": -335302,
+   "pctile_5y": 18.5
+  },
+  {
+   "date": "2023-09-12",
+   "net_pct_oi": -9.92,
+   "gross_pct_oi": 23.92,
+   "net_contracts": -250112,
+   "pctile_5y": 36.5
+  },
+  {
+   "date": "2023-09-19",
+   "net_pct_oi": -15.27,
+   "gross_pct_oi": 24.65,
+   "net_contracts": -320298,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2023-09-26",
+   "net_pct_oi": -13.27,
+   "gross_pct_oi": 27.75,
+   "net_contracts": -283612,
+   "pctile_5y": 23.8
+  },
+  {
+   "date": "2023-10-03",
+   "net_pct_oi": -12.3,
+   "gross_pct_oi": 25.05,
+   "net_contracts": -262969,
+   "pctile_5y": 27.7
+  },
+  {
+   "date": "2023-10-10",
+   "net_pct_oi": -13.73,
+   "gross_pct_oi": 24.99,
+   "net_contracts": -284823,
+   "pctile_5y": 21.9
+  },
+  {
+   "date": "2023-10-17",
+   "net_pct_oi": -12.34,
+   "gross_pct_oi": 23.66,
+   "net_contracts": -260638,
+   "pctile_5y": 28.1
+  },
+  {
+   "date": "2023-10-24",
+   "net_pct_oi": -9.07,
+   "gross_pct_oi": 24.55,
+   "net_contracts": -195844,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2023-10-31",
+   "net_pct_oi": -10.63,
+   "gross_pct_oi": 24.72,
+   "net_contracts": -231153,
+   "pctile_5y": 33.1
+  },
+  {
+   "date": "2023-11-07",
+   "net_pct_oi": -12.53,
+   "gross_pct_oi": 28.38,
+   "net_contracts": -272845,
+   "pctile_5y": 28.1
+  },
+  {
+   "date": "2023-11-14",
+   "net_pct_oi": -13.27,
+   "gross_pct_oi": 29.71,
+   "net_contracts": -291032,
+   "pctile_5y": 24.2
+  },
+  {
+   "date": "2023-11-21",
+   "net_pct_oi": -13.88,
+   "gross_pct_oi": 28.53,
+   "net_contracts": -311046,
+   "pctile_5y": 21.2
+  },
+  {
+   "date": "2023-11-28",
+   "net_pct_oi": -13.98,
+   "gross_pct_oi": 29.29,
+   "net_contracts": -318644,
+   "pctile_5y": 20.8
+  },
+  {
+   "date": "2023-12-05",
+   "net_pct_oi": -15.27,
+   "gross_pct_oi": 29.13,
+   "net_contracts": -353424,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2023-12-12",
+   "net_pct_oi": -13.72,
+   "gross_pct_oi": 27.67,
+   "net_contracts": -366291,
+   "pctile_5y": 23.5
+  },
+  {
+   "date": "2023-12-19",
+   "net_pct_oi": -14.26,
+   "gross_pct_oi": 28.77,
+   "net_contracts": -307532,
+   "pctile_5y": 20.4
+  },
+  {
+   "date": "2023-12-26",
+   "net_pct_oi": -16.47,
+   "gross_pct_oi": 30.03,
+   "net_contracts": -354995,
+   "pctile_5y": 15.8
+  },
+  {
+   "date": "2024-01-02",
+   "net_pct_oi": -17.55,
+   "gross_pct_oi": 30.92,
+   "net_contracts": -389801,
+   "pctile_5y": 13.5
+  },
+  {
+   "date": "2024-01-09",
+   "net_pct_oi": -14.15,
+   "gross_pct_oi": 28.42,
+   "net_contracts": -312515,
+   "pctile_5y": 22.3
+  },
+  {
+   "date": "2024-01-16",
+   "net_pct_oi": -13.47,
+   "gross_pct_oi": 27.21,
+   "net_contracts": -298679,
+   "pctile_5y": 26.5
+  },
+  {
+   "date": "2024-01-23",
+   "net_pct_oi": -17.29,
+   "gross_pct_oi": 33.0,
+   "net_contracts": -392623,
+   "pctile_5y": 13.8
+  },
+  {
+   "date": "2024-01-30",
+   "net_pct_oi": -18.6,
+   "gross_pct_oi": 33.83,
+   "net_contracts": -429536,
+   "pctile_5y": 11.2
+  },
+  {
+   "date": "2024-02-06",
+   "net_pct_oi": -17.89,
+   "gross_pct_oi": 32.24,
+   "net_contracts": -411091,
+   "pctile_5y": 13.5
+  },
+  {
+   "date": "2024-02-13",
+   "net_pct_oi": -16.22,
+   "gross_pct_oi": 31.5,
+   "net_contracts": -379467,
+   "pctile_5y": 17.7
+  },
+  {
+   "date": "2024-02-20",
+   "net_pct_oi": -17.96,
+   "gross_pct_oi": 30.91,
+   "net_contracts": -417264,
+   "pctile_5y": 13.5
+  },
+  {
+   "date": "2024-02-27",
+   "net_pct_oi": -18.52,
+   "gross_pct_oi": 32.79,
+   "net_contracts": -434245,
+   "pctile_5y": 12.3
+  },
+  {
+   "date": "2024-03-05",
+   "net_pct_oi": -17.11,
+   "gross_pct_oi": 32.48,
+   "net_contracts": -406861,
+   "pctile_5y": 15.8
+  },
+  {
+   "date": "2024-03-12",
+   "net_pct_oi": -18.44,
+   "gross_pct_oi": 29.98,
+   "net_contracts": -494000,
+   "pctile_5y": 12.7
+  },
+  {
+   "date": "2024-03-19",
+   "net_pct_oi": -20.66,
+   "gross_pct_oi": 31.47,
+   "net_contracts": -432870,
+   "pctile_5y": 6.2
+  },
+  {
+   "date": "2024-03-26",
+   "net_pct_oi": -21.63,
+   "gross_pct_oi": 32.71,
+   "net_contracts": -456511,
+   "pctile_5y": 4.2
+  },
+  {
+   "date": "2024-04-02",
+   "net_pct_oi": -17.64,
+   "gross_pct_oi": 32.01,
+   "net_contracts": -368463,
+   "pctile_5y": 16.2
+  },
+  {
+   "date": "2024-04-09",
+   "net_pct_oi": -16.3,
+   "gross_pct_oi": 30.86,
+   "net_contracts": -340973,
+   "pctile_5y": 20.4
+  },
+  {
+   "date": "2024-04-16",
+   "net_pct_oi": -9.57,
+   "gross_pct_oi": 29.75,
+   "net_contracts": -200928,
+   "pctile_5y": 50.4
+  },
+  {
+   "date": "2024-04-23",
+   "net_pct_oi": -9.98,
+   "gross_pct_oi": 27.88,
+   "net_contracts": -206322,
+   "pctile_5y": 47.7
+  },
+  {
+   "date": "2024-04-30",
+   "net_pct_oi": -9.76,
+   "gross_pct_oi": 25.5,
+   "net_contracts": -195890,
+   "pctile_5y": 50.8
+  },
+  {
+   "date": "2024-05-07",
+   "net_pct_oi": -12.81,
+   "gross_pct_oi": 28.75,
+   "net_contracts": -260250,
+   "pctile_5y": 35.0
+  },
+  {
+   "date": "2024-05-14",
+   "net_pct_oi": -14.05,
+   "gross_pct_oi": 29.41,
+   "net_contracts": -292476,
+   "pctile_5y": 27.3
+  },
+  {
+   "date": "2024-05-21",
+   "net_pct_oi": -15.55,
+   "gross_pct_oi": 31.1,
+   "net_contracts": -334078,
+   "pctile_5y": 22.3
+  },
+  {
+   "date": "2024-05-28",
+   "net_pct_oi": -15.58,
+   "gross_pct_oi": 31.57,
+   "net_contracts": -339604,
+   "pctile_5y": 22.3
+  },
+  {
+   "date": "2024-06-04",
+   "net_pct_oi": -15.99,
+   "gross_pct_oi": 30.58,
+   "net_contracts": -345416,
+   "pctile_5y": 21.5
+  },
+  {
+   "date": "2024-06-11",
+   "net_pct_oi": -16.22,
+   "gross_pct_oi": 29.84,
+   "net_contracts": -367530,
+   "pctile_5y": 21.2
+  },
+  {
+   "date": "2024-06-18",
+   "net_pct_oi": -14.31,
+   "gross_pct_oi": 27.25,
+   "net_contracts": -371410,
+   "pctile_5y": 27.3
+  },
+  {
+   "date": "2024-06-25",
+   "net_pct_oi": -14.61,
+   "gross_pct_oi": 28.3,
+   "net_contracts": -288772,
+   "pctile_5y": 26.9
+  },
+  {
+   "date": "2024-07-02",
+   "net_pct_oi": -13.56,
+   "gross_pct_oi": 30.64,
+   "net_contracts": -276301,
+   "pctile_5y": 32.7
+  },
+  {
+   "date": "2024-07-09",
+   "net_pct_oi": -15.88,
+   "gross_pct_oi": 31.02,
+   "net_contracts": -325183,
+   "pctile_5y": 22.7
+  },
+  {
+   "date": "2024-07-16",
+   "net_pct_oi": -16.85,
+   "gross_pct_oi": 33.81,
+   "net_contracts": -352243,
+   "pctile_5y": 20.0
+  },
+  {
+   "date": "2024-07-23",
+   "net_pct_oi": -13.43,
+   "gross_pct_oi": 32.5,
+   "net_contracts": -274855,
+   "pctile_5y": 35.4
+  },
+  {
+   "date": "2024-07-30",
+   "net_pct_oi": -11.94,
+   "gross_pct_oi": 31.79,
+   "net_contracts": -244217,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2024-08-06",
+   "net_pct_oi": -10.35,
+   "gross_pct_oi": 32.63,
+   "net_contracts": -209759,
+   "pctile_5y": 48.5
+  },
+  {
+   "date": "2024-08-13",
+   "net_pct_oi": -13.6,
+   "gross_pct_oi": 30.83,
+   "net_contracts": -276454,
+   "pctile_5y": 33.5
+  },
+  {
+   "date": "2024-08-20",
+   "net_pct_oi": -17.12,
+   "gross_pct_oi": 35.12,
+   "net_contracts": -351091,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2024-08-27",
+   "net_pct_oi": -16.14,
+   "gross_pct_oi": 36.09,
+   "net_contracts": -338826,
+   "pctile_5y": 22.7
+  },
+  {
+   "date": "2024-09-03",
+   "net_pct_oi": -12.69,
+   "gross_pct_oi": 34.14,
+   "net_contracts": -267252,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2024-09-10",
+   "net_pct_oi": -11.66,
+   "gross_pct_oi": 33.36,
+   "net_contracts": -251544,
+   "pctile_5y": 46.5
+  },
+  {
+   "date": "2024-09-17",
+   "net_pct_oi": -13.62,
+   "gross_pct_oi": 28.7,
+   "net_contracts": -351386,
+   "pctile_5y": 34.2
+  },
+  {
+   "date": "2024-09-24",
+   "net_pct_oi": -15.61,
+   "gross_pct_oi": 31.99,
+   "net_contracts": -319454,
+   "pctile_5y": 24.2
+  },
+  {
+   "date": "2024-10-01",
+   "net_pct_oi": -14.41,
+   "gross_pct_oi": 31.25,
+   "net_contracts": -299994,
+   "pctile_5y": 29.6
+  },
+  {
+   "date": "2024-10-08",
+   "net_pct_oi": -15.32,
+   "gross_pct_oi": 31.55,
+   "net_contracts": -326673,
+   "pctile_5y": 26.2
+  },
+  {
+   "date": "2024-10-15",
+   "net_pct_oi": -14.45,
+   "gross_pct_oi": 31.48,
+   "net_contracts": -315768,
+   "pctile_5y": 29.6
+  },
+  {
+   "date": "2024-10-22",
+   "net_pct_oi": -13.55,
+   "gross_pct_oi": 31.84,
+   "net_contracts": -296241,
+   "pctile_5y": 36.9
+  },
+  {
+   "date": "2024-10-29",
+   "net_pct_oi": -13.34,
+   "gross_pct_oi": 30.63,
+   "net_contracts": -289253,
+   "pctile_5y": 39.2
+  },
+  {
+   "date": "2024-11-05",
+   "net_pct_oi": -8.85,
+   "gross_pct_oi": 30.9,
+   "net_contracts": -189359,
+   "pctile_5y": 62.3
+  },
+  {
+   "date": "2024-11-12",
+   "net_pct_oi": -12.27,
+   "gross_pct_oi": 31.69,
+   "net_contracts": -274313,
+   "pctile_5y": 46.9
+  },
+  {
+   "date": "2024-11-19",
+   "net_pct_oi": -11.13,
+   "gross_pct_oi": 31.48,
+   "net_contracts": -251531,
+   "pctile_5y": 50.4
+  },
+  {
+   "date": "2024-11-26",
+   "net_pct_oi": -13.42,
+   "gross_pct_oi": 27.78,
+   "net_contracts": -304923,
+   "pctile_5y": 39.2
+  },
+  {
+   "date": "2024-12-03",
+   "net_pct_oi": -15.77,
+   "gross_pct_oi": 29.52,
+   "net_contracts": -359412,
+   "pctile_5y": 24.2
+  },
+  {
+   "date": "2024-12-10",
+   "net_pct_oi": -12.76,
+   "gross_pct_oi": 28.84,
+   "net_contracts": -296652,
+   "pctile_5y": 44.6
+  },
+  {
+   "date": "2024-12-17",
+   "net_pct_oi": -9.87,
+   "gross_pct_oi": 26.11,
+   "net_contracts": -256167,
+   "pctile_5y": 58.1
+  },
+  {
+   "date": "2024-12-24",
+   "net_pct_oi": -15.92,
+   "gross_pct_oi": 31.0,
+   "net_contracts": -331703,
+   "pctile_5y": 23.8
+  },
+  {
+   "date": "2024-12-31",
+   "net_pct_oi": -15.77,
+   "gross_pct_oi": 30.48,
+   "net_contracts": -324607,
+   "pctile_5y": 24.6
+  },
+  {
+   "date": "2025-01-07",
+   "net_pct_oi": -16.36,
+   "gross_pct_oi": 30.96,
+   "net_contracts": -338494,
+   "pctile_5y": 21.2
+  },
+  {
+   "date": "2025-01-14",
+   "net_pct_oi": -14.55,
+   "gross_pct_oi": 29.37,
+   "net_contracts": -297365,
+   "pctile_5y": 31.2
+  },
+  {
+   "date": "2025-01-21",
+   "net_pct_oi": -19.04,
+   "gross_pct_oi": 32.62,
+   "net_contracts": -387675,
+   "pctile_5y": 10.4
+  },
+  {
+   "date": "2025-01-28",
+   "net_pct_oi": -19.51,
+   "gross_pct_oi": 31.62,
+   "net_contracts": -396658,
+   "pctile_5y": 9.2
+  },
+  {
+   "date": "2025-02-04",
+   "net_pct_oi": -15.66,
+   "gross_pct_oi": 32.6,
+   "net_contracts": -324354,
+   "pctile_5y": 26.5
+  },
+  {
+   "date": "2025-02-11",
+   "net_pct_oi": -17.07,
+   "gross_pct_oi": 35.21,
+   "net_contracts": -357946,
+   "pctile_5y": 19.6
+  },
+  {
+   "date": "2025-02-18",
+   "net_pct_oi": -16.77,
+   "gross_pct_oi": 35.01,
+   "net_contracts": -355590,
+   "pctile_5y": 21.9
+  },
+  {
+   "date": "2025-02-25",
+   "net_pct_oi": -15.8,
+   "gross_pct_oi": 33.32,
+   "net_contracts": -336018,
+   "pctile_5y": 26.5
+  },
+  {
+   "date": "2025-03-04",
+   "net_pct_oi": -13.2,
+   "gross_pct_oi": 35.33,
+   "net_contracts": -287980,
+   "pctile_5y": 46.2
+  },
+  {
+   "date": "2025-03-11",
+   "net_pct_oi": -8.48,
+   "gross_pct_oi": 32.0,
+   "net_contracts": -193552,
+   "pctile_5y": 68.1
+  },
+  {
+   "date": "2025-03-18",
+   "net_pct_oi": -7.36,
+   "gross_pct_oi": 26.04,
+   "net_contracts": -188500,
+   "pctile_5y": 74.6
+  },
+  {
+   "date": "2025-03-25",
+   "net_pct_oi": -11.31,
+   "gross_pct_oi": 27.53,
+   "net_contracts": -234607,
+   "pctile_5y": 55.4
+  },
+  {
+   "date": "2025-04-01",
+   "net_pct_oi": -12.37,
+   "gross_pct_oi": 28.43,
+   "net_contracts": -261161,
+   "pctile_5y": 51.2
+  },
+  {
+   "date": "2025-04-08",
+   "net_pct_oi": -11.45,
+   "gross_pct_oi": 30.03,
+   "net_contracts": -267145,
+   "pctile_5y": 55.8
+  },
+  {
+   "date": "2025-04-15",
+   "net_pct_oi": -10.61,
+   "gross_pct_oi": 25.24,
+   "net_contracts": -231469,
+   "pctile_5y": 58.8
+  },
+  {
+   "date": "2025-04-22",
+   "net_pct_oi": -11.4,
+   "gross_pct_oi": 26.66,
+   "net_contracts": -251833,
+   "pctile_5y": 56.2
+  },
+  {
+   "date": "2025-04-29",
+   "net_pct_oi": -11.71,
+   "gross_pct_oi": 25.77,
+   "net_contracts": -249877,
+   "pctile_5y": 55.4
+  },
+  {
+   "date": "2025-05-06",
+   "net_pct_oi": -12.07,
+   "gross_pct_oi": 26.83,
+   "net_contracts": -257439,
+   "pctile_5y": 53.8
+  },
+  {
+   "date": "2025-05-13",
+   "net_pct_oi": -13.58,
+   "gross_pct_oi": 28.59,
+   "net_contracts": -288655,
+   "pctile_5y": 40.8
+  },
+  {
+   "date": "2025-05-20",
+   "net_pct_oi": -14.13,
+   "gross_pct_oi": 28.36,
+   "net_contracts": -298562,
+   "pctile_5y": 36.9
+  },
+  {
+   "date": "2025-05-27",
+   "net_pct_oi": -12.24,
+   "gross_pct_oi": 28.07,
+   "net_contracts": -258551,
+   "pctile_5y": 53.5
+  },
+  {
+   "date": "2025-06-03",
+   "net_pct_oi": -13.47,
+   "gross_pct_oi": 28.67,
+   "net_contracts": -286068,
+   "pctile_5y": 43.8
+  },
+  {
+   "date": "2025-06-10",
+   "net_pct_oi": -14.13,
+   "gross_pct_oi": 27.7,
+   "net_contracts": -314263,
+   "pctile_5y": 36.9
+  },
+  {
+   "date": "2025-06-17",
+   "net_pct_oi": -13.26,
+   "gross_pct_oi": 25.52,
+   "net_contracts": -324886,
+   "pctile_5y": 47.3
+  },
+  {
+   "date": "2025-06-24",
+   "net_pct_oi": -14.54,
+   "gross_pct_oi": 29.13,
+   "net_contracts": -274322,
+   "pctile_5y": 33.8
+  },
+  {
+   "date": "2025-07-01",
+   "net_pct_oi": -16.23,
+   "gross_pct_oi": 31.38,
+   "net_contracts": -306287,
+   "pctile_5y": 23.5
+  },
+  {
+   "date": "2025-07-08",
+   "net_pct_oi": -18.31,
+   "gross_pct_oi": 33.76,
+   "net_contracts": -347635,
+   "pctile_5y": 14.6
+  },
+  {
+   "date": "2025-07-15",
+   "net_pct_oi": -17.81,
+   "gross_pct_oi": 34.58,
+   "net_contracts": -344810,
+   "pctile_5y": 16.9
+  },
+  {
+   "date": "2025-07-22",
+   "net_pct_oi": -17.8,
+   "gross_pct_oi": 33.01,
+   "net_contracts": -341309,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2025-07-29",
+   "net_pct_oi": -18.82,
+   "gross_pct_oi": 35.07,
+   "net_contracts": -365427,
+   "pctile_5y": 12.3
+  },
+  {
+   "date": "2025-08-05",
+   "net_pct_oi": -17.03,
+   "gross_pct_oi": 32.28,
+   "net_contracts": -325243,
+   "pctile_5y": 21.9
+  },
+  {
+   "date": "2025-08-12",
+   "net_pct_oi": -19.65,
+   "gross_pct_oi": 33.13,
+   "net_contracts": -386752,
+   "pctile_5y": 8.5
+  },
+  {
+   "date": "2025-08-19",
+   "net_pct_oi": -18.5,
+   "gross_pct_oi": 32.81,
+   "net_contracts": -365341,
+   "pctile_5y": 15.0
+  },
+  {
+   "date": "2025-08-26",
+   "net_pct_oi": -20.84,
+   "gross_pct_oi": 33.65,
+   "net_contracts": -420555,
+   "pctile_5y": 6.5
+  },
+  {
+   "date": "2025-09-02",
+   "net_pct_oi": -19.14,
+   "gross_pct_oi": 32.54,
+   "net_contracts": -382255,
+   "pctile_5y": 11.2
+  },
+  {
+   "date": "2025-09-09",
+   "net_pct_oi": -20.47,
+   "gross_pct_oi": 32.64,
+   "net_contracts": -416601,
+   "pctile_5y": 7.7
+  },
+  {
+   "date": "2025-09-16",
+   "net_pct_oi": -19.5,
+   "gross_pct_oi": 29.43,
+   "net_contracts": -474986,
+   "pctile_5y": 10.8
+  },
+  {
+   "date": "2025-09-23",
+   "net_pct_oi": -23.12,
+   "gross_pct_oi": 34.75,
+   "net_contracts": -451005,
+   "pctile_5y": 1.5
+  },
+  {
+   "date": "2025-09-30",
+   "net_pct_oi": -22.5,
+   "gross_pct_oi": 34.55,
+   "net_contracts": -436972,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2025-10-07",
+   "net_pct_oi": -23.58,
+   "gross_pct_oi": 37.09,
+   "net_contracts": -460173,
+   "pctile_5y": 1.5
+  },
+  {
+   "date": "2025-10-14",
+   "net_pct_oi": -21.59,
+   "gross_pct_oi": 36.47,
+   "net_contracts": -416548,
+   "pctile_5y": 5.8
+  },
+  {
+   "date": "2025-10-21",
+   "net_pct_oi": -23.43,
+   "gross_pct_oi": 36.92,
+   "net_contracts": -441001,
+   "pctile_5y": 1.9
+  },
+  {
+   "date": "2025-10-28",
+   "net_pct_oi": -23.25,
+   "gross_pct_oi": 38.29,
+   "net_contracts": -448721,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2025-11-04",
+   "net_pct_oi": -20.72,
+   "gross_pct_oi": 38.22,
+   "net_contracts": -405386,
+   "pctile_5y": 9.2
+  },
+  {
+   "date": "2025-11-10",
+   "net_pct_oi": -21.35,
+   "gross_pct_oi": 38.8,
+   "net_contracts": -423003,
+   "pctile_5y": 7.3
+  },
+  {
+   "date": "2025-11-18",
+   "net_pct_oi": -17.62,
+   "gross_pct_oi": 37.29,
+   "net_contracts": -358907,
+   "pctile_5y": 24.2
+  },
+  {
+   "date": "2025-11-25",
+   "net_pct_oi": -18.49,
+   "gross_pct_oi": 38.34,
+   "net_contracts": -382958,
+   "pctile_5y": 20.0
+  },
+  {
+   "date": "2025-12-02",
+   "net_pct_oi": -21.36,
+   "gross_pct_oi": 38.71,
+   "net_contracts": -443224,
+   "pctile_5y": 7.3
+  },
+  {
+   "date": "2025-12-09",
+   "net_pct_oi": -21.02,
+   "gross_pct_oi": 36.85,
+   "net_contracts": -450002,
+   "pctile_5y": 9.2
+  },
+  {
+   "date": "2025-12-16",
+   "net_pct_oi": -15.78,
+   "gross_pct_oi": 33.53,
+   "net_contracts": -389167,
+   "pctile_5y": 36.2
+  },
+  {
+   "date": "2025-12-23",
+   "net_pct_oi": -19.42,
+   "gross_pct_oi": 36.27,
+   "net_contracts": -371060,
+   "pctile_5y": 15.0
+  },
+  {
+   "date": "2025-12-30",
+   "net_pct_oi": -18.94,
+   "gross_pct_oi": 33.76,
+   "net_contracts": -366841,
+   "pctile_5y": 17.3
+  },
+  {
+   "date": "2026-01-06",
+   "net_pct_oi": -21.38,
+   "gross_pct_oi": 34.61,
+   "net_contracts": -415904,
+   "pctile_5y": 7.3
+  },
+  {
+   "date": "2026-01-13",
+   "net_pct_oi": -23.36,
+   "gross_pct_oi": 34.79,
+   "net_contracts": -445980,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2026-01-20",
+   "net_pct_oi": -21.49,
+   "gross_pct_oi": 33.58,
+   "net_contracts": -414085,
+   "pctile_5y": 7.3
+  },
+  {
+   "date": "2026-01-27",
+   "net_pct_oi": -22.5,
+   "gross_pct_oi": 34.26,
+   "net_contracts": -427002,
+   "pctile_5y": 3.8
+  },
+  {
+   "date": "2026-02-03",
+   "net_pct_oi": -23.24,
+   "gross_pct_oi": 36.98,
+   "net_contracts": -448125,
+   "pctile_5y": 3.1
+  },
+  {
+   "date": "2026-02-10",
+   "net_pct_oi": -21.9,
+   "gross_pct_oi": 34.67,
+   "net_contracts": -423704,
+   "pctile_5y": 6.2
+  },
+  {
+   "date": "2026-02-17",
+   "net_pct_oi": -23.61,
+   "gross_pct_oi": 35.68,
+   "net_contracts": -464292,
+   "pctile_5y": 1.2
+  },
+  {
+   "date": "2026-02-24",
+   "net_pct_oi": -23.57,
+   "gross_pct_oi": 35.23,
+   "net_contracts": -475380,
+   "pctile_5y": 2.3
+  },
+  {
+   "date": "2026-03-03",
+   "net_pct_oi": -19.72,
+   "gross_pct_oi": 34.97,
+   "net_contracts": -406340,
+   "pctile_5y": 16.2
+  },
+  {
+   "date": "2026-03-10",
+   "net_pct_oi": -17.53,
+   "gross_pct_oi": 33.18,
+   "net_contracts": -349989,
+   "pctile_5y": 30.4
+  },
+  {
+   "date": "2026-03-17",
+   "net_pct_oi": -14.61,
+   "gross_pct_oi": 27.46,
+   "net_contracts": -340507,
+   "pctile_5y": 47.7
+  },
+  {
+   "date": "2026-03-24",
+   "net_pct_oi": -18.31,
+   "gross_pct_oi": 32.76,
+   "net_contracts": -344127,
+   "pctile_5y": 25.8
+  },
+  {
+   "date": "2026-03-31",
+   "net_pct_oi": -11.98,
+   "gross_pct_oi": 28.76,
+   "net_contracts": -233412,
+   "pctile_5y": 67.7
+  },
+  {
+   "date": "2026-04-07",
+   "net_pct_oi": -12.67,
+   "gross_pct_oi": 28.05,
+   "net_contracts": -244483,
+   "pctile_5y": 64.6
+  },
+  {
+   "date": "2026-04-14",
+   "net_pct_oi": -21.46,
+   "gross_pct_oi": 34.03,
+   "net_contracts": -420356,
+   "pctile_5y": 10.0
+  },
+  {
+   "date": "2026-04-21",
+   "net_pct_oi": -21.0,
+   "gross_pct_oi": 33.72,
+   "net_contracts": -412321,
+   "pctile_5y": 13.1
+  },
+  {
+   "date": "2026-04-28",
+   "net_pct_oi": -20.79,
+   "gross_pct_oi": 33.09,
+   "net_contracts": -407490,
+   "pctile_5y": 14.2
+  },
+  {
+   "date": "2026-05-05",
+   "net_pct_oi": -20.42,
+   "gross_pct_oi": 34.57,
+   "net_contracts": -405875,
+   "pctile_5y": 16.2
+  },
+  {
+   "date": "2026-05-12",
+   "net_pct_oi": -21.03,
+   "gross_pct_oi": 35.48,
+   "net_contracts": -432438,
+   "pctile_5y": 12.3
+  },
+  {
+   "date": "2026-05-19",
+   "net_pct_oi": -19.41,
+   "gross_pct_oi": 35.28,
+   "net_contracts": -401554,
+   "pctile_5y": 20.8
+  },
+  {
+   "date": "2026-05-26",
+   "net_pct_oi": -21.87,
+   "gross_pct_oi": 36.13,
+   "net_contracts": -457780,
+   "pctile_5y": 7.7
+  },
+  {
+   "date": "2026-06-02",
+   "net_pct_oi": -23.3,
+   "gross_pct_oi": 38.15,
+   "net_contracts": -500732,
+   "pctile_5y": 3.5
+  },
+  {
+   "date": "2026-06-09",
+   "net_pct_oi": -20.5,
+   "gross_pct_oi": 35.77,
+   "net_contracts": -451586,
+   "pctile_5y": 16.9
+  },
+  {
+   "date": "2026-06-16",
+   "net_pct_oi": -19.98,
+   "gross_pct_oi": 32.17,
+   "net_contracts": -515520,
+   "pctile_5y": 18.8
+  },
+  {
+   "date": "2026-06-23",
+   "net_pct_oi": -18.86,
+   "gross_pct_oi": 37.55,
+   "net_contracts": -373468,
+   "pctile_5y": 25.8
+  },
+  {
+   "date": "2026-06-30",
+   "net_pct_oi": -18.32,
+   "gross_pct_oi": 33.63,
+   "net_contracts": -360469,
+   "pctile_5y": 30.0
+  },
+  {
+   "date": "2026-07-07",
+   "net_pct_oi": -18.37,
+   "gross_pct_oi": 32.07,
+   "net_contracts": -361875,
+   "pctile_5y": 30.0
+  },
+  {
+   "date": "2026-07-14",
+   "net_pct_oi": -18.8,
+   "gross_pct_oi": 32.75,
+   "net_contracts": -365002,
+   "pctile_5y": 26.9
+  },
+  {
+   "date": "2026-07-21",
+   "net_pct_oi": -16.65,
+   "gross_pct_oi": 31.79,
+   "net_contracts": -322865,
+   "pctile_5y": 41.5
+  },
+  {
+   "date": "2026-07-28",
+   "net_pct_oi": -14.99,
+   "gross_pct_oi": 30.71,
+   "net_contracts": -297476,
+   "pctile_5y": 52.3
+  },
+  {
+   "date": "2026-08-04",
+   "net_pct_oi": -15.59,
+   "gross_pct_oi": 35.07,
+   "net_contracts": -329999,
+   "pctile_5y": 49.2
+  },
+  {
+   "date": "2026-08-11",
+   "net_pct_oi": -13.23,
+   "gross_pct_oi": 32.65,
+   "net_contracts": -280446,
+   "pctile_5y": 68.8
+  },
+  {
+   "date": "2026-08-18",
+   "net_pct_oi": -13.58,
+   "gross_pct_oi": 29.63,
+   "net_contracts": -281402,
+   "pctile_5y": 63.5
+  },
+  {
+   "date": "2026-08-25",
+   "net_pct_oi": -15.41,
+   "gross_pct_oi": 30.12,
+   "net_contracts": -315204,
+   "pctile_5y": 50.8
+  },
+  {
+   "date": "2026-09-01",
+   "net_pct_oi": -15.51,
+   "gross_pct_oi": 31.67,
+   "net_contracts": -317564,
+   "pctile_5y": 50.4
+  },
+  {
+   "date": "2026-09-08",
+   "net_pct_oi": -16.46,
+   "gross_pct_oi": 31.48,
+   "net_contracts": -341104,
+   "pctile_5y": 42.3
+  },
+  {
+   "date": "2026-09-15",
+   "net_pct_oi": -11.98,
+   "gross_pct_oi": 25.16,
+   "net_contracts": -293143,
+   "pctile_5y": 76.9
+  },
+  {
+   "date": "2026-09-22",
+   "net_pct_oi": -19.86,
+   "gross_pct_oi": 32.57,
+   "net_contracts": -375574,
+   "pctile_5y": 19.6
+  },
+  {
+   "date": "2026-09-29",
+   "net_pct_oi": -19.65,
+   "gross_pct_oi": 32.88,
+   "net_contracts": -372489,
+   "pctile_5y": 20.8
+  },
+  {
+   "date": "2026-10-06",
+   "net_pct_oi": -21.48,
+   "gross_pct_oi": 33.2,
+   "net_contracts": -415087,
+   "pctile_5y": 10.8
+  },
+  {
+   "date": "2026-10-13",
+   "net_pct_oi": -21.16,
+   "gross_pct_oi": 33.73,
+   "net_contracts": -408726,
+   "pctile_5y": 13.1
+  },
+  {
+   "date": "2026-10-20",
+   "net_pct_oi": -19.18,
+   "gross_pct_oi": 33.13,
+   "net_contracts": -371245,
+   "pctile_5y": 25.0
+  },
+  {
+   "date": "2026-10-27",
+   "net_pct_oi": -20.48,
+   "gross_pct_oi": 30.92,
+   "net_contracts": -400604,
+   "pctile_5y": 18.1
+  },
+  {
+   "date": "2026-11-03",
+   "net_pct_oi": -18.74,
+   "gross_pct_oi": 31.35,
+   "net_contracts": -372318,
+   "pctile_5y": 30.0
+  },
+  {
+   "date": "2026-11-10",
+   "net_pct_oi": -15.02,
+   "gross_pct_oi": 29.47,
+   "net_contracts": -303060,
+   "pctile_5y": 56.5
+  },
+  {
+   "date": "2026-11-17",
+   "net_pct_oi": -11.21,
+   "gross_pct_oi": 30.07,
+   "net_contracts": -234978,
+   "pctile_5y": 83.5
+  }
+ ]
+}
