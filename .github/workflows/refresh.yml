@@ -1,0 +1,39 @@
+name: Refresh feed snapshot
+
+# The live endpoints are the source of truth; this keeps the
+# snapshots committed in this repository (leverage-sp500.json and
+# leverage-nasdaq100.json) current. The site feeds refresh weekly
+# after the CFTC's Friday release, so a daily check is more than
+# enough — most runs find no change and exit.
+
+on:
+  schedule:
+    - cron: "41 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the live feeds
+        run: |
+          for f in leverage-sp500.json leverage-nasdaq100.json; do
+            curl -fsSL "https://trifectasignals.com/$f" -o "$f.tmp"
+            python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$f.tmp"
+            mv "$f.tmp" "$f"
+          done
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- leverage-sp500.json leverage-nasdaq100.json; then
+            echo "Snapshots already current."
+            exit 0
+          fi
+          git config user.name "trifectasignals"
+          git config user.email "support@trifectasignals.com"
+          git add leverage-sp500.json leverage-nasdaq100.json
+          git commit -m "Refresh feed snapshot ($(date -u +%F))"
+          git push
