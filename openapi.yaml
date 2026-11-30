@@ -1,0 +1,401 @@
+openapi: 3.0.3
+info:
+  title: Trifecta Signals — Free Market Feeds
+  version: 1.0.0
+  description: 'Trifecta Signals publishes free data feeds, served as plain JSON over HTTPS — no key, no signup.
+
+
+    **Trifecta Leveraged Funds Positioning** (`/leverage-sp500.json` and `/leverage-nasdaq100.json`):
+    the CFTC Commitments of Traders (Traders in Financial Futures) leveraged funds positioning in
+    S&P 500 and Nasdaq-100 index futures — net exposure (longs minus shorts) and gross exposure
+    (longs plus shorts), each as a percent of open interest, with the trailing 5-year percentile of
+    net — weekly from June 2006. Positions are as of Tuesday close and published the following
+    Friday. A JSON API (`/api/leverage`, `/api/leverage/history`) serves the latest readings and
+    windowed history from the same published files. Field reference and examples:
+    https://github.com/trifectasignals/leverage-data-feed
+
+
+    Every Trifecta feed is documented on the API page: https://trifectasignals.com/api
+
+
+    Terms: the feeds are free to read and display with a visible credit — "Leveraged Funds
+    Positioning by Trifecta Signals" linking to https://trifectasignals.com/leverage. The
+    underlying data is the work of the U.S. Commodity Futures Trading Commission and is provided
+    as published, as-is, without warranty, and is not financial advice.'
+  contact:
+    name: Trifecta Signals
+    url: https://trifectasignals.com
+    email: support@trifectasignals.com
+  license:
+    name: Free to display with visible credit (see description)
+    url: https://trifectasignals.com/leverage
+servers:
+- url: https://trifectasignals.com
+  description: Production
+tags:
+- name: Leveraged Funds Positioning
+  description: CFTC leveraged funds net and gross exposure in index futures.
+paths:
+  /leverage-sp500.json:
+    get:
+      tags:
+      - Leveraged Funds Positioning
+      summary: All S&P 500 leveraged funds readings, 2006 to today
+      description: 'Returns the full weekly series for E-mini S&P 500 futures: feed metadata,
+        the contract, coverage, and 1,067 readings (date, net % of open interest, gross % of
+        open interest, net contracts, trailing 5-year percentile).
+
+        '
+      operationId: getLeverageSp500Feed
+      responses:
+        '200':
+          description: The current S&P 500 positioning feed payload.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LeverageFeed'
+              example:
+                series: CFTC Leveraged Funds Positioning — E-mini S&P 500
+                source: CFTC Commitments of Traders, Traders in Financial Futures, futures only
+                cadence: Weekly; positions as of Tuesday close
+                contract:
+                  name: E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE
+                  cftc_contract_market_code: 13874A
+                coverage:
+                  first_reading: '2006-06-13'
+                  last_reading: '2026-11-17'
+                  readings: 1067
+  /leverage-nasdaq100.json:
+    get:
+      tags:
+      - Leveraged Funds Positioning
+      summary: All Nasdaq-100 leveraged funds readings, 2006 to today
+      description: 'Returns the full weekly series for Nasdaq-100 Mini futures, in the same
+        shape as the S&P 500 feed.
+
+        '
+      operationId: getLeverageNasdaq100Feed
+      responses:
+        '200':
+          description: The current Nasdaq-100 positioning feed payload.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LeverageFeed'
+              example:
+                series: CFTC Leveraged Funds Positioning — E-mini Nasdaq-100
+                source: CFTC Commitments of Traders, Traders in Financial Futures, futures only
+                cadence: Weekly; positions as of Tuesday close
+                contract:
+                  name: NASDAQ-100 STOCK INDEX (MINI) - CHICAGO MERCANTILE EXCHANGE
+                  cftc_contract_market_code: '209742'
+                coverage:
+                  first_reading: '2006-06-13'
+                  last_reading: '2026-11-17'
+                  readings: 1067
+  /api/leverage:
+    get:
+      tags:
+      - Leveraged Funds Positioning
+      summary: The latest readings for both contracts, with feed metadata
+      description: 'Returns the most recent reading of each contract (S&P 500 and Nasdaq-100),
+        the date the data is current through, and the shared feed metadata (source, cadence,
+        publication lag, category definition, field descriptions).
+
+        '
+      operationId: getLeverageLatest
+      responses:
+        '200':
+          description: The latest readings for both contracts.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LeverageLatest'
+              example:
+                name: Trifecta Signals — Leveraged Funds Positioning
+                updated: '2026-11-17'
+                latest:
+                  sp500:
+                    contract: E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE
+                    cftc_contract_market_code: 13874A
+                    date: '2026-11-17'
+                    net_pct_oi: -11.21
+                    gross_pct_oi: 30.07
+                    net_contracts: -234978
+                    pctile_5y: 83.5
+                  nasdaq100:
+                    contract: NASDAQ-100 STOCK INDEX (MINI) - CHICAGO MERCANTILE EXCHANGE
+                    cftc_contract_market_code: '209742'
+                    date: '2026-11-17'
+                    net_pct_oi: -3.69
+                    gross_pct_oi: 39.71
+                    net_contracts: -10928
+                    pctile_5y: 81.5
+  /api/leverage/history:
+    get:
+      tags:
+      - Leveraged Funds Positioning
+      summary: Windowed weekly history for one contract
+      description: 'Returns the weekly readings for one contract, optionally windowed by
+        report date, ordered oldest first (default) or newest first, and limited. An invalid
+        parameter value answers 400 with a JSON error naming the parameter.
+
+        '
+      operationId: getLeverageHistory
+      parameters:
+      - name: contract
+        in: query
+        required: true
+        description: Which contract to return.
+        schema:
+          type: string
+          enum:
+          - sp500
+          - nasdaq100
+      - name: from
+        in: query
+        required: false
+        description: First report date to include (YYYY-MM-DD, a real date).
+        schema:
+          type: string
+          format: date
+      - name: to
+        in: query
+        required: false
+        description: Last report date to include (YYYY-MM-DD, a real date, on or after `from`).
+        schema:
+          type: string
+          format: date
+      - name: limit
+        in: query
+        required: false
+        description: Maximum readings returned, applied after ordering.
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 10000
+      - name: order
+        in: query
+        required: false
+        description: Reading order.
+        schema:
+          type: string
+          enum:
+          - asc
+          - desc
+          default: asc
+      responses:
+        '200':
+          description: The matching readings for the contract.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LeverageHistory'
+              example:
+                contract:
+                  key: sp500
+                  name: E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE
+                  cftc_contract_market_code: 13874A
+                count: 2
+                order: desc
+                readings:
+                - date: '2026-11-17'
+                  net_pct_oi: -11.21
+                  gross_pct_oi: 30.07
+                  net_contracts: -234978
+                  pctile_5y: 83.5
+                - date: '2026-11-10'
+                  net_pct_oi: -15.02
+                  gross_pct_oi: 29.47
+                  net_contracts: -303060
+                  pctile_5y: 56.5
+        '400':
+          description: An invalid parameter value; the error names the parameter.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ApiError'
+              example:
+                error: 'Invalid contract: use sp500 or nasdaq100.'
+                parameter: contract
+components:
+  schemas:
+    LeverageFeed:
+      type: object
+      description: One contract's positioning feed payload.
+      properties:
+        series:
+          type: string
+          description: Feed name.
+          example: CFTC Leveraged Funds Positioning — E-mini S&P 500
+        source:
+          type: string
+          description: The report the feed carries.
+          example: CFTC Commitments of Traders, Traders in Financial Futures, futures only
+        source_dataset:
+          type: string
+          description: The CFTC Public Reporting Environment dataset.
+        cadence:
+          type: string
+          description: Weekly; positions as of Tuesday close.
+        publication_lag:
+          type: string
+          description: Published the following Friday at 3:30 PM ET, roughly three days after the as-of date.
+        category_definition:
+          type: string
+          description: What the leveraged funds category covers.
+        fields:
+          type: object
+          description: A one-line description of every reading field.
+        generated:
+          type: string
+          description: The date the file was generated (YYYY-MM-DD).
+          example: '2026-11-29'
+        contract:
+          type: object
+          description: The futures contract.
+          properties:
+            name:
+              type: string
+              example: E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE
+            cftc_contract_market_code:
+              type: string
+              example: 13874A
+        coverage:
+          type: object
+          description: First and last report dates and the reading count.
+          properties:
+            first_reading:
+              type: string
+              example: '2006-06-13'
+            last_reading:
+              type: string
+              example: '2026-11-17'
+            readings:
+              type: integer
+              example: 1067
+        readings:
+          type: array
+          description: The weekly readings, oldest first.
+          items:
+            $ref: '#/components/schemas/Reading'
+      required:
+      - series
+      - source
+      - contract
+      - coverage
+      - readings
+    Reading:
+      type: object
+      description: One weekly leveraged funds reading.
+      properties:
+        date:
+          type: string
+          description: Report date — the Tuesday the positions are as of (YYYY-MM-DD).
+          example: '2026-11-17'
+        net_pct_oi:
+          type: number
+          description: Net contracts (long minus short) as a signed percent of total open interest.
+          example: -11.21
+        gross_pct_oi:
+          type: number
+          description: Gross contracts (long plus short, spreading excluded) as a percent of total open interest.
+          example: 30.07
+        net_contracts:
+          type: number
+          description: Net contracts, long minus short.
+          example: -234978
+        pctile_5y:
+          type: number
+          nullable: true
+          description: Percentile rank of net_pct_oi within the trailing 5 years of weekly readings (0 = most net short, 100 = least net short / most net long). Null for the earliest readings.
+          example: 83.5
+      required:
+      - date
+      - net_pct_oi
+      - gross_pct_oi
+      - net_contracts
+      - pctile_5y
+    LeverageLatest:
+      type: object
+      description: The /api/leverage response — the latest reading of each contract plus metadata.
+      properties:
+        name:
+          type: string
+          example: Trifecta Signals — Leveraged Funds Positioning
+        description:
+          type: string
+          description: What the endpoint layer serves.
+        updated:
+          type: string
+          description: The last report date across both contracts (YYYY-MM-DD).
+          example: '2026-11-17'
+        latest:
+          type: object
+          description: The latest reading per contract, keyed by contract key, each carrying the contract name and CFTC code alongside the reading fields.
+          properties:
+            sp500:
+              $ref: '#/components/schemas/Reading'
+            nasdaq100:
+              $ref: '#/components/schemas/Reading'
+        metadata:
+          type: object
+          description: The shared feed metadata — source, source_dataset, cadence, publication_lag, category_definition and fields.
+        page:
+          type: string
+          format: uri
+          example: https://trifectasignals.com/leverage
+        endpoints:
+          type: object
+          description: The endpoint URLs.
+      required:
+      - name
+      - updated
+      - latest
+    LeverageHistory:
+      type: object
+      description: The /api/leverage/history response.
+      properties:
+        contract:
+          type: object
+          description: The contract the readings belong to.
+          properties:
+            key:
+              type: string
+              example: sp500
+            name:
+              type: string
+              example: E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE
+            cftc_contract_market_code:
+              type: string
+              example: 13874A
+        count:
+          type: integer
+          description: Readings returned in this response.
+          example: 2
+        order:
+          type: string
+          description: The order applied — asc or desc.
+          example: desc
+        readings:
+          type: array
+          items:
+            $ref: '#/components/schemas/Reading'
+      required:
+      - contract
+      - count
+      - order
+      - readings
+    ApiError:
+      type: object
+      description: A JSON error. Invalid parameters answer 400 with the parameter named; unknown subpaths answer 404.
+      properties:
+        error:
+          type: string
+          example: 'Invalid contract: use sp500 or nasdaq100.'
+        parameter:
+          type: string
+          description: The parameter at fault, on 400 responses.
+          example: contract
+      required:
+      - error
