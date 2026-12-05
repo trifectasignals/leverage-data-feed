@@ -12,7 +12,7 @@
   "net_contracts": "Leveraged funds net contracts, long minus short",
   "pctile_5y": "Percentile rank of net_pct_oi within the trailing 5 years of weekly readings (0 = most net short, 100 = least net short / most net long)"
  },
- "generated": "2026-11-30",
+ "generated": "2026-12-04",
  "validation": "Pulled values match independent republications of the same CFTC reports to the contract (Nov 17, 2026: long 197,833 / short 432,811 / net -234,978 / -11.2% of OI; trailing-3y percentile 94).",
  "contract": {
   "name": "NASDAQ-100 STOCK INDEX (MINI) - CHICAGO MERCANTILE EXCHANGE",
@@ -20,8 +20,8 @@
  },
  "coverage": {
   "first_reading": "2006-06-13",
-  "last_reading": "2026-11-17",
-  "readings": 1067
+  "last_reading": "2026-12-01",
+  "readings": 1069
  },
  "readings": [
   {
@@ -7492,6 +7492,20 @@
    "gross_pct_oi": 39.71,
    "net_contracts": -10928,
    "pctile_5y": 81.5
+  },
+  {
+   "date": "2026-11-24",
+   "net_pct_oi": -2.82,
+   "gross_pct_oi": 39.45,
+   "net_contracts": -8937,
+   "pctile_5y": 84.6
+  },
+  {
+   "date": "2026-12-01",
+   "net_pct_oi": -5.8,
+   "gross_pct_oi": 39.66,
+   "net_contracts": -18061,
+   "pctile_5y": 75.4
   }
  ]
 }
